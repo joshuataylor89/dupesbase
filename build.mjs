@@ -97,7 +97,6 @@ const amazonLink = (f) =>
   f.link ? withTag(f.link) : f.asin ? `https://www.amazon.com/dp/${f.asin}?smid=ATVPDKIKX0DER&tag=${cfg.amazonTag}` : `https://www.amazon.com/s?k=${encodeURIComponent(f.full + ' perfume')}&tag=${cfg.amazonTag}`;
 const storeLinks = (f) => [
   ['Jomashop', `https://www.jomashop.com/search?q=${encodeURIComponent(f.full)}${cfg.jomashopParams || ''}`],
-  ['FragranceNet', `https://www.fragrancenet.com/search?q=${encodeURIComponent(f.full)}${cfg.fragrancenetParams || ''}`],
 ];
 const buyBtn = (f, cls = '') => `<span class="buy">${storeLinks(f).map(([n, u]) => `<a class="btn btn2 ${cls}" href="${esc(u)}" target="_blank" rel="nofollow noopener">Find on ${n} <small>→</small></a>`).join('')}<a class="btn ${cls}" href="${esc(amazonLink(f))}" target="_blank" rel="sponsored nofollow noopener">${f.asin || f.link ? 'View on Amazon' : 'Check price on Amazon'} <small>→</small></a></span>`;
 
@@ -757,7 +756,7 @@ ${disclosureBox}</article>`;
 const disclosureBody = `<article><h1>Affiliate Disclosure</h1>
 <p><b>${DISCLOSURE}</b></p>
 <p>${esc(cfg.siteName)} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. When you click a link to Amazon on this site and make a qualifying purchase, we may earn a commission at no extra cost to you.</p>
-<p>Commissions do not change what we list or how we describe it. Prices and availability on Amazon change at any time, so please check the Amazon listing for current information.</p><p>Our "Find on Jomashop" buttons are links to search results on Jomashop. We take part in the CJ Affiliate program for Jomashop, so when you click one of these links and make a qualifying purchase, we may earn a commission at no extra cost to you. Our "Find on FragranceNet" buttons are plain links to search results on that store. They are not affiliate links today and we earn nothing from them. If that changes, we will say so here. Those retailers set their own prices, stock and sellers, so check each listing before you buy.</p></article>`;
+<p>Commissions do not change what we list or how we describe it. Prices and availability on Amazon change at any time, so please check the Amazon listing for current information.</p><p>Our "Find on Jomashop" buttons are links to search results on Jomashop. We take part in the CJ Affiliate program for Jomashop, so when you click one of these links and make a qualifying purchase, we may earn a commission at no extra cost to you. Jomashop sets its own prices, stock and sellers, so check the listing before you buy.</p></article>`;
 const privacyBody = `<article><h1>Privacy Policy</h1>
 <p>Last updated ${esc(cfg.updated)}.</p>
 <p>${esc(cfg.siteName)} is a static website. We do not ask you to create an account, and we do not collect personal information through forms. If you email us, we use your address only to reply.</p>
