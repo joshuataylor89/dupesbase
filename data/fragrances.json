@@ -30505,5 +30505,44 @@
       "name": "Fragrantica: Yves Saint Laurent Y",
       "url": "https://www.fragrantica.com/"
     }
+  },
+  {
+    "name": "Fondue Lava Lush",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Marine Notes",
+      "Milk"
+    ],
+    "heart": [
+      "Coconut",
+      "Sugar"
+    ],
+    "base": [
+      "Amber",
+      "Vanilla"
+    ],
+    "accords": [
+      "Vanilla",
+      "Sweet",
+      "Amber",
+      "Lactonic",
+      "Marine",
+      "Coconut",
+      "Aromatic",
+      "Powdery",
+      "Salty"
+    ],
+    "season": [],
+    "notesNote": "Notes as listed by Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Arabiyat Prestige Fondue Lava Lush",
+      "url": "https://www.fragrantica.com/"
+    }
   }
 ]
