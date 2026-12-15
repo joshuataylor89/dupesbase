@@ -506,8 +506,8 @@
     "similarTo": "Aventus",
     "reported": 88,
     "pairSource": {
-      "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-      "url": "/about/#similarity"
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     },
     "notesNote": "Fragrantica lists these notes without top, heart and base layers, so they are shown as one list.",
     "source": {
@@ -528,7 +528,7 @@
     "brand": "ALT Fragrances",
     "role": "alternative",
     "year": 0,
-    "concentration": "",
+    "concentration": "Extrait",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -540,8 +540,8 @@
     "similarTo": "Aventus",
     "reported": 87,
     "pairSource": {
-      "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-      "url": "/about/#similarity"
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     },
     "notesNote": "Published notes have not been added yet."
   },
@@ -685,8 +685,8 @@
     "similarTo": "Aventus",
     "reported": 81,
     "pairSource": {
-      "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-      "url": "/about/#similarity"
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     },
     "notesNote": "Notes as listed by Fragrantica.",
     "source": {
@@ -21407,10 +21407,10 @@
     ],
     "season": [],
     "similarTo": "Aventus",
-    "reported": 96,
+    "reported": 89,
     "pairSource": {
-      "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-      "url": "/about/#similarity"
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     },
     "notesNote": "Published notes as listed by Fragrantica.",
     "source": {
@@ -21472,11 +21472,14 @@
       "text": "Same fruity-smoky Club de Nuit Intense Man profile in a Parfum concentration. Fragrantica voters rate it 4.28 out of 5 across 3,600+ votes, and the season votes are spread across the year. A popular pick if you want an Aventus-style scent."
     },
     "similarTo": "Aventus",
-    "reported": 96,
+    "reported": 87,
     "pairSource": {
-      "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-      "url": "/about/#similarity"
-    }
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
+    },
+    "aliases": [
+      "Club de Nuit Intense Man Pure Parfum"
+    ]
   },
   {
     "name": "Club de Nuit Intense Man Extrait",
@@ -21576,6 +21579,12 @@
     "review": {
       "title": "The Plain EDP",
       "text": "The Eau de Parfum listing of the Club de Nuit Intense Man profile. Rated 4.11 out of 5 on Fragrantica, but only 27 votes so far, so treat the score as early."
+    },
+    "similarTo": "Aventus",
+    "reported": 85,
+    "pairSource": {
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     }
   },
   {
@@ -30544,5 +30553,49 @@
       "name": "Fragrantica: Arabiyat Prestige Fondue Lava Lush",
       "url": "https://www.fragrantica.com/"
     }
+  },
+  {
+    "name": "Executive Parfum",
+    "brand": "ALT Fragrances",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "Parfum",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "similarTo": "Aventus",
+    "reported": 90,
+    "pairSource": {
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
+    },
+    "notesNote": "Published notes have not been added yet."
+  },
+  {
+    "name": "Poseidon's Elixir 13N",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "Extrait",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "similarTo": "Aventus",
+    "reported": 83,
+    "pairSource": {
+      "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
+      "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
+    },
+    "notesNote": "Published notes have not been added yet."
   }
 ]
