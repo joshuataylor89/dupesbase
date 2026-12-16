@@ -419,7 +419,11 @@
   {
     "original": "Maison Francis Kurkdjian Oud Satin Mood",
     "clone": "Ministry of Oud Oud Satin",
-    "pct": 90
+    "pct": 91,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Chanel Bleu De Chanel EDP",
@@ -661,7 +665,7 @@
   {
     "original": "Jean Paul Gaultier Le Beau Le Parfum",
     "clone": "Maison Alhambra Glacier Bold",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -789,7 +793,11 @@
   {
     "original": "Givenchy Gentleman Reserve Privée",
     "clone": "Zimaya Inekas Luna",
-    "pct": 87
+    "pct": 91,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Yves Saint Laurent Tuxedo",
@@ -907,7 +915,11 @@
   {
     "original": "Yves Saint Laurent La Nuit de L'Homme Bleu Électrique",
     "clone": "Fragrance World Jack Of Clubs",
-    "pct": 93
+    "pct": 94,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Louis Vuitton Afternoon Swim",
@@ -1077,7 +1089,11 @@
   {
     "original": "Kayali Eden Sparkling Lychee 39",
     "clone": "Paris Corner Khair Fusion",
-    "pct": 84
+    "pct": 90,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Kayali Eden Juicy Apple 01",
@@ -1106,7 +1122,11 @@
   {
     "original": "Parfums de Marly Layton Exclusif",
     "clone": "Al Haramain Detour Noir Exclusif",
-    "pct": 89
+    "pct": 90,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Parfums de Marly Layton",
@@ -1231,7 +1251,11 @@
   {
     "original": "Tom Ford Tuscan Leather",
     "clone": "Rasasi La Yuqawam Pour Homme",
-    "pct": 91
+    "pct": 92,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Tom Ford Tuscan Leather",
@@ -1261,7 +1285,11 @@
   {
     "original": "Chanel Bleu De Chanel EDP",
     "clone": "Al Haramain Amber Oud Bleu Edition",
-    "pct": 85
+    "pct": 90,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Chanel Bleu De Chanel EDP",
@@ -1315,12 +1343,16 @@
   {
     "original": "Tom Ford Tobacco Vanille",
     "clone": "Maison Alhambra Tobacco Touch",
-    "pct": 90
+    "pct": 91,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Tom Ford Tobacco Vanille",
     "clone": "Paris Corner Charuto Tobacco Vanille",
-    "pct": 88,
+    "pct": 90,
     "source": {
       "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -1605,7 +1637,7 @@
   {
     "original": "Chanel Chance Eau Tendre",
     "clone": "Zara Applejuice",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -1668,9 +1700,9 @@
   {
     "original": "Louis Vuitton Afternoon Swim",
     "clone": "Armaf Odyssey Limoni",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
+      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "/about/"
     }
   },
@@ -1722,18 +1754,18 @@
   {
     "original": "Giorgio Armani Stronger With You",
     "clone": "Armaf Odyssey Homme White Edition",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
+      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "/about/"
     }
   },
   {
     "original": "Initio Oud For Greatness",
     "clone": "Armaf Odyssey Aoud",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
+      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "/about/"
     }
   },
@@ -1749,9 +1781,9 @@
   {
     "original": "Bvlgari Le Gemme Tygar",
     "clone": "Armaf Odyssey Tyrant",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
+      "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "/about/"
     }
   },
@@ -2033,9 +2065,9 @@
   {
     "original": "Jean Paul Gaultier Le Male Elixir Absolu",
     "clone": "Afnan 9pm Elixir",
-    "pct": 81,
+    "pct": 88,
     "source": {
-      "name": "Chaos Fragrances: Jean Paul Gaultier Le Male Elixir Absolu clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Jean Paul Gaultier Le Male Elixir Absolu clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/jean-paul-gaultier-le-male-elixir-absolu"
     }
   },
@@ -2159,9 +2191,9 @@
   {
     "original": "Dior Sauvage Eau de Parfum",
     "clone": "Armaf Club De Nuit Urban Elixir",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Chaos Fragrances: Dior Sauvage Eau de Parfum clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Dior Sauvage Eau de Parfum clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/dior-sauvage-edp"
     }
   },
@@ -2429,9 +2461,9 @@
   {
     "original": "Louis Vuitton Imagination",
     "clone": "Zimaya Mazaaj Infused",
-    "pct": 80,
+    "pct": 91,
     "source": {
-      "name": "Chaos Fragrances: Louis Vuitton Imagination clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Louis Vuitton Imagination clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/louis-vuitton-imagination"
     }
   },
@@ -2447,9 +2479,9 @@
   {
     "original": "Louis Vuitton Imagination",
     "clone": "Khadlaj Karus Blu Spice",
-    "pct": 80,
+    "pct": 91,
     "source": {
-      "name": "Chaos Fragrances: Louis Vuitton Imagination clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Louis Vuitton Imagination clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/louis-vuitton-imagination"
     }
   },
@@ -3059,9 +3091,9 @@
   {
     "original": "Creed Silver Mountain Water",
     "clone": "Afnan Supremacy In Heaven",
-    "pct": 84,
+    "pct": 88,
     "source": {
-      "name": "Chaos Fragrances: Creed Silver Mountain Water clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Creed Silver Mountain Water clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/creed-silver-mountain-water-edp"
     }
   },
@@ -3104,7 +3136,7 @@
   {
     "original": "Creed Silver Mountain Water",
     "clone": "Al Haramain L'Aventure Blanche",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Chaos Fragrances: Creed Silver Mountain Water clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/creed-silver-mountain-water-edp"
@@ -3311,7 +3343,7 @@
   {
     "original": "Tom Ford Oud Wood",
     "clone": "Maison Alhambra Woody Oud",
-    "pct": 90,
+    "pct": 91,
     "source": {
       "name": "Chaos Fragrances: Tom Ford Oud Wood clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/tom-ford-oud-wood-edp"
@@ -3437,9 +3469,9 @@
   {
     "original": "Parfums de Marly Pegasus",
     "clone": "Al Haramain Portfolio Royale Stallion",
-    "pct": 90,
+    "pct": 91,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Pegasus clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Pegasus clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-pegasus-edp"
     }
   },
@@ -3860,9 +3892,9 @@
   {
     "original": "Parfums de Marly Althair",
     "clone": "Khadlaj Island Vanilla Dunes",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Althair clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Althair clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-althair-edp"
     }
   },
@@ -4076,7 +4108,7 @@
   {
     "original": "Dior Sauvage Elixir",
     "clone": "Maison Alhambra Salvo Elixir",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Chaos Fragrances: Dior Sauvage Elixir clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/dior-sauvage-elixir-parfum"
@@ -4121,9 +4153,9 @@
   {
     "original": "Dior Sauvage Elixir",
     "clone": "Al Haramain Azlan Oud Bleu Edition",
-    "pct": 76,
+    "pct": 91,
     "source": {
-      "name": "Chaos Fragrances: Dior Sauvage Elixir clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Dior Sauvage Elixir clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/dior-sauvage-elixir-parfum"
     }
   },
@@ -4544,7 +4576,7 @@
   {
     "original": "Creed Aventus Absolu",
     "clone": "Afnan Supremacy Collector's Edition",
-    "pct": 90,
+    "pct": 92,
     "source": {
       "name": "Chaos Fragrances: Creed Aventus Absolu clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/creed-absolu-aventus-edp"
@@ -4634,9 +4666,9 @@
   {
     "original": "Tom Ford Noir de Noir",
     "clone": "Armaf Club de Nuit Intense Woman",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Chaos Fragrances: Tom Ford Noir de Noir clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Tom Ford Noir de Noir clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/tom-ford-noir-de-noir-edp"
     }
   },
@@ -4769,9 +4801,9 @@
   {
     "original": "Amouage Interlude Man",
     "clone": "Ard Al Zaafaran Midnight Oud",
-    "pct": 89,
+    "pct": 90,
     "source": {
-      "name": "Chaos Fragrances: Amouage Interlude Man clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Amouage Interlude Man clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/amouage-interlude-edp"
     }
   },
@@ -5048,9 +5080,9 @@
   {
     "original": "Parfums de Marly Pegasus Exclusif",
     "clone": "Al Haramain Detour Noir Intense",
-    "pct": 85,
+    "pct": 90,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Pegasus Exclusif clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Pegasus Exclusif clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-pegasus-exclusif-edp"
     }
   },
@@ -5066,7 +5098,7 @@
   {
     "original": "Parfums de Marly Pegasus Exclusif",
     "clone": "Maison Alhambra Perseus Exclusif",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Chaos Fragrances: Parfums de Marly Pegasus Exclusif clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-pegasus-exclusif-edp"
@@ -5984,9 +6016,9 @@
   {
     "original": "Parfums de Marly Haltane",
     "clone": "Al Haramain Detour Eco",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Haltane clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Haltane clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-haltane-edp"
     }
   },
@@ -6056,9 +6088,9 @@
   {
     "original": "Parfums de Marly Oajan",
     "clone": "Fragrance World Legion",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Oajan clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Oajan clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-oajan-edp"
     }
   },
@@ -6083,9 +6115,9 @@
   {
     "original": "Parfums de Marly Oriana",
     "clone": "Fragrance World Nudo Sweet Berries",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Oriana clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Oriana clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-oriana-edp"
     }
   },
@@ -6254,9 +6286,9 @@
   {
     "original": "Parfums de Marly Delina Exclusif",
     "clone": "Armaf Club de Nuit Imperiale",
-    "pct": null,
+    "pct": 93,
     "source": {
-      "name": "Chaos Fragrances: Parfums de Marly Delina Exclusif clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Parfums de Marly Delina Exclusif clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-delina-exclusif-parfum"
     }
   },
@@ -6317,9 +6349,9 @@
   {
     "original": "Carolina Herrera Good Girl",
     "clone": "Al Haramain Rawaa",
-    "pct": null,
+    "pct": 87,
     "source": {
-      "name": "Chaos Fragrances: Carolina Herrera Good Girl clones (listed as an alternative; not our testing)",
+      "name": "Chaos Fragrances: Carolina Herrera Good Girl clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/ch-good-girl-edp"
     }
   },
@@ -6524,7 +6556,7 @@
   {
     "original": "Tom Ford Lost Cherry",
     "clone": "Fragrance World Lush Cherry",
-    "pct": 90,
+    "pct": 91,
     "source": {
       "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
@@ -6533,36 +6565,36 @@
   {
     "original": "Tom Ford Lost Cherry",
     "clone": "Afnan Cherry Bouquet",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
   {
     "original": "Kilian Angels' Share",
     "clone": "Zimaya Sharaf Blend",
-    "pct": null,
+    "pct": 92,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
   {
     "original": "Ex Nihilo Blue Talisman",
     "clone": "Afnan Turathi Electric",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
   {
     "original": "Parfums de Marly Althair",
     "clone": "Afnan Historic Sahara",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
@@ -6650,9 +6682,9 @@
   {
     "original": "Creed Green Irish Tweed",
     "clone": "Al Haramain Amber Oud Carbon Edition",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
@@ -6812,18 +6844,18 @@
   {
     "original": "Amouage Beach Hut Man",
     "clone": "Paris Corner Killer Oud Cabana",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Amouage Bracken Man",
     "clone": "Fragrance World Abraaj Brackish",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -6875,9 +6907,9 @@
   {
     "original": "Amouage Interlude Black Iris",
     "clone": "Fragrance World Abraaj Velour Night Iris",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7073,18 +7105,18 @@
   {
     "original": "Carolina Herrera Good Girl",
     "clone": "Ard Al Zaafaran Bint Hooran",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Carolina Herrera Good Girl",
     "clone": "Zara Deep Garden",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7127,9 +7159,9 @@
   {
     "original": "Carolina Herrera Mysterious Tobacco",
     "clone": "Paris Corner Charuto Mysterious Tobacco",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7280,18 +7312,18 @@
   {
     "original": "Chanel Bleu De Chanel EDP",
     "clone": "Afnan 9am Dive",
-    "pct": null,
+    "pct": 86,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Chanel Platinum Égoïste",
     "clone": "Armaf Legesi Homme",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7559,16 +7591,16 @@
   {
     "original": "Dior Homme Intense",
     "clone": "Paris Corner Emir Frenetic Homme Intense",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Dior Homme Intense",
     "clone": "Armaf Futura La Homme",
-    "pct": 85,
+    "pct": 86,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -7712,18 +7744,18 @@
   {
     "original": "Dior Sauvage Eau de Parfum",
     "clone": "Ard Al Zaafaran I Am The King",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "DKNY Be Delicious",
     "clone": "Zara Twilight Mauve",
-    "pct": null,
+    "pct": 87,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7847,9 +7879,9 @@
   {
     "original": "Giorgio Armani Acqua Di Gio",
     "clone": "Zara Lisboa",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7874,9 +7906,9 @@
   {
     "original": "Giorgio Armani Acqua Di Gio Profumo",
     "clone": "Ard Al Zaafaran Jazzab Silver",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -7892,7 +7924,7 @@
   {
     "original": "Giorgio Armani Acqua Di Gio Profondo",
     "clone": "Armaf Tres Nuit Lyric",
-    "pct": 82,
+    "pct": 86,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -7919,9 +7951,9 @@
   {
     "original": "Giorgio Armani Stronger With You",
     "clone": "Riiffs Wonder of You",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8000,7 +8032,7 @@
   {
     "original": "Initio Atomic Rose",
     "clone": "Lattafa Bade'e Al Oud Amethyst",
-    "pct": 88,
+    "pct": 91,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -8072,9 +8104,9 @@
   {
     "original": "Kilian Angels' Share",
     "clone": "Paris Corner Emir Fire Your Desire",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8189,9 +8221,9 @@
   {
     "original": "Le Labo Santal 33",
     "clone": "Zara Energetically New York",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8216,9 +8248,9 @@
   {
     "original": "Louis Vuitton L'Immensite",
     "clone": "Maison Alhambra Jean Lowe Immortal",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8243,9 +8275,9 @@
   {
     "original": "Marc-Antoine Barrois Ganymede",
     "clone": "Paris Corner Emir Celestial",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8297,18 +8329,18 @@
   {
     "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
     "clone": "Zara Red Temptation",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
     "clone": "Al Haramain Manege Rouge",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8468,9 +8500,9 @@
   {
     "original": "Roja Parfums Elysium Pour Homme",
     "clone": "Paris Corner Emir Trillium",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8504,7 +8536,7 @@
   {
     "original": "Mugler Alien",
     "clone": "Zara Violet Blossom",
-    "pct": 85,
+    "pct": 87,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -8540,9 +8572,9 @@
   {
     "original": "Tom Ford Neroli Portofino",
     "clone": "Al Haramain Portfolio Neroli Canvas",
-    "pct": null,
+    "pct": 92,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8639,9 +8671,9 @@
   {
     "original": "Tom Ford Ébène Fumé",
     "clone": "Fragrance World Ebony Fume",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8684,7 +8716,7 @@
   {
     "original": "Tom Ford Ombre Leather",
     "clone": "Afnan Rare Carbon",
-    "pct": 90,
+    "pct": 91,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -8693,7 +8725,7 @@
   {
     "original": "Tom Ford Black Orchid",
     "clone": "Ard Al Zaafaran Oud 24 Hours",
-    "pct": 85,
+    "pct": 91,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -8765,9 +8797,9 @@
   {
     "original": "Viktor & Rolf Flowerbomb",
     "clone": "Zara Oriental",
-    "pct": null,
+    "pct": 86,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8810,9 +8842,9 @@
   {
     "original": "Xerjoff Naxos",
     "clone": "Paris Corner Emir Voux Elegante",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8927,9 +8959,9 @@
   {
     "original": "Yves Saint Laurent Tuxedo",
     "clone": "Maison Alhambra The Tux",
-    "pct": null,
+    "pct": 92,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8945,9 +8977,9 @@
   {
     "original": "Zadig & Voltaire This Is Her!",
     "clone": "Zara Fields At Nightfall",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -9350,9 +9382,9 @@
   {
     "original": "Victoria's Secret Bombshell",
     "clone": "Zara Orchid",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -9485,18 +9517,18 @@
   {
     "original": "Xerjoff Erba Pura",
     "clone": "Zimaya Amber Is Great",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Xerjoff Erba Pura",
     "clone": "Maison Alhambra Philos Pura",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -9539,9 +9571,9 @@
   {
     "original": "Yves Saint Laurent Libre Intense",
     "clone": "Zara Golden Decade",
-    "pct": null,
+    "pct": 92,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -9728,9 +9760,9 @@
   {
     "original": "Parfums de Marly Valaya",
     "clone": "Maison Alhambra Delilah Blanc",
-    "pct": 82,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-delilah-blanc"
     }
   },
@@ -9746,7 +9778,7 @@
   {
     "original": "Louis Vuitton Afternoon Swim",
     "clone": "Maison Alhambra Jean Lowe Azure",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-jean-lowe-azure"
@@ -9809,27 +9841,27 @@
   {
     "original": "Initio Oud For Greatness",
     "clone": "Maison Alhambra Infini Oud",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-infini-oud"
     }
   },
   {
     "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
     "clone": "Maison Alhambra La Rouge Baroque",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-baroque-rouge-540"
     }
   },
   {
     "original": "Maison Francis Kurkdjian Oud Satin Mood",
     "clone": "Maison Alhambra Baroque Satin Oud",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-baroque-satin-oud"
     }
   },
@@ -9890,7 +9922,7 @@
   {
     "original": "Orto Parisi Megamare",
     "clone": "Maison Alhambra Megara",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-megara"
@@ -9935,7 +9967,7 @@
   {
     "original": "Parfums de Marly Carlisle",
     "clone": "Maison Alhambra Cassius",
-    "pct": 88,
+    "pct": 90,
     "source": {
       "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-cassius"
@@ -9962,9 +9994,9 @@
   {
     "original": "Parfums de Marly Layton",
     "clone": "Maison Alhambra Leyden",
-    "pct": null,
+    "pct": 89,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-leyden"
     }
   },
@@ -10178,16 +10210,16 @@
   {
     "original": "Giorgio Armani Stronger With You",
     "clone": "Maison Alhambra Your Touch",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-your-touch"
     }
   },
   {
     "original": "Jean Paul Gaultier Ultra Male",
     "clone": "Maison Alhambra Glacier Ultra",
-    "pct": 88,
+    "pct": 89,
     "source": {
       "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/maison-alhambra-glacier-ultra"
@@ -10844,9 +10876,9 @@
   {
     "original": "Jean Paul Gaultier Ultra Male",
     "clone": "Armaf Odyssey Spectra Rainbow Edition",
-    "pct": 80,
+    "pct": 88,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/armaf-odyssey-spectra"
     }
   },
@@ -10925,9 +10957,9 @@
   {
     "original": "Paco Rabanne Invictus Aqua",
     "clone": "Armaf El Cielo Pour Homme",
-    "pct": null,
+    "pct": 85,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/armaf-el-cielo-pour-homme"
     }
   },
@@ -11015,7 +11047,7 @@
   {
     "original": "Parfums de Marly Delina",
     "clone": "Afnan Souvenir Floral Bouquet",
-    "pct": 90,
+    "pct": 91,
     "source": {
       "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/afnan-souvenir-floral-bouquet"
@@ -11420,9 +11452,9 @@
   {
     "original": "Initio Side Effect",
     "clone": "Paris Corner Farah",
-    "pct": 90,
+    "pct": 91,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-farah"
     }
   },
@@ -11519,9 +11551,9 @@
   {
     "original": "Kilian Intoxicated",
     "clone": "Paris Corner Emir You're Drugged",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-you-re-drugged"
     }
   },
@@ -11546,9 +11578,9 @@
   {
     "original": "Louis Vuitton Les Sables Roses",
     "clone": "Paris Corner Emir Lueur D’espoir Arena",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-lueur-despoir-arena"
     }
   },
@@ -11564,9 +11596,9 @@
   {
     "original": "Amouage Jubilation XXV",
     "clone": "Paris Corner Killer Oud Jubilant",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-killer-oud-jubilant"
     }
   },
@@ -11627,18 +11659,18 @@
   {
     "original": "Maison Margiela By The Fireplace",
     "clone": "Paris Corner Emir Campfire",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-campfire"
     }
   },
   {
     "original": "Mancera Cedrat Boise",
     "clone": "Paris Corner Emir Cedrat Essence",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-cedrat-essence"
     }
   },
@@ -11654,9 +11686,9 @@
   {
     "original": "Mancera Red Tobacco",
     "clone": "Paris Corner Emir Wild and Tobacco",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
+      "name": "Dupe Archive brand dupe list (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-wild-and-tobacco"
     }
   },
@@ -11717,36 +11749,36 @@
   {
     "original": "Initio Oud For Greatness",
     "clone": "Al Haramain Black Musk",
-    "pct": 85,
+    "pct": 88,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/al-haramain-black-musk"
     }
   },
   {
     "original": "Ex Nihilo Blue Talisman",
     "clone": "Al Haramain L'Aventure Sport",
-    "pct": 84,
+    "pct": 85,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/al-haramain-l-aventure-sport"
     }
   },
   {
     "original": "Montale Arabians Tonka",
     "clone": "Al Haramain Amber Oud Dubai Night",
-    "pct": 82,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/al-haramain-amber-oud-dubai-night"
     }
   },
   {
     "original": "Versace Pour Homme Oud Noir",
     "clone": "Al Haramain Noir",
-    "pct": 80,
+    "pct": 90,
     "source": {
-      "name": "Dupe Archive brand dupe list (reported match; not our testing)",
+      "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://dupearchive.com/perfume/al-haramain-noir"
     }
   },
@@ -12095,9 +12127,9 @@
   {
     "original": "Carolina Herrera 212 VIP Rose Elixir",
     "clone": "Maison Alhambra Rose Seduction VIP Pour Femme",
-    "pct": 85,
+    "pct": 88,
     "source": {
-      "name": "FragIndex best clone (reported match; not our testing)",
+      "name": "FragIndex best clone (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.fragindex.com/fragrance/carolina-herrera-212-vip-rose"
     }
   },
@@ -12176,9 +12208,9 @@
   {
     "original": "Acqua di Parma Oud",
     "clone": "Fragrance World Essenza Di Oud",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -12266,18 +12298,18 @@
   {
     "original": "Chanel Coco Mademoiselle Intense",
     "clone": "Armaf Club de Nuit Woman",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Creed Original Vetiver",
     "clone": "Fragrance World Vetiver",
-    "pct": null,
+    "pct": 86,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -12320,9 +12352,9 @@
   {
     "original": "Dolce&Gabbana Light Blue Eau Intense",
     "clone": "Armaf Aura Fresh",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -12356,18 +12388,18 @@
   {
     "original": "Giorgio Armani Stronger With You Oud",
     "clone": "Fragrance World Proud of You Oud",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Givenchy Gentleman Boisee",
     "clone": "Fragrance World Gentleman",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -12473,16 +12505,16 @@
   {
     "original": "Le Labo Santal 33",
     "clone": "Fragrance World Santal",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Le Labo Thé Noir 29",
     "clone": "Fragrance World Thé Noir",
-    "pct": 85,
+    "pct": 88,
     "source": {
       "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
@@ -12509,18 +12541,18 @@
   {
     "original": "Mancera Aoud Vanille",
     "clone": "Fragrance World Aoud Vanille",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Montale Sensual Instinct",
     "clone": "Fragrance World Sensual Instinct",
-    "pct": null,
+    "pct": 88,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -12671,18 +12703,18 @@
   {
     "original": "Valentino Uomo",
     "clone": "Fragrance World Uomo",
-    "pct": null,
+    "pct": 86,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Viktor & Rolf Spicebomb Night Vision",
     "clone": "Fragrance World Nuke",
-    "pct": null,
+    "pct": 86,
     "source": {
-      "name": "Pairing supplied to DupesBase (not our testing)",
+      "name": "Pairing supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -13967,9 +13999,9 @@
   {
     "original": "Louis Vuitton Ombre Nomade",
     "clone": "French Avenue The Shadow Extrait",
-    "pct": 90,
+    "pct": 91,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -14966,9 +14998,9 @@
   {
     "original": "Xerjoff Naxos",
     "clone": "Fragrance World Voux Elegante",
-    "pct": 88,
+    "pct": 89,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -15011,18 +15043,18 @@
   {
     "original": "Tom Ford Bitter Peach",
     "clone": "Fragrance World Intense Peach",
-    "pct": 88,
+    "pct": 89,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Tom Ford Bitter Peach",
     "clone": "Al Haramain Amber Oud Exclusif Emerald",
-    "pct": 85,
+    "pct": 88,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -15074,9 +15106,9 @@
   {
     "original": "Byredo Blanche",
     "clone": "Zara Blanc Ensoleillé",
-    "pct": 85,
+    "pct": 87,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -15101,9 +15133,9 @@
   {
     "original": "Byredo Bal d'Afrique",
     "clone": "Zara Vetiver Pamplemousse",
-    "pct": 78,
+    "pct": 85,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16370,9 +16402,9 @@
   {
     "original": "Montale Intense Cafe",
     "clone": "Zara Rose Gourmand",
-    "pct": 90,
+    "pct": 92,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16406,9 +16438,9 @@
   {
     "original": "Creed Aventus",
     "clone": "Al Haramain L'Aventure",
-    "pct": 88,
+    "pct": 89,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16424,9 +16456,9 @@
   {
     "original": "Louis Vuitton Pacific Chill",
     "clone": "Maison Alhambra Jean Lowe Vibe",
-    "pct": 88,
+    "pct": 90,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16505,9 +16537,9 @@
   {
     "original": "Tom Ford Tuscan Leather",
     "clone": "Ahmed Al Maghribi Leather",
-    "pct": 86,
+    "pct": 88,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16532,9 +16564,9 @@
   {
     "original": "Orto Parisi Megamare",
     "clone": "Fragrance World Aqua Pura",
-    "pct": 90,
+    "pct": 91,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16739,9 +16771,9 @@
   {
     "original": "Viktor & Rolf Spicebomb Extreme",
     "clone": "Fragrance World Nuke 2.0",
-    "pct": 88,
+    "pct": 89,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -17108,9 +17140,9 @@
   {
     "original": "Paco Rabanne Invictus Aqua",
     "clone": "Armaf Aura",
-    "pct": 85,
+    "pct": 86,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -17234,9 +17266,9 @@
   {
     "original": "Parfums de Marly Pegasus Exclusif",
     "clone": "Armaf Craze Noir",
-    "pct": 85,
+    "pct": 88,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -19677,6 +19709,3813 @@
     "source": {
       "name": "Chaos Fragrances: Yves Saint Laurent Tuxedo alternatives (estimated scent match, Dec 2026; not our testing)",
       "url": "https://www.chaosfragrances.com/collections/mens"
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Paris Corner North Stag Expressions I Un",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Paris Corner North Stag Expressions II Deux",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Paris Corner North Stag Expressions III Trois",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Afternoon Swim",
+    "clone": "Paris Corner North Stag Expressions IV Quatre",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton L'Immensite",
+    "clone": "Paris Corner North Stag Sept VII",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Paris Corner North Stag Huit VIII",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Grand Soir",
+    "clone": "Paris Corner North Stag Neuf IX",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Bal d'Afrique",
+    "clone": "Paris Corner Emir Vibrant Vetiver Delight",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Santal 33",
+    "clone": "Paris Corner Emir Rich Santal",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Interlude Man",
+    "clone": "Paris Corner Emir Resurrection",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Casamorati Lira",
+    "clone": "Paris Corner Emir Voux Patisserie",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Casamorati Italica",
+    "clone": "Paris Corner Emir Voux Zeste",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Paris Corner Emir Voux Turquoise",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mancera Aoud Vanille",
+    "clone": "Paris Corner Emir Factory Edition Oud Vanille",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Paris Corner Emir Lueur d'Espoir Ambre",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Les Sables Roses",
+    "clone": "Paris Corner Emir Lueur D'espoir Noche",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Frederic Malle Portrait Of A Lady",
+    "clone": "Paris Corner Emir Identity Rose & Leather",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Back To Black",
+    "clone": "Paris Corner Emir When Soul Gets High",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Tuxedo",
+    "clone": "Paris Corner Rifaaqat Adorn",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Cassili",
+    "clone": "Paris Corner Taskeen",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Eden Juicy Apple 01",
+    "clone": "Paris Corner Taskeen Marina",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Liquides Imaginaires Blanche Bête",
+    "clone": "Paris Corner Taskeen Lactea Divina",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Sabrina Carpenter Sweet Tooth",
+    "clone": "Paris Corner Qissa Delicious",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Paris Corner Qissa Pink",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue",
+    "clone": "Paris Corner Qissa Blue",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Royal Oud",
+    "clone": "Ministry of Oud Oud Royal",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Oud Wood",
+    "clone": "Ministry of Oud Strictly Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Silver Oud",
+    "clone": "Ministry of Oud Thai Oud",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Interlude Man",
+    "clone": "Paris Corner Killer Oud",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Epic Man",
+    "clone": "Paris Corner Killer Oud Ethic",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Lyric Man",
+    "clone": "Paris Corner Killer Oud Midnight Ecstasy",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Reflection Man",
+    "clone": "Paris Corner Killer Oud Revolution",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Akro Awake",
+    "clone": "Paris Corner Eternal Coffee",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giardini di Toscana Bianco Latte",
+    "clone": "Paris Corner Tiramisu Caramel",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Stéphane Humbert Lucas 777 God of Fire",
+    "clone": "Paris Corner Ophidian Mango Bliss",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Princess",
+    "clone": "Paris Corner Ophidian Sweet Surrender",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Tuxedo",
+    "clone": "Pendora Scents Tudor",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre",
+    "clone": "Pendora Scents Liberte",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ombre Leather",
+    "clone": "Pendora Scents Noir En Leather",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Intense",
+    "clone": "Pendora Scents Camaro",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Pendora Scents Saviour Elixir",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Lost Cherry",
+    "clone": "Pendora Scents Boozy Cherry",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne 1 Million Prive",
+    "clone": "Pendora Scents Milano Prive",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Pendora Scents Enchantment Intense",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Carlisle",
+    "clone": "Pendora Scents Wayfarer",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Abercrombie and Fitch Fierce",
+    "clone": "Ahmed Al Maghribi Kaaf",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Marc-Antoine Barrois Ganymede",
+    "clone": "Ahmed Al Maghribi Ignite Oud",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Ahmed Al Maghribi Marjaan",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle Intense",
+    "clone": "Ahmed Al Maghribi Rose Noir",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Crivelli Oud Maracuja",
+    "clone": "Ahmed Al Maghribi Hirfah",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre Intense",
+    "clone": "Ahmed Al Maghribi O'clock",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Roses Musk",
+    "clone": "Ahmed Al Maghribi Musk & Roses",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Ahmed Al Maghribi Blu Oud",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Eden Juicy Apple 01",
+    "clone": "Ahmed Al Maghribi Zeleny",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Intense Cafe",
+    "clone": "Ahmed Al Maghribi Oud & Roses",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Guidance",
+    "clone": "Ahmed Al Maghribi Marj",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Ex Nihilo Blue Talisman",
+    "clone": "Ahmed Al Maghribi Azure Royal",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Valaya",
+    "clone": "Ahmed Al Maghribi Muzn",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Carlisle",
+    "clone": "Ahmed Al Maghribi Laathani",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Ahmed Al Maghribi Bin Shaikh",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Ahmed Al Maghribi Niswah",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Ahmed Al Maghribi Summer Oud",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton L'Immensite",
+    "clone": "Ahmed Al Maghribi Ma'ani",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Ahmed Al Maghribi Al Qusar",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gio Profumo",
+    "clone": "Ahmed Al Maghribi Aqua Oud",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Viktor & Rolf Flowerbomb",
+    "clone": "Ahmed Al Maghribi Bomb",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent La Nuit de L'Homme",
+    "clone": "Ahmed Al Maghribi Oud Lavender",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Afnan 9PM Rebel",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Aqua Universalis",
+    "clone": "Afnan 9am",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Afnan 9AM Pour Femme",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Orchid",
+    "clone": "Afnan Supremacy Noir",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Velvet Orchid",
+    "clone": "Afnan Supremacy Gold",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Afnan Supremacy Purple",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Afnan Supremacy Pink",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Attrape-Rêves",
+    "clone": "Afnan Turathi Red",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal",
+    "clone": "Afnan Turathi Purple",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tiffany Tiffany & Co. Eau de Parfum",
+    "clone": "Afnan Rare Tiffany",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Afnan Historic Olmeda",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Afnan Historic Doria",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Afnan Souvenir Desert Rose",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giardini di Toscana Bianco Latte",
+    "clone": "Afnan Souvenir Blooming Bliss",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Afnan Rue Broca Théorème Homme",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus Absolu",
+    "clone": "Afnan Rue Broca Théorème Matrix",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Beau",
+    "clone": "Afnan Rue Broca Hooked Pour Homme",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Afnan Tribute Blue",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tuscan Leather",
+    "clone": "Afnan Mirsaal of Trust",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Afnan Mirsaal With Love",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Beach Hut Man",
+    "clone": "Afnan Highness III Green",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Reflection Man",
+    "clone": "Afnan Highness VI Blue",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Afnan Edict Ouddiction",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Musk Therapy",
+    "clone": "Afnan Edict Musctique",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Afnan Portrait Revival",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Afnan Portrait Abstract",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Afnan Violet Bouquet",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne 1 Million",
+    "clone": "Afnan Ornament Pour Homme",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Mon Paris",
+    "clone": "Afnan Ornament Pour Femme",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Oud Satin Mood",
+    "clone": "Swiss Arabian Shaghaf Oud Aswad",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Oajan",
+    "clone": "Swiss Arabian Shaghaf Oud Azraq",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Swiss Arabian Shaghaf Oud Royale",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Swiss Arabian Shaghaf Oud Ahmar",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme Oud Bouquet",
+    "clone": "Swiss Arabian Shaghaf Oud Elixir",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Black XS",
+    "clone": "Swiss Arabian Shaghaf",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Black XS",
+    "clone": "Swiss Arabian Shaghaf Men",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Pulp",
+    "clone": "Swiss Arabian Casablanca",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Escada Taj Sunset",
+    "clone": "Swiss Arabian Layali Rouge",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy Amarige",
+    "clone": "Swiss Arabian Noora",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Swiss Arabian Amaali",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue",
+    "clone": "Swiss Arabian Valencia",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme La Vie Est Belle",
+    "clone": "Swiss Arabian Florence",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lacoste Essential",
+    "clone": "Swiss Arabian Edge",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Swiss Arabian Edge Intense",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Swiss Arabian Pure Instinct",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Swiss Arabian Shawq",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl",
+    "clone": "Swiss Arabian Hawa",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Swiss Arabian Raaqi",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Swiss Arabian Wajd",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Swiss Arabian Gharaam",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Marc Jacobs Daisy",
+    "clone": "Swiss Arabian Yulali",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Al Haramain Amber Oud Gold 999.9 Dubai Edition",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
+    "clone": "Al Haramain Amber Oud Rouge",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Al Haramain Amber Oud Exclusif Bleu",
+    "pct": 93,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Allure Homme Sport Eau Extreme",
+    "clone": "Al Haramain Amber Oud Exclusif Sport",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle Intense",
+    "clone": "Al Haramain Amber Oud White Edition",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tiziana Terenzi Kirké",
+    "clone": "Al Haramain Amber Oud Private Edition",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Good Girl Gone Bad",
+    "clone": "Al Haramain Amber Oud Ultra Violet",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Carlisle",
+    "clone": "Al Haramain Détour Rouge",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Al Haramain L'Aventure Intense",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Al Haramain L'Aventure Rose",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Al Haramain L'Aventure Gold",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Millesime Imperial",
+    "clone": "Al Haramain L'Aventure Fraiche",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Al Haramain L'Aventure Ciel",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Oriana",
+    "clone": "Al Haramain Manege Blanche",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Blossom Love",
+    "clone": "Al Haramain Junoon Rose",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Al Haramain Junoon Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Royal Oud",
+    "clone": "Al Haramain Portfolio Imperial Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Amyris Femme",
+    "clone": "Al Haramain Portfolio Floral Sculpture",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Intense",
+    "clone": "Al Haramain Laventure Iris",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Interlude Man",
+    "clone": "Al Haramain Sheikh",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Al Haramain Night Dreams",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu de Chanel Parfum",
+    "clone": "Anfar London Fuoco",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDT",
+    "clone": "Anfar London Jewel of the Ocean",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Anfar London Saphiro",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Anfar London Smoky Wood",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gissah Perfumes Imperial Valley",
+    "clone": "Anfar London Vague",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Anfar London Artisan Blu",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Versace Eros EDP",
+    "clone": "Anfar London Azure Spirit",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Pacific Chill",
+    "clone": "Anfar London Bateig Azul",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Anfar London Intense Sport",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mancera Black Gold",
+    "clone": "Anfar London Masterpiece Black",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Anfar London Nero Velours",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Anfar London Rituals of Anfar Chef-d'Oeuvre",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Matiere Noire",
+    "clone": "Anfar London Artisan Oud",
+    "pct": 80,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Anfar London Odyssee II",
+    "pct": 80,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus Absolu",
+    "clone": "Zimaya Sharaf The Club",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Ex Nihilo Blue Talisman",
+    "clone": "Zimaya Albarari Coral",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giardini di Toscana Bianco Latte",
+    "clone": "Zimaya Tiramisu Caramel",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Male Elixir",
+    "clone": "Zimaya Inekas Solis",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Yum Boujee Marshmallow 81",
+    "clone": "Zimaya Zukhruf Pink",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Zimaya Oscar",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Zimaya Hawwa Red",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina La Rosee",
+    "clone": "Zimaya Hawwa Pink",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Zimaya Fatima Pink",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Zimaya Fatima Velvet Love",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Zimaya Rabab Gems",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tiziana Terenzi Kirké",
+    "clone": "Zimaya Rabab Gems",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Love Don't Be Shy",
+    "clone": "Zimaya A Fairy Tale",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Zimaya Grandeur",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Valaya",
+    "clone": "Zimaya Taraf White",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Zimaya Taraf Black",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Zimaya Brave Heart",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Pegasus",
+    "clone": "Zimaya Stallion",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Zimaya Ghayath",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Zimaya Ilham Al Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Musk Therapy",
+    "clone": "Zimaya Musk Is Great",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Tuxedo",
+    "clone": "Zimaya Wujood",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Zimaya Treasure",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Zimaya Cult",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Zimaya Crysta Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Orage",
+    "clone": "Maison Alhambra Jean Lowe Fraiche",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ébène Fumé",
+    "clone": "Maison Alhambra Exclusif Saffron",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Tuxedo",
+    "clone": "Maison Alhambra Kismet for Men",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Eau de Parfum",
+    "clone": "Maison Alhambra Salvo Intense",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Maison Alhambra Avant Silk",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Maison Alhambra Sceptre Bronzite",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Stéphane Humbert Lucas 777 God of Fire",
+    "clone": "Maison Alhambra Sceptre Malachite",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory",
+    "clone": "Maison Alhambra Victorioso Myth",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory Elixir",
+    "clone": "Maison Alhambra Victorioso Nero",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Scent of Peace for Him",
+    "clone": "Maison Alhambra Kingsman",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Sospiro Opera",
+    "clone": "Maison Alhambra Philos Opus Noir",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Maison Alhambra Philos Rosso",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Versace Eros",
+    "clone": "Maison Alhambra Versencia Oro",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada Paradoxe Intense",
+    "clone": "Maison Alhambra Pink Eclipse",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Stronger With You Sandalwood",
+    "clone": "Maison Alhambra Your Touch Santal",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Oriana",
+    "clone": "Maison Alhambra Reyna",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Thameen Carved Oud",
+    "clone": "Maison Alhambra Zaffiro Crafted Oud",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff More Than Words",
+    "clone": "Maison Alhambra Zaffiro Regale",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne 1 Million Parfum",
+    "clone": "Al Wataniah Kayaan Gold",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Hugo Boss Bottled Absolu",
+    "clone": "Al Wataniah Kayaan Terra",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Al Wataniah Watani",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Al Wataniah Watani Intense",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ombre Leather",
+    "clone": "Al Wataniah Watani Noir",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy L'interdit Rouge",
+    "clone": "Al Wataniah Sabah Al Ward",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Burberry Her",
+    "clone": "Al Wataniah Sabah Al Ward Sugar",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Al Wataniah Ghala",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Stronger With You Intensely",
+    "clone": "Al Wataniah Ain Emarat",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Stronger With You Intensely",
+    "clone": "Al Wataniah Bareeq Al Dhahab",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Al Wataniah Oud Mystery Intense",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Al Wataniah Ameerati",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Al Wataniah Durrat Al Aroos",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "Al Wataniah Lazuli",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Al Wataniah Shagaf Al Ward",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Oriana",
+    "clone": "Al Wataniah Tiara",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Ultra Male",
+    "clone": "Al Wataniah Attar Al Wesal",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDP",
+    "clone": "Al Wataniah Sultan Al Lail",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Al Wataniah Special Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Viktor & Rolf Flowerbomb",
+    "clone": "Al Wataniah Granada",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Al Wataniah Andalus",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Al Wataniah Hayat",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal",
+    "clone": "Al Wataniah Duha",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Atomic Rose",
+    "clone": "Al Wataniah Rose Mystery Intense",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl Midnight",
+    "clone": "Al Wataniah Amnia",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy Gentleman Society",
+    "clone": "Al Wataniah Muheeb",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Grand Soir",
+    "clone": "Fragrance World Barakkat Ambre Eve",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Cherry Smoke",
+    "clone": "Fragrance World Cherry Incense",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Electric Cherry",
+    "clone": "Fragrance World Cherry Buzz",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "Fragrance World Neroli Riviera",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana The One Luminous Night",
+    "clone": "Fragrance World The One & Only Moonlit Night",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue Eau Intense",
+    "clone": "Fragrance World Jour",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Fragrance World Enigma Deux",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Fragrance World Eclat",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mugler A*Men",
+    "clone": "Fragrance World Star Men Nebula",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mugler Alien",
+    "clone": "Fragrance World Jovian",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Sport",
+    "clone": "Fragrance World Parfum D'Hommes Sport",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Intense",
+    "clone": "Fragrance World Parfum D'Hommes Intense",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Fragrance World Just Aswad",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Mysterious Tobacco",
+    "clone": "Fragrance World Tobacco Myth",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory Elixir",
+    "clone": "Fragrance World Invicto Victorious Elixir",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Fragrance World Invicto",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Guidance",
+    "clone": "Fragrance World Signature White",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Essential Parfums Bois Impérial",
+    "clone": "Fragrance World Signature Brown",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Fragrance World Nuit",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Erolfa",
+    "clone": "Fragrance World Aventos Blue",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Erba Pura",
+    "clone": "Fragrance World Voux Turquoise",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Valentino Donna Born In Roma Intense",
+    "clone": "Fragrance World Valentia",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mancera Roses Vanille",
+    "clone": "Al Haramain Tanasuk",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Althair",
+    "clone": "Al Haramain Détour Nasr",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Al Haramain Junoon Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Interlude Man",
+    "clone": "Al Haramain Portfolio Imperial Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Al Haramain Amber Oud White Edition",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford F**cking Fabulous",
+    "clone": "Al Haramain Amber Oud Black Edition",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus Cologne",
+    "clone": "Al Haramain L'Aventure Ciel",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Roja Parfums Elysium Pour Homme",
+    "clone": "Al Haramain Amber Oud Exclusif Emerald",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gucci Bloom",
+    "clone": "Al Haramain Amber Oud Ultra Violet",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Privé Rose d'Arabie",
+    "clone": "Al Haramain Madinah",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Reflection Man",
+    "clone": "Khadlaj Shiyaaka Silver",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Khadlaj Shiyaaka Blue",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera 212 VIP Black",
+    "clone": "Khadlaj Shiyaaka Red",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Khadlaj Shiyaaka Gold",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Yum Boujee Marshmallow 81",
+    "clone": "Khadlaj Cloud Candy",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Burberry Goddess",
+    "clone": "Khadlaj Empire Victor",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Khadlaj Empire Crown",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Khadlaj Empire Regent",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Musk Therapy",
+    "clone": "Khadlaj Karus Secret Musk",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Crivelli Oud Maracuja",
+    "clone": "Khadlaj Karus Oud Fire",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "Khadlaj Gaith",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Male Le Parfum",
+    "clone": "Khadlaj Epoque Artistique",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Vanilla 28",
+    "clone": "Khadlaj Nuha",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chopard Wish",
+    "clone": "Khadlaj Hareem Al Sultan Gold",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Khadlaj Infini",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Valaya",
+    "clone": "Khadlaj Fursan White",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gio Profondo",
+    "clone": "Khadlaj Titan",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Khadlaj La Fede Intoxicate",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Yum Pistachio Gelato",
+    "clone": "Khadlaj La Fede Aura Pista",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giardini di Toscana Bianco Latte",
+    "clone": "Khadlaj La Fede Celeste",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Khadlaj Blu",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Ex Nihilo Fleur Narcotique",
+    "clone": "Khadlaj Musk Pour Narcisse",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Khadlaj Valor",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
+    "clone": "Zara Red Temptation Summer",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Zara Sunrise on the Red Sand Dunes",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Zara Sand Desert at Sunset",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Zara Fashionably London",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Wood Sage & Sea Salt",
+    "clone": "Zara Ebony Wood",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Lys 41",
+    "clone": "Zara Elegantly Tokyo",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Vanilla 28",
+    "clone": "Zara Supreme Vanilla",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Hypnotic Poison",
+    "clone": "Zara Starlight Vanilla",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Hypnotic Poison",
+    "clone": "Zara Femme",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lacoste Eau de Lacoste L.12.12 Pour Elle Sparkling",
+    "clone": "Zara Wonder Rose",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Miss Dior Blooming Bouquet",
+    "clone": "Zara Lightly Bloom",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Zara Nocturnal Life",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Lost Cherry",
+    "clone": "Zara Cherry Smoothie",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Bitter Peach",
+    "clone": "Zara Peach Glow",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Zara Bogoss Vibrant Leather",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Zara Vibrant Leather for Her",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Royal Oud",
+    "clone": "Zara Vibrant Leather Oud",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Intense",
+    "clone": "Zara Vibrant Leather Warm",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Zara Seoul Summer",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory",
+    "clone": "Zara Seoul Winter",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gucci Guilty Pour Homme",
+    "clone": "Zara Silver",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Black XS",
+    "clone": "Zara Gold",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Zara Night Pour Homme II",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent La Nuit de L'Homme",
+    "clone": "Zara Night Pour Homme III",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "Zara Rich Warm Addictive",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Ultra Male",
+    "clone": "Zara Gourmand Addict",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Zara For Him Red Edition",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Viktor & Rolf Spicebomb",
+    "clone": "Zara For Him Black Edition",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "Zara Tob/01 Tabac-Treasure",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Oud Satin Mood",
+    "clone": "Zara Magnificently Dubai",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Acqua di Parma Colonia",
+    "clone": "Zara Gracefully Madrid",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "Zara Fleur d'Oranger",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Gypsy Water",
+    "clone": "Zara Waterlily Tea Dress",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela By The Fireplace",
+    "clone": "Zara Bohemian Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Marc Jacobs Daisy",
+    "clone": "Zara Someday Sometimes",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Juicy Couture Viva La Juicy",
+    "clone": "Zara Pink Flambe",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior J'adore",
+    "clone": "Zara Tuberose",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Armaf Club de Nuit Bling",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Valaya",
+    "clone": "Armaf Club de Nuit Maleka",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Eden Sparkling Lychee 39",
+    "clone": "Armaf Odyssey Candee",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Beau Paradise Garden",
+    "clone": "Armaf Odyssey Artisto",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Male Elixir",
+    "clone": "Armaf Odyssey Revolution",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Virgin Island Water",
+    "clone": "Armaf Odyssey Ba Ha Mas",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Stéphane Humbert Lucas 777 God of Fire",
+    "clone": "Armaf Odyssey Go Mango",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Armaf Hunter Intense",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue",
+    "clone": "Armaf Tag Her",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Burberry Goddess",
+    "clone": "Armaf Tag Her Donna di Terra",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Armaf Le Parfait Azure",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Soleil Blanc",
+    "clone": "Armaf Shade",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Silver Mountain Water",
+    "clone": "Armaf Derby Club House Blanche",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Oud Wood",
+    "clone": "Armaf Niche Oud",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal Pour Homme Absolu",
+    "clone": "Armaf Check Mate King",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal Le Parfum",
+    "clone": "Armaf Check Mate Queen",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "Armaf Dubai Nights Umbra",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina La Rosee",
+    "clone": "Armaf Yum Yum",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Yum Pistachio Gelato",
+    "clone": "Armaf Delights Island Bliss",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Armaf Magnificent Pour Homme",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Roja Parfums Elysium Pour Homme",
+    "clone": "Armaf Shades Wood",
+    "pct": 82,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Banana Republic Dark Cherry & Amber",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Mysterious Tobacco",
+    "clone": "Banana Republic Tobacco & Tonka Bean",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "Banana Republic Neroli Woods",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Hermes Terre d'Hermès",
+    "clone": "Banana Republic Cypress Cedar",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Virgin Island Water",
+    "clone": "Banana Republic Vintage Green",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Oud Silk Mood",
+    "clone": "Banana Republic Oud Mosaic",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Bal d'Afrique",
+    "clone": "Banana Republic Linen Vetiver",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "Banana Republic Black Walnut",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Fahrenheit",
+    "clone": "Banana Republic Cordovan",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Banana Republic Slate",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Calvin Klein CK One Shock",
+    "clone": "Banana Republic Classic",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Green Irish Tweed",
+    "clone": "Banana Republic Grassland",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Silver Mountain Water",
+    "clone": "Banana Republic Metal Rain",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Blanche",
+    "clone": "Banana Republic Pure White",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Banana Republic Peony & Peppercorn",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Banana Republic Midnight Hour",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Frederic Malle Carnal Flower",
+    "clone": "Banana Republic Tuberose Overdose",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Soleil Blanc",
+    "clone": "Banana Republic Gardenia & Cardamom",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy Very Irresistible",
+    "clone": "Banana Republic Rosewood",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Clinique Happy",
+    "clone": "Banana Republic W",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Platinum Égoïste",
+    "clone": "Banana Republic M",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Banana Republic Modern Man",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Banana Republic Modern Woman",
+    "pct": 84,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Noir Extreme",
+    "clone": "Ard Al Zaafaran Oud 24 Hours Majestic Gold",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Allure Homme Sport",
+    "clone": "Ard Al Zaafaran Al Dirgham",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Althair",
+    "clone": "Ard Al Zaafaran Al Dirgham Special Edition",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne 1 Million Lucky",
+    "clone": "Ard Al Zaafaran Mousuf",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Ard Al Zaafaran Mousuf Ramadi",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Ard Al Zaafaran Mousuf Wardi",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Ard Al Zaafaran Bint Hooran Rose Passion",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Ard Al Zaafaran Shams Al Emarat Khususi",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Ard Al Zaafaran Shams Al Emarat Khususi Red Oud",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Oud Satin Mood",
+    "clone": "Ard Al Zaafaran Teef Al Hub",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Miss Dior Blooming Bouquet",
+    "clone": "Ard Al Zaafaran Rose Paris",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chopard Wish",
+    "clone": "Ard Al Zaafaran Hareem Al Sultan",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Allure Homme Sport",
+    "clone": "Ard Al Zaafaran Dirham",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme La Vie Est Belle",
+    "clone": "Ard Al Zaafaran Dirham Ward",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Olympéa",
+    "clone": "Ard Al Zaafaran Jazzab Gold",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Ard Al Zaafaran I Am The Queen",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Ard Al Zaafaran Saheb",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Imagination",
+    "clone": "Ard Al Zaafaran Saheb Intense",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Intense Tiare",
+    "clone": "Ard Al Zaafaran Turab Al Dhahab",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Guidance",
+    "clone": "Ard Al Zaafaran Mithqal",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Black Opium",
+    "clone": "Ard Al Zaafaran Dar Al Hae",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Ard Al Zaafaran Ejaazi",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent La Nuit de L'Homme Bleu Électrique",
+    "clone": "Ard Al Zaafaran Ejaazi Intensive Silver",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Ard Al Zaafaran Safeer Al Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mancera Roses Vanille",
+    "clone": "Ard Al Zaafaran Raghba",
+    "pct": 85,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Myslf L'Absolu",
+    "clone": "Riiffs Virtus",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Arabians Tonka",
+    "clone": "Riiffs Momento",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Arabians Tonka",
+    "clone": "Riiffs Momento Liquid Gold",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mind Games Queening",
+    "clone": "Riiffs Zenith",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giardini di Toscana Bianco Latte",
+    "clone": "Riiffs Noor",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu de Chanel L'Exclusif",
+    "clone": "Riiffs Seasons Drift",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Goldfield & Banks Ingenious Ginger",
+    "clone": "Riiffs Taif",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Casamorati Lira",
+    "clone": "Riiffs Fleurie Emerald",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "Riiffs Golden Elixir Reserve",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory Elixir",
+    "clone": "Riiffs Imperial Noir",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Sì Passione",
+    "clone": "Riiffs Imperial Rouge",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Because It's You",
+    "clone": "Riiffs Wonder of You",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Oud For Greatness",
+    "clone": "Riiffs Goodness Oud",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Side Effect",
+    "clone": "Riiffs Goodness Oud Purple Wave",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Riiffs Forever Absolu",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Black Saffron",
+    "clone": "Riiffs Accord Homme",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Guerlain Insolence",
+    "clone": "Riiffs Accord Femme",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada L'Homme",
+    "clone": "Riiffs Avant Garde",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "Riiffs Azure Nuit",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Riiffs Bleu Absolu",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Homme Intense",
+    "clone": "Riiffs Elegant",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ombre Leather",
+    "clone": "Riiffs Exotic Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "Riiffs Noble Oud",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Riiffs Masculin Leather",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDP",
+    "clone": "Riiffs Decadent Noir",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Riiffs Bella Rouge",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre",
+    "clone": "Riiffs Bella Rouge Intenso",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Love Don't Be Shy",
+    "clone": "Riiffs Ciao Pour Femme",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal",
+    "clone": "Riiffs Rose de Soleil",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Riiffs Dominant",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Azzaro Chrome",
+    "clone": "Riiffs Cruise",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Black XS",
+    "clone": "Riiffs Café Noir",
+    "pct": 86,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Greenley",
+    "clone": "French Avenue Aether Extrait",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Billie Eilish No. 1",
+    "clone": "Lattafa Nebras",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Male Elixir",
+    "clone": "Lattafa Kingdom",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Zimaya Royal Paragon",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Paragon",
+    "clone": "French Avenue Paradigm Extrait",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Victory",
+    "clone": "Dumont Nitro White",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Paco Rabanne Invictus Aqua",
+    "clone": "Rayhaan Pacific Aura",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Roja Parfums Elysium Pour Homme",
+    "clone": "French Avenue Imperium",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
     }
   }
 ]
