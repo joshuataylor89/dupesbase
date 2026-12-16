@@ -1,3 +1,10 @@
+var FZS = [['one million', '1 million'], ['supermacy', 'supremacy'], ['elexir', 'elixir'], ['texedo', 'tuxedo'], ['valantino', 'valentino'], ['born in rome', 'born in roma'], ['blue de chanel', 'bleu de chanel'], ['creed aventis', 'creed aventus'], ['lataffa', 'lattafa'], ['latafa', 'lattafa'], ['bujairimi', 'bujairami'], ['ysl', 'yves saint laurent'], ['d&g', 'dolce and gabbana'], ['jpg', 'jean paul gaultier'], ['pdm', 'parfums de marly'], ['mfk', 'maison francis kurkdjian'], ['cdnim', 'club de nuit intense man'], ['br540', 'baccarat rouge 540'], ['br 540', 'baccarat rouge 540']];
+function fzN(s) { s = (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/&/g, ' and ').replace(/['’]/g, '').replace(/[^a-z0-9.]+/g, ' ').replace(/\s+/g, ' ').trim(); return s; }
+function fzQ(s) { s = ' ' + fzN(s) + ' '; for (var i = 0; i < FZS.length; i++) s = s.split(' ' + fzN(FZS[i][0]) + ' ').join(' ' + FZS[i][1] + ' '); return s.trim(); }
+function fzE1(a, b) { if (Math.abs(a.length - b.length) > 1) return false; var i = 0, j = 0, e = 0; while (i < a.length && j < b.length) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (a.length > b.length) i++; else if (b.length > a.length) j++; else if (a[i + 1] === b[j] && a[i] === b[j + 1]) { i += 2; j += 2; } else { i++; j++; } } return e + (a.length - i) + (b.length - j) <= 1; }
+function fzW(hay, w) { if (hay.indexOf(w) > -1 || hay.replace(/ /g, '').indexOf(w) > -1) return true; if (w.length < 5) return false; var ws = hay.split(' '); for (var i = 0; i < ws.length; i++) { if (fzE1(ws[i], w) || (ws[i].length > w.length && fzE1(ws[i].slice(0, w.length), w) && w.length >= 6)) return true; } return false; }
+function fzM(hay, q) { var w = q ? q.split(' ') : []; for (var i = 0; i < w.length; i++) if (!fzW(hay, w[i])) return false; return true; }
+
 (function () {
   var CFG = window.HH_DATA;
   if (!CFG) return;
@@ -27,7 +34,7 @@
   var LEAF = FACETS.filter(function (f) { return !f.na; });
   D.forEach(function (d) {
     d._v = {}; LEAF.forEach(function (f) { d._v[f.k] = f.v(d); });
-    d._s = (d.full + ' ' + d.brand + ' ' + allNotes(d).join(' ') + ' ' + d.accords.join(' ') + ' ' + d.gender + ' ' + d.conc + ' ' + d.tier).toLowerCase();
+    d._s = fzN(d.full + ' ' + d.brand + ' ' + (d.aliases || []).join(' ') + ' ' + allNotes(d).join(' ') + ' ' + d.accords.join(' ') + ' ' + d.gender + ' ' + d.conc + ' ' + d.tier);
   });
   LEAF.forEach(function (f) {
     var c = {}; D.forEach(function (d) { d._v[f.k].forEach(function (x) { c[x] = (c[x] || 0) + 1; }); });
@@ -52,8 +59,7 @@
     return a.full.localeCompare(b.full);
   }
   function matches(d) {
-    var q = state.q.trim().toLowerCase(), words = q ? q.split(/\s+/) : [];
-    for (var i = 0; i < words.length; i++) if (d._s.indexOf(words[i]) < 0) return false;
+    if (!fzM(d._s, fzQ(state.q))) return false;
     for (var j = 0; j < LEAF.length; j++) {
       var f = LEAF[j], sel = Object.keys(state.sel[f.k]);
       if (!sel.length) continue;
@@ -67,8 +73,8 @@
   function filteredPairs() {
     var list = PR.filter(function (p) { return matches(BY[p.a]) || matches(BY[p.b]); });
     // a search word must match at least one side; facets can match either side
-    var q = state.q.trim().toLowerCase();
-    if (q) { var w = q.split(/\s+/); list = list.filter(function (p) { var s = BY[p.a]._s + ' ' + BY[p.b]._s; return w.every(function (x) { return s.indexOf(x) > -1; }); }); }
+    var q = fzQ(state.q);
+    if (q) list = list.filter(function (p) { return fzM(BY[p.a]._s + ' ' + BY[p.b]._s, q); });
     return list.sort(function (x, y) {
       if (state.sort === 'ovl') return (y.main == null ? -1 : y.main) - (x.main == null ? -1 : x.main);
       if (state.sort === 'plo') return tierRank(BY[x.b].tier) - tierRank(BY[y.b].tier) || BY[x.a].full.localeCompare(BY[y.a].full);
