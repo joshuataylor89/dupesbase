@@ -22,7 +22,11 @@
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Al Haramain Amber Oud Aqua Dubai",
-  "pct": 95
+  "pct": 87,
+  "source": {
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
+  }
  },
  {
   "original": "Paco Rabanne Invictus Victory",
@@ -1435,9 +1439,9 @@
  {
   "original": "Louis Vuitton Imagination",
   "clone": "French Avenue Essence de Blanc EDP",
-  "pct": 92,
+  "pct": 80,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
@@ -1449,16 +1453,20 @@
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Jo Milano Game of Spades Full House",
-  "pct": 94,
+  "pct": 91,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Arabiyat Prestige Marwa",
-  "pct": 90
+  "pct": 96,
+  "source": {
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
+  }
  },
  {
   "original": "Kilian Angels' Share",
@@ -2506,19 +2514,19 @@
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Rasasi Hawas Kobra",
-  "pct": 90,
+  "pct": 92,
   "source": {
-   "name": "Chaos Fragrances: Louis Vuitton Imagination clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
-   "url": "https://www.chaosfragrances.com/clones/louis-vuitton-imagination"
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Lattafa Art of Arabia I",
-  "pct": 91,
+  "pct": 86,
   "source": {
-   "name": "Dupe Archive brand dupe list (reported match; not our testing)",
-   "url": "https://dupearchive.com/perfume/lattafa-art-of-arabia-i"
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
   }
  },
  {
@@ -2526,17 +2534,17 @@
   "clone": "Arabiyat Prestige Marwa Extrait",
   "pct": 93,
   "source": {
-   "name": "Chaos Fragrances: Louis Vuitton Imagination clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
-   "url": "https://www.chaosfragrances.com/clones/louis-vuitton-imagination"
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Bujairami Hectic",
-  "pct": 94,
+  "pct": 89,
   "source": {
-   "name": "Chaos Fragrances: Louis Vuitton Imagination clones (listed as an alternative; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
-   "url": "https://www.chaosfragrances.com/clones/louis-vuitton-imagination"
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
   }
  },
  {
@@ -23494,45 +23502,45 @@
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Junaid Perfumes Sanaya",
-  "pct": null,
+  "pct": 90,
   "source": {
-   "name": "Pairing supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Alezz Oud Hersh 2",
-  "pct": null,
+  "pct": 83,
   "source": {
-   "name": "Pairing supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Mykonos Inception",
-  "pct": null,
+  "pct": 95,
   "source": {
-   "name": "Pairing supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Montagne Parfums Imaginary",
-  "pct": null,
+  "pct": 85,
   "source": {
-   "name": "Pairing supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Louis Vuitton Imagination",
   "clone": "Ibraheem Al Qurashi French Tobacco",
-  "pct": null,
+  "pct": 94,
   "source": {
-   "name": "Pairing supplied to DupesBase (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  }
