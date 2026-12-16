@@ -326,7 +326,7 @@
     "name": "9PM",
     "brand": "Afnan",
     "role": "alternative",
-    "year": 0,
+    "year": 2015,
     "concentration": "",
     "gender": "Men",
     "size": "100 ml (3.4 oz)",
@@ -421,7 +421,7 @@
     "name": "Yara",
     "brand": "Lattafa",
     "role": "alternative",
-    "year": 0,
+    "year": 2020,
     "concentration": "EDP",
     "gender": "Women",
     "size": "100 ml (3.4 oz)",
@@ -463,10 +463,30 @@
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Apple",
+      "Bergamot",
+      "Blackcurrant",
+      "Pineapple"
+    ],
+    "heart": [
+      "Birch",
+      "Juniper berry",
+      "Moroccan jasmine",
+      "Patchouli",
+      "Rose"
+    ],
+    "base": [
+      "Ambergris",
+      "Musk",
+      "Oakmoss"
+    ],
+    "accords": [
+      "Citrus",
+      "Spicy",
+      "Fruity",
+      "Woody"
+    ],
     "season": [],
     "similarTo": "Aventus",
     "reported": 68,
@@ -474,10 +494,10 @@
       "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
       "url": "/about/#similarity"
     },
-    "notesNote": "Published notes have not been added yet.",
+    "notesNote": "Notes as listed on Parfumo.",
     "source": {
-      "name": "Brand page: Montagne Parfums",
-      "url": "https://www.montagneparfums.com/fragrance/pineapple-intense"
+      "name": "Parfumo: Pineapple Intense Montagne Parfums",
+      "url": "https://www.parfumo.com/Perfumes/montagne-parfums/pineapple-intense"
     }
   },
   {
@@ -832,21 +852,43 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Black cherry",
+      "Saffron"
+    ],
+    "heart": [
+      "Frankincense",
+      "Amyris",
+      "Osmanthus"
+    ],
+    "base": [
+      "Balsam",
+      "Cypriol",
+      "Gaiac wood",
+      "Styrax"
+    ],
+    "accords": [
+      "Fruity",
+      "Sweet",
+      "Smoky",
+      "Spicy",
+      "Woody"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: La Collection d'antiquités 1505 Lattafa Pride",
+      "url": "https://www.parfumo.com/Perfumes/lattafa-pride/la-collection-d-antiquites-1505"
+    }
   },
   {
     "name": "The Most Wanted",
     "brand": "Azzaro",
     "role": "original",
-    "year": 0,
+    "year": 2022,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -1044,15 +1086,35 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Lemon",
+      "Pink pepper"
+    ],
+    "heart": [
+      "Frankincense",
+      "Lavender"
+    ],
+    "base": [
+      "Amber",
+      "Tonka bean",
+      "Vanilla"
+    ],
+    "accords": [
+      "Spicy",
+      "Sweet",
+      "Smoky",
+      "Woody",
+      "Leathery"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Victorioso Nero Maison Alhambra",
+      "url": "https://www.parfumo.com/Perfumes/maison-alhambra/victorioso-nero"
+    }
   },
   {
     "name": "Scandal Pour Homme",
@@ -1095,9 +1157,9 @@
     "name": "Odyssey Mandarin Sky",
     "brand": "Armaf",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "EDP",
-    "gender": "",
+    "gender": "Men",
     "size": "100 ml",
     "tier": "Not rated",
     "top": [
@@ -1116,7 +1178,13 @@
       "Cedar",
       "Vetiver"
     ],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Creamy",
+      "Fruity",
+      "Citrus",
+      "Synthetic"
+    ],
     "season": [],
     "notesNote": "Notes as listed in a line-up of the Armaf Odyssey range supplied to Dupes Base.",
     "source": {
@@ -2951,17 +3019,38 @@
     "name": "Pride Vintage Radio",
     "brand": "Lattafa",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Bergamot",
+      "Lavender",
+      "Sage"
+    ],
+    "heart": [
+      "Plum",
+      "Palo Santo",
+      "Black pepper"
+    ],
+    "base": [
+      "Amberwood",
+      "Sandalwood"
+    ],
+    "accords": [
+      "Sweet",
+      "Creamy",
+      "Fruity",
+      "Woody",
+      "Spicy"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Vintage Radio Lattafa Pride 2023",
+      "url": "https://www.parfumo.com/Perfumes/lattafa-pride/vintage-radio"
+    }
   },
   {
     "name": "Le Male Elixir",
@@ -3124,7 +3213,7 @@
     "name": "Uomo Born in Roma",
     "brand": "Valentino",
     "role": "original",
-    "year": 0,
+    "year": 2019,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -3132,9 +3221,27 @@
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Synthetic",
+      "Fresh",
+      "Fruity",
+      "Spicy"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Parfumo lists these notes without top, heart and base layers, so they are shown as one list.",
+    "flat": [
+      "Salt",
+      "Violet leaf absolute",
+      "Woody notes",
+      "Ginger",
+      "Vetiver",
+      "Sage"
+    ],
+    "source": {
+      "name": "Parfumo: Valentino Uomo Born In Roma Valentino 2019",
+      "url": "https://www.parfumo.com/Perfumes/Valentino/valentino-uomo-born-in-roma"
+    }
   },
   {
     "name": "Voyage Brown",
@@ -3633,13 +3740,19 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Fresh",
+      "Aquatic",
+      "Sweet",
+      "Synthetic",
+      "Woody"
+    ],
     "season": [],
     "notesNote": "Published notes have not been added yet."
   },
@@ -4760,22 +4873,6 @@
     }
   },
   {
-    "name": "BIR Coral Fantasy",
-    "brand": "Valentino",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "Unisex",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet."
-  },
-  {
     "name": "Jasoor",
     "brand": "Lattafa",
     "role": "alternative",
@@ -4982,17 +5079,41 @@
     "name": "Eros",
     "brand": "Versace",
     "role": "original",
-    "year": 0,
+    "year": 2012,
     "concentration": "",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Green apple",
+      "Mint",
+      "Italian lemon"
+    ],
+    "heart": [
+      "Venezuelan tonka bean",
+      "Ambroxan",
+      "Geranium"
+    ],
+    "base": [
+      "Bourbon vanilla",
+      "Atlas cedar",
+      "Virginia cedar",
+      "Oakmoss",
+      "Vetiver"
+    ],
+    "accords": [
+      "Sweet",
+      "Fresh",
+      "Synthetic",
+      "Fruity",
+      "Citrus"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Eros Versace 2012 Eau de Toilette",
+      "url": "https://www.parfumo.com/Perfumes/Versace/Eros_Eau_de_Toilette"
+    }
   },
   {
     "name": "Imperial Blue",
@@ -5090,18 +5211,39 @@
     "name": "Bad Boy Cobalt",
     "brand": "Carolina Herrera",
     "role": "original",
-    "year": 0,
+    "year": 2022,
     "concentration": "",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Pink pepper",
+      "Lavender"
+    ],
+    "heart": [
+      "Black plum",
+      "Egyptian geranium"
+    ],
+    "base": [
+      "Cedarwood",
+      "Truffle",
+      "Vetiver",
+      "Oak"
+    ],
+    "accords": [
+      "Fresh",
+      "Synthetic",
+      "Sweet",
+      "Fruity",
+      "Woody"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "asin": "B0D5HTHM5M"
+    "notesNote": "Notes as listed on Parfumo.",
+    "asin": "B0D5HTHM5M",
+    "source": {
+      "name": "Parfumo: Bad Boy Cobalt Carolina Herrera 2022",
+      "url": "https://www.parfumo.com/Perfumes/Carolina_Herrera/bad-boy-cobalt"
+    }
   },
   {
     "name": "Shiyaaka Shadow",
@@ -5322,17 +5464,39 @@
     "name": "Mango Skin",
     "brand": "Vilhelm Parfumerie",
     "role": "original",
-    "year": 0,
+    "year": 2018,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Mango",
+      "Blackberry",
+      "Black pepper"
+    ],
+    "heart": [
+      "Black lotus",
+      "Jasmine",
+      "Wild iris"
+    ],
+    "base": [
+      "Sugar",
+      "Patchouli",
+      "Vanilla"
+    ],
+    "accords": [
+      "Fruity",
+      "Sweet",
+      "Floral",
+      "Fresh",
+      "Synthetic"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Mango Skin Vilhelm Parfumerie 2018",
+      "url": "https://www.parfumo.com/Perfumes/Vilhelm_Parfumerie/Mango_Skin"
+    }
   },
   {
     "name": "Aura Manga Splash",
@@ -5884,17 +6048,37 @@
     "name": "Voce Viva",
     "brand": "Valentino",
     "role": "original",
-    "year": 0,
+    "year": 2020,
     "concentration": "",
     "gender": "Women",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Mandarin orange",
+      "Italian bergamot",
+      "Ginger"
+    ],
+    "heart": [
+      "Orange blossom absolute",
+      "Yellow gardenia"
+    ],
+    "base": [
+      "Vanilla",
+      "Crystallised moss"
+    ],
+    "accords": [
+      "Sweet",
+      "Floral",
+      "Fruity",
+      "Fresh",
+      "Citrus"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Voce Viva Valentino 2020 Eau de Parfum",
+      "url": "https://www.parfumo.com/Perfumes/Valentino/voce-viva"
+    }
   },
   {
     "name": "Voices",
@@ -6066,7 +6250,7 @@
     "name": "Insurrection II Wild",
     "brand": "Reyane Tradition",
     "role": "alternative",
-    "year": 0,
+    "year": 2013,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -6808,7 +6992,7 @@
     "name": "Gigglepuff",
     "brand": "Hekayat Attar",
     "role": "alternative",
-    "year": 0,
+    "year": 2024,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
@@ -8535,15 +8719,30 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Spicy",
+      "Leathery",
+      "Sweet",
+      "Floral",
+      "Oriental"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Parfumo lists these notes without top, heart and base layers, so they are shown as one list.",
+    "flat": [
+      "Violet",
+      "Leather",
+      "Pepper"
+    ],
+    "source": {
+      "name": "Parfumo: Night pour Homme Zara",
+      "url": "https://www.parfumo.com/Perfumes/Zara/night-pour-homme"
+    }
   },
   {
     "name": "Vanilla Powder",
@@ -9159,17 +9358,40 @@
     "name": "K EDT",
     "brand": "Dolce&Gabbana",
     "role": "original",
-    "year": 0,
+    "year": 2019,
     "concentration": "",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Juniper berry",
+      "Blood orange",
+      "Sicilian lemon"
+    ],
+    "heart": [
+      "Provençal lavender",
+      "Geranium",
+      "Chili",
+      "Clary sage"
+    ],
+    "base": [
+      "Patchouli",
+      "Cedarwood",
+      "Vetiver"
+    ],
+    "accords": [
+      "Fresh",
+      "Synthetic",
+      "Citrus",
+      "Spicy",
+      "Woody"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: K Dolce & Gabbana 2019 Eau de Toilette",
+      "url": "https://www.parfumo.com/Perfumes/Dolce_Gabbana/k-eau-de-toilette"
+    }
   },
   {
     "name": "Kingsman",
@@ -9579,15 +9801,39 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Grapefruit",
+      "Bergamot",
+      "Neroli"
+    ],
+    "heart": [
+      "Nutmeg",
+      "Woody notes",
+      "Jasmine",
+      "Saffron"
+    ],
+    "base": [
+      "Leather",
+      "Amber",
+      "Sandalwood",
+      "Vetiver"
+    ],
+    "accords": [
+      "Woody",
+      "Fresh",
+      "Leathery",
+      "Spicy",
+      "Sweet"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Excellus Men Armaf",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/excellus-men"
+    }
   },
   {
     "name": "1 Million Prive",
@@ -12110,7 +12356,7 @@
     "name": "Crimson",
     "brand": "Rayhaan",
     "role": "alternative",
-    "year": 0,
+    "year": 2025,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -13097,15 +13343,39 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Amalfi lemon",
+      "Lavender",
+      "Lemon zest"
+    ],
+    "heart": [
+      "Earthy notes",
+      "Patchouli",
+      "Apple",
+      "Lavender",
+      "Smoke"
+    ],
+    "base": [
+      "Lavender",
+      "Vanilla",
+      "Vetiver"
+    ],
+    "accords": [
+      "Powdery",
+      "Synthetic",
+      "Spicy",
+      "Gourmand",
+      "Sweet"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Iconic Sapil",
+      "url": "https://www.parfumo.com/Perfumes/Sapil/iconic"
+    }
   },
   {
     "name": "Russian Leather",
@@ -13737,17 +14007,43 @@
     "name": "Dylan Blue Pour Homme",
     "brand": "Versace",
     "role": "original",
-    "year": 0,
+    "year": 2016,
     "concentration": "",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Aquatic notes",
+      "Calabrian bergamot",
+      "Grapefruit",
+      "Fig leaf"
+    ],
+    "heart": [
+      "Ambrox",
+      "Black pepper",
+      "Papyrus",
+      "Patchouli",
+      "Violet leaf"
+    ],
+    "base": [
+      "Frankincense",
+      "Musk",
+      "Tonka bean",
+      "Saffron"
+    ],
+    "accords": [
+      "Fresh",
+      "Aquatic",
+      "Citrus",
+      "Synthetic",
+      "Spicy"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Versace pour Homme Dylan Blue Versace 2016 Eau de Toilette",
+      "url": "https://www.parfumo.com/Perfumes/Versace/Versace_pour_Homme_Dylan_Blue_Eau_de_Toilette"
+    }
   },
   {
     "name": "Historic Olmeda",
@@ -13799,7 +14095,7 @@
     "name": "Vanilla Sex",
     "brand": "Tom Ford",
     "role": "original",
-    "year": 0,
+    "year": 2023,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
@@ -13807,9 +14103,27 @@
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Creamy",
+      "Gourmand",
+      "Powdery",
+      "Animal"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Parfumo lists these notes without top, heart and base layers, so they are shown as one list.",
+    "flat": [
+      "Vanilla absolute",
+      "Animalic notes",
+      "Indian vanilla",
+      "Jasmine absolute",
+      "Orris root",
+      "Sandalwood"
+    ],
+    "source": {
+      "name": "Parfumo: Vanilla Sex Vanilla Tom Ford 2023 Eau de Parfum",
+      "url": "https://www.parfumo.com/Perfumes/Tom_Ford/vanilla-sex-vanilla-eau-de-parfum"
+    }
   },
   {
     "name": "Sensual Vanilla",
@@ -13976,7 +14290,7 @@
     "name": "Odyssey Aqua",
     "brand": "Armaf",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "EDP",
     "gender": "Men",
     "size": "100 ml",
@@ -14136,7 +14450,7 @@
     "name": "Hunter Men",
     "brand": "Armaf",
     "role": "alternative",
-    "year": 0,
+    "year": 2012,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -17618,7 +17932,7 @@
     "name": "Bound For Men",
     "brand": "Sapil",
     "role": "alternative",
-    "year": 0,
+    "year": 2019,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -17775,7 +18089,7 @@
     "name": "Shaghaf Oud",
     "brand": "Swiss Arabian",
     "role": "alternative",
-    "year": 0,
+    "year": 2016,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
@@ -18664,7 +18978,7 @@
     "name": "Epoque Artistique",
     "brand": "Khadlaj",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
@@ -19024,17 +19338,43 @@
     "name": "Cedrat Essence",
     "brand": "Emir",
     "role": "alternative",
-    "year": 0,
+    "year": 2021,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Bergamot",
+      "Blackcurrant",
+      "Sicilian lemon",
+      "Spicy notes"
+    ],
+    "heart": [
+      "Patchouli",
+      "Fruity notes",
+      "Water jasmine"
+    ],
+    "base": [
+      "Cedar",
+      "Moss",
+      "Sandalwood",
+      "Vanilla",
+      "White musk",
+      "Leather"
+    ],
+    "accords": [
+      "Citrus",
+      "Sweet",
+      "Fruity",
+      "Fresh",
+      "Woody"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Cedrat Essence Emir 2021",
+      "url": "https://www.parfumo.com/Perfumes/emir/cedrat-essence"
+    }
   },
   {
     "name": "Angels' Share Paradis",
@@ -19284,7 +19624,7 @@
     "name": "The Most Wanted Parfum",
     "brand": "Azzaro",
     "role": "original",
-    "year": 0,
+    "year": 2022,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -20089,7 +20429,7 @@
     "role": "alternative",
     "year": 0,
     "concentration": "EDP",
-    "gender": "",
+    "gender": "Men",
     "size": "100 ml",
     "tier": "Not rated",
     "top": [
@@ -20111,7 +20451,13 @@
       "Vetiver",
       "Tonka Bean"
     ],
-    "accords": [],
+    "accords": [
+      "Fresh",
+      "Citrus",
+      "Fruity",
+      "Sweet",
+      "Synthetic"
+    ],
     "season": [],
     "notesNote": "Notes as listed in a line-up of the Armaf Odyssey range supplied to Dupes Base.",
     "source": {
@@ -20363,7 +20709,7 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [],
@@ -21898,7 +22244,7 @@
     "name": "Al Noble Safeer",
     "brand": "Lattafa",
     "role": "alternative",
-    "year": 0,
+    "year": 2022,
     "concentration": "",
     "gender": "Unisex",
     "size": "",
@@ -24183,17 +24529,44 @@
     "name": "Coco Mademoiselle",
     "brand": "Chanel",
     "role": "original",
-    "year": 0,
+    "year": 2001,
     "concentration": "",
     "gender": "Women",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Orange",
+      "Mandarin orange",
+      "Bergamot",
+      "Orange blossom"
+    ],
+    "heart": [
+      "Jasmine",
+      "Mimosa",
+      "Rose",
+      "Ylang-ylang"
+    ],
+    "base": [
+      "Patchouli",
+      "Vetiver",
+      "White musk",
+      "Opoponax",
+      "Tonka bean",
+      "Vanilla"
+    ],
+    "accords": [
+      "Floral",
+      "Sweet",
+      "Fresh",
+      "Fruity",
+      "Powdery"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Coco Mademoiselle Chanel 2001 Eau de Parfum",
+      "url": "https://www.parfumo.com/Perfumes/Chanel/Coco_Mademoiselle"
+    }
   },
   {
     "name": "Woody Oakmoss",
@@ -24204,12 +24577,33 @@
     "gender": "Women",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Bergamot",
+      "Orange",
+      "Peach"
+    ],
+    "heart": [
+      "Jasmine",
+      "Patchouli",
+      "Rose"
+    ],
+    "base": [
+      "Oakmoss",
+      "Vanilla",
+      "Vetiver"
+    ],
+    "accords": [
+      "Citrus",
+      "Powdery",
+      "Fresh",
+      "Floral"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Woody Oakmoss Dossier",
+      "url": "https://www.parfumo.com/Perfumes/dossier/woody-oakmoss"
+    }
   },
   {
     "name": "Donna Born in Roma",
@@ -25112,17 +25506,40 @@
     "name": "Applejuice",
     "brand": "Zara",
     "role": "alternative",
-    "year": 0,
+    "year": 2012,
     "concentration": "",
     "gender": "Women",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Apple",
+      "Pink grapefruit",
+      "Orange"
+    ],
+    "heart": [
+      "Violet",
+      "Jasmine",
+      "Peony",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "accords": [
+      "Fresh",
+      "Fruity",
+      "Floral",
+      "Citrus",
+      "Sweet"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Applejuice Zara Day Collection: 05 - Applejuice Zara 2012 Eau de Toilette",
+      "url": "https://www.parfumo.com/Perfumes/Zara/applejuice-zara-day-collection-05-applejuice-eau-de-toilette"
+    }
   },
   {
     "name": "Un Jardin Sur Le Nil",
@@ -25239,17 +25656,36 @@
     "name": "Sublime Epoque",
     "brand": "Zara",
     "role": "alternative",
-    "year": 0,
+    "year": 2021,
     "concentration": "",
     "gender": "Women",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Bergamot"
+    ],
+    "heart": [
+      "Orange blossom",
+      "Tuberose",
+      "Jasmine"
+    ],
+    "base": [
+      "Vanilla",
+      "Cedarwood"
+    ],
+    "accords": [
+      "Floral",
+      "Sweet",
+      "Creamy",
+      "Powdery",
+      "Citrus"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Sublime Epoque Zara 2021",
+      "url": "https://www.parfumo.com/Perfumes/Zara/sublime-epoque"
+    }
   },
   {
     "name": "Cheirosa '68",
@@ -25461,7 +25897,7 @@
     "name": "Miss Dior (2026 Edition)",
     "brand": "Dior",
     "role": "original",
-    "year": 0,
+    "year": 2026,
     "concentration": "",
     "gender": "Women",
     "size": "",
@@ -25469,7 +25905,13 @@
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Floral",
+      "Powdery",
+      "Sweet",
+      "Creamy",
+      "Gourmand"
+    ],
     "season": [],
     "notesNote": "Published notes have not been added yet."
   },
@@ -25485,9 +25927,25 @@
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Floral",
+      "Fresh",
+      "Citrus",
+      "Aquatic"
+    ],
     "season": [],
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Parfumo lists these notes without top, heart and base layers, so they are shown as one list.",
+    "flat": [
+      "Bergamot",
+      "Cardamom",
+      "Jasmine",
+      "Lotus",
+      "Sandalwood"
+    ],
+    "source": {
+      "name": "Parfumo: Nude Bouquet Zara",
+      "url": "https://www.parfumo.com/Perfumes/Zara/nude-bouquet"
+    }
   },
   {
     "name": "Rosie",
@@ -25944,7 +26402,7 @@
     "name": "Odyssey Candee",
     "brand": "Armaf",
     "role": "alternative",
-    "year": 0,
+    "year": 2024,
     "concentration": "EDP",
     "gender": "Women",
     "size": "100 ml",
@@ -30583,14 +31041,28 @@
     "name": "Poseidon's Elixir 13N",
     "brand": "The Dua Brand",
     "role": "alternative",
-    "year": 0,
+    "year": 2025,
     "concentration": "Extrait",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
+    "top": [
+      "Apple",
+      "Bergamot",
+      "Blackcurrant",
+      "Pineapple"
+    ],
+    "heart": [
+      "Birch",
+      "Jasmine",
+      "Patchouli"
+    ],
+    "base": [
+      "Ambergris",
+      "Musk",
+      "Oakmoss",
+      "Vanilla"
+    ],
     "accords": [],
     "season": [],
     "similarTo": "Aventus",
@@ -30599,7 +31071,11 @@
       "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
       "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
     },
-    "notesNote": "Published notes have not been added yet."
+    "notesNote": "Notes as listed on Parfumo.",
+    "source": {
+      "name": "Parfumo: Poseidon's Elixir 13N The Dua Brand 2025",
+      "url": "https://www.parfumo.com/Perfumes/the-dua-brand/poseidon-s-elixir-13n"
+    }
   },
   {
     "name": "Fougere Bergamot",
@@ -30607,7 +31083,7 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -30637,9 +31113,9 @@
     "name": "His Bleu Welsh Sea",
     "brand": "The Dua Brand",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [],
@@ -30671,9 +31147,9 @@
     "name": "Stronger Welsh Sea's OG Aspiration",
     "brand": "The Dua Brand",
     "role": "alternative",
-    "year": 0,
+    "year": 2023,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [],
@@ -30734,7 +31210,7 @@
     "name": "Royal Oud",
     "brand": "Creed",
     "role": "original",
-    "year": 0,
+    "year": 2011,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -30753,7 +31229,13 @@
       "Benzoin",
       "Cedarwood"
     ],
-    "accords": [],
+    "accords": [
+      "Woody",
+      "Spicy",
+      "Fresh",
+      "Smoky",
+      "Resinous"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -30767,13 +31249,19 @@
     "role": "alternative",
     "year": 0,
     "concentration": "",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Synthetic",
+      "Fresh",
+      "Woody",
+      "Citrus",
+      "Green"
+    ],
     "season": [],
     "notesNote": "Chaos Fragrances lists these notes without top, heart and base layers, so they are shown as one list.",
     "source": {
@@ -30794,9 +31282,9 @@
     "name": "Highness III Green",
     "brand": "Afnan",
     "role": "alternative",
-    "year": 0,
+    "year": 2014,
     "concentration": "EDP",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -30815,7 +31303,13 @@
       "Agarwood (Oud)",
       "Leather"
     ],
-    "accords": [],
+    "accords": [
+      "Green",
+      "Spicy",
+      "Woody",
+      "Leathery",
+      "Resinous"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -30827,9 +31321,9 @@
     "name": "Bois Mystique",
     "brand": "Houbigant",
     "role": "original",
-    "year": 0,
+    "year": 2018,
     "concentration": "EDP",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -30855,7 +31349,13 @@
       "Amber",
       "Musk"
     ],
-    "accords": [],
+    "accords": [
+      "Woody",
+      "Spicy",
+      "Resinous",
+      "Smoky",
+      "Fresh"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -30900,9 +31400,9 @@
     "name": "Royalty",
     "brand": "Alexandria",
     "role": "alternative",
-    "year": 0,
+    "year": 2018,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -30920,7 +31420,13 @@
       "Agarwood (Oud)",
       "Musk"
     ],
-    "accords": [],
+    "accords": [
+      "Woody",
+      "Resinous",
+      "Spicy",
+      "Citrus",
+      "Sweet"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -30932,7 +31438,7 @@
     "name": "L'Homme Ideal EDP",
     "brand": "Guerlain",
     "role": "original",
-    "year": 0,
+    "year": 2016,
     "concentration": "EDP",
     "gender": "Men",
     "size": "",
@@ -30956,7 +31462,13 @@
       "Tonka Bean",
       "Sandalwood"
     ],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Gourmand",
+      "Spicy",
+      "Fruity",
+      "Leathery"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -30968,15 +31480,21 @@
     "name": "His Ideal Parfum",
     "brand": "The Dua Brand",
     "role": "alternative",
-    "year": 0,
+    "year": 2024,
     "concentration": "Parfum",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [],
     "heart": [],
     "base": [],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Powdery",
+      "Woody",
+      "Fruity",
+      "Creamy"
+    ],
     "season": [],
     "notesNote": "Chaos Fragrances lists these notes without top, heart and base layers, so they are shown as one list.",
     "source": {
@@ -31502,9 +32020,9 @@
     "name": "9pm Elixir",
     "brand": "Afnan",
     "role": "alternative",
-    "year": 0,
+    "year": 2025,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -31523,7 +32041,13 @@
       "Patchouli",
       "Vanilla"
     ],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Spicy",
+      "Oriental",
+      "Leathery",
+      "Gourmand"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -31726,7 +32250,7 @@
     "name": "The One Gentleman",
     "brand": "Dolce&Gabbana",
     "role": "original",
-    "year": 0,
+    "year": 2010,
     "concentration": "",
     "gender": "Men",
     "size": "",
@@ -31743,7 +32267,13 @@
       "Vanilla",
       "Patchouli"
     ],
-    "accords": [],
+    "accords": [
+      "Sweet",
+      "Spicy",
+      "Oriental",
+      "Powdery",
+      "Woody"
+    ],
     "season": [],
     "notesNote": "Notes as listed by Chaos Fragrances.",
     "source": {
@@ -81843,26 +82373,6 @@
     }
   },
   {
-    "name": "Fucking Fabulous",
-    "brand": "Tom Ford",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/maison-alhambra-fabuloso-intense"
-    }
-  },
-  {
     "name": "Fabuloso Intense",
     "brand": "Maison Alhambra",
     "role": "alternative",
@@ -83343,26 +83853,6 @@
     }
   },
   {
-    "name": "Anthology L'imperatrice 3",
-    "brand": "Dolce&Gabbana",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/maison-alhambra-iii-l-impressio-pour-femme"
-    }
-  },
-  {
     "name": "Pour Femme",
     "brand": "Lacoste",
     "role": "original",
@@ -83420,26 +83910,6 @@
     "source": {
       "name": "Dupe Archive brand dupe list",
       "url": "https://dupearchive.com/perfume/maison-alhambra-anchor-black"
-    }
-  },
-  {
-    "name": "212 Men",
-    "brand": "Carolina Herrera",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/maison-alhambra-no-2-men"
     }
   },
   {
@@ -83560,26 +84030,6 @@
     "source": {
       "name": "Dupe Archive brand dupe list",
       "url": "https://dupearchive.com/perfume/lattafa-najdia-intense"
-    }
-  },
-  {
-    "name": "La Nuit De L'homme Blue Electrique",
-    "brand": "Yves Saint Laurent",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/lattafa-al-nashama-caprice"
     }
   },
   {
@@ -84423,46 +84873,6 @@
     }
   },
   {
-    "name": "The One EDT/EDP",
-    "brand": "Dolce&Gabbana",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/lattafa-qasaed-al-sultan"
-    }
-  },
-  {
-    "name": "Y",
-    "brand": "Yves Saint Laurent",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/lattafa-fakhar-black"
-    }
-  },
-  {
     "name": "Polaris",
     "brand": "Issey Miyake",
     "role": "original",
@@ -84623,7 +85033,7 @@
     }
   },
   {
-    "name": "Terre D'hermes",
+    "name": "Terre d'Hermès",
     "brand": "Hermes",
     "role": "original",
     "year": 0,
@@ -85360,26 +85770,6 @@
     "source": {
       "name": "Dupe Archive brand dupe list",
       "url": "https://dupearchive.com/perfume/afnan-supremacy-gala"
-    }
-  },
-  {
-    "name": "Absolu Aventus 2023",
-    "brand": "Creed",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/afnan-supremacy-collector-s-edition-pour-homme"
     }
   },
   {
@@ -86203,26 +86593,6 @@
     }
   },
   {
-    "name": "Aventus for Her",
-    "brand": "Creed",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/rasasi-qasamat-rasana"
-    }
-  },
-  {
     "name": "Qasamat Rasana",
     "brand": "Rasasi",
     "role": "alternative",
@@ -86383,26 +86753,6 @@
     }
   },
   {
-    "name": "1861 Naxos",
-    "brand": "Xerjoff",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/paris-corner-emir-voux-elegante"
-    }
-  },
-  {
     "name": "Khair Pistachio",
     "brand": "Paris Corner",
     "role": "alternative",
@@ -86463,7 +86813,7 @@
     }
   },
   {
-    "name": "The Wedding Silk Santal | 36",
+    "name": "The Wedding Silk Santal 36",
     "brand": "Kayali",
     "role": "original",
     "year": 0,
@@ -86623,7 +86973,7 @@
     }
   },
   {
-    "name": "Lira",
+    "name": "Casamorati Lira",
     "brand": "Xerjoff",
     "role": "original",
     "year": 0,
@@ -86940,26 +87290,6 @@
     "source": {
       "name": "Dupe Archive brand dupe list",
       "url": "https://dupearchive.com/perfume/paris-corner-emir-you-re-drugged"
-    }
-  },
-  {
-    "name": "Voux Elegante",
-    "brand": "Paris Corner",
-    "role": "alternative",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/paris-corner-voux-elegante"
     }
   },
   {
@@ -87360,26 +87690,6 @@
     "source": {
       "name": "Dupe Archive brand dupe list",
       "url": "https://dupearchive.com/perfume/al-haramain-l-aventure-femme"
-    }
-  },
-  {
-    "name": "Dama Bianca",
-    "brand": "Xerjoff",
-    "role": "original",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
-    "size": "",
-    "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
-    "season": [],
-    "notesNote": "Published notes have not been added yet.",
-    "source": {
-      "name": "Dupe Archive brand dupe list",
-      "url": "https://dupearchive.com/perfume/al-haramain-junoon-noir"
     }
   },
   {
