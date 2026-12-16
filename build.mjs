@@ -190,7 +190,7 @@ ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${full}">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=9" sizes="48x48"><link rel="icon" href="/favicon.svg?v=9" type="image/svg+xml">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:type" content="${type}">
@@ -204,14 +204,14 @@ ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${og}">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=9">
 <link rel="preload" href="/fonts/bodoni-moda-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 ${ld}
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="logo" href="/" aria-label="${esc(cfg.siteName)} home"><img class="logo-ico" src="/favicon.svg" alt="" width="34" height="34"><span class="logo-t">DUPES<span>BASE</span></span></a>
+  <a class="logo" href="/" aria-label="${esc(cfg.siteName)} home"><img class="logo-ico" src="/favicon.svg?v=9" alt="" width="34" height="34"><span class="logo-t">DUPES<span>BASE</span></span></a>
   <nav aria-label="Main">${NAV.map(([h, t]) => `<a href="${h}"${(h === '/' ? url === '/' : url.startsWith(h)) ? ' class="active" aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
 </div></header>
 <main class="wrap${wide ? ' wide' : ''}">
