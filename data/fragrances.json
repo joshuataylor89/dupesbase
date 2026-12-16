@@ -14787,44 +14787,6 @@
     }
   },
   {
-    "name": "LNDL Bleu Electrique",
-    "brand": "Yves Saint Laurent",
-    "role": "original",
-    "year": 2021,
-    "concentration": "",
-    "gender": "Men",
-    "size": "",
-    "tier": "Not rated",
-    "top": [
-      "Cardamom",
-      "Ginger",
-      "Bergamot"
-    ],
-    "heart": [
-      "Lavender",
-      "Geranium"
-    ],
-    "base": [
-      "Cedar",
-      "Vetiver"
-    ],
-    "accords": [
-      "Aromatic",
-      "Fresh Spicy",
-      "Warm Spicy",
-      "Lavender",
-      "Woody",
-      "Citrus",
-      "Herbal"
-    ],
-    "season": [],
-    "notesNote": "Notes as listed by Fragrantica.",
-    "source": {
-      "name": "Fragrantica: Yves Saint Laurent La Nuit de L'Homme Bleu Électrique",
-      "url": "https://www.fragrantica.com/"
-    }
-  },
-  {
     "name": "Jack Of Clubs",
     "brand": "Fragrance World",
     "role": "alternative",
@@ -81836,21 +81798,42 @@
     "name": "La Nuit de L'Homme Bleu Électrique",
     "brand": "Yves Saint Laurent",
     "role": "original",
-    "year": 0,
+    "year": 2021,
     "concentration": "",
     "gender": "",
     "size": "",
     "tier": "Not rated",
-    "top": [],
-    "heart": [],
-    "base": [],
-    "accords": [],
+    "top": [
+      "Cardamom",
+      "Ginger",
+      "Bergamot"
+    ],
+    "heart": [
+      "Lavender",
+      "Geranium"
+    ],
+    "base": [
+      "Cedar",
+      "Vetiver"
+    ],
+    "accords": [
+      "Aromatic",
+      "Fresh Spicy",
+      "Warm Spicy",
+      "Lavender",
+      "Woody",
+      "Citrus",
+      "Herbal"
+    ],
     "season": [],
     "notesNote": "Published notes have not been added yet.",
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing)",
       "url": ""
-    }
+    },
+    "aliases": [
+      "LNDL Bleu Electrique"
+    ]
   },
   {
     "name": "Flavia Excellus Next",
@@ -91004,6 +90987,7966 @@
     "notesNote": "Published notes have not been added yet.",
     "source": {
       "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nitro Black Intense",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nitro Yellow",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas for Him",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Imperial Valley",
+    "brand": "Gissah Perfumes",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Fire",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Malibu",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Viper",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Eclat",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Verde",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Atlantis",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Pink",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawas Ruby",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Royale",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Win",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Highroller",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Emerald",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades King",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Diamond",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Ace",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Jackpot",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amyris Homme Extrait",
+    "brand": "Maison Francis Kurkdjian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades No Limit",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Bonus",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Météore",
+    "brand": "Louis Vuitton",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Double Bonus",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades All-In",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Opal",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Blind Bid",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Scent of Peace for Him",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Boston",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dubai Gold",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Gold",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dubai Ruby",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Signature",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Yellow Sapphire",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Black Sapphire",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game of Spades Platinum",
+    "brand": "Jo Milano",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "No Limit",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Perfect Life",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Mafia Boss",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Absolu Kingsman",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Unstoppable",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla Dream",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Breezy",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Green Valley",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Inferno",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sugar Rush",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Crave",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Velvet",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Extrait Velvet",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Golden Era",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gentle Fluidity Silver",
+    "brand": "Maison Francis Kurkdjian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Savage Elixir",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Intense",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bleu",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tux",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "La Nuit",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Honey",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Oud Wood",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tobacco Vanille",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Neroli",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Oud",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Tobacco",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ingenious Ginger",
+    "brand": "Goldfield & Banks",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pacific Rock Moss",
+    "brand": "Goldfield & Banks",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bohemian Lime",
+    "brand": "Goldfield & Banks",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Her Elixir",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla 28",
+    "brand": "Kayali",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rolling in Love",
+    "brand": "Kilian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "MYSLF Eau de Parfum",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sì Passione",
+    "brand": "Giorgio Armani",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Luna Rossa Black",
+    "brand": "Prada",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "The One EDP",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Escapade Gourmande",
+    "brand": "Maison Mataha",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Majesty",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Legacy",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Regent",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Faris Al Arab",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "6 place Saint Sulpice",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "III Thriller",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ambre Nuit",
+    "brand": "Dior",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Emessa",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanille Planifolia Extrait 21",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla Aura",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vision",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Wadi",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dxb",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "MYSLF Le Parfum",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ray",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla Seduction",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Khayyal",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ameer",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Throne Eclipse",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Soiree",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pink Crush",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Velvet",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Coffee Blend",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Librae",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Kohl Opulence",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Kohl Luminous",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gris Charnel Extrait",
+    "brand": "BDK Parfums",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Al Noor",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aristo",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aariz",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aariz Intense",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aariz L'Absolu",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Drunk Lovers",
+    "brand": "BORNTOSTANDOUT",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Mahd Al Dhahab",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Guilty Elixir de Parfum Pour Homme",
+    "brand": "Gucci",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ramad Oriental",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Safa",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Uhud",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hypnotic Oud",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hypnotic Amber",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Qissat Al Najah Kiamichi",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Qissat Al Najah Nedawi",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ash'aa Blanc",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Habib",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Extra Dose",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Raees Luxury Edition",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Art of Universe",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Art of Arabia II",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Art of Arabia III",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tharwah Silver",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Masa",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Shaheen Gold",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pisa",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Winner's Trophy Silver",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Winner's Trophy Gold",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Brioche Vanille",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gharam",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Natural Oud",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "King of Arabia",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Blend",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Blend Nero",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Azzure Aoud",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Absolute Aphrodisiac",
+    "brand": "Initio",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Deified Tony Iommi",
+    "brand": "Xerjoff",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vulcan Black Friday",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fierte Luna",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Miraj Absolu",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Zenith Tobacco",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla Diorama",
+    "brand": "Dior",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Zenith Vanilla",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pinnace White",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Divin Asylum",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Enigma Deux",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Veneno Black",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "The Shadow Extrait",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tails from Zanzibar",
+    "brand": "Memo Paris",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Safari Breeze",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Printemps Blanc",
+    "brand": "Maison Mataha",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Meringue",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Lust in Paradise",
+    "brand": "Ex Nihilo",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Grecia",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aromatix Royal Taboo",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aromatix Carnal Desire",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aromatix Frostbite",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aromatix Platin Blanc",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Angels' Share on the Rocks",
+    "brand": "Kilian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Obsidian",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ravine Ice",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "The Most Wanted Intense",
+    "brand": "Azzaro",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Divine",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tiger",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Italia",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bleu de Chanel L'Exclusif",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nocturno Elixir",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Imperia",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Valhalla",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Wood Noir",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Corium",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Summer Hammer",
+    "brand": "Lorenzo Pazzaglia",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tropical Vibe",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nava Sol",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Back to Black",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dark Leather",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Azul",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cordova",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Khamrah Dukhan",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fakhar Rose",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fakhar Gold Extrait",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bade'e Al Oud Noble Blush",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "for Her",
+    "brand": "Pepe Jeans",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Narciso",
+    "brand": "Narciso Rodriguez",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Maahir Black Edition",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Maahir Gold",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amber Aoud",
+    "brand": "Roja Parfums",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Opulent Oud",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Opulent Musk",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rave Now",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rave Now Women",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Mayar Natural Intense",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Viva La Juicy Gold Couture",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Haya",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Musamam White Intense",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ejazi",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ejazi Intensive Silver",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rouat Al Oud",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rouat Al Musk",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ser Al Khulood",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Washwashah",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Homme Eau de Parfum",
+    "brand": "Kenzo",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Thameen Collection Ajwad",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ajwad Pink to Pink",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sakeena",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fatima Pink",
+    "brand": "Zimaya",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Delilah Pour Femme",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pink Rose",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gentille",
+    "brand": "Reyane Tradition",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pour Femme",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Temptation Elixir",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "A La Rose",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Citrus Rose",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amyris Femme",
+    "brand": "Maison Francis Kurkdjian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Woody Freesia",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Powdery Tobacco",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Love in Rome",
+    "brand": "Oakcha",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Woody Green Tea",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Secret Duchess",
+    "brand": "Oakcha",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla Sugared Patchouli",
+    "brand": "Kayali",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla",
+    "brand": "Paris Corner",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Burning Cherry 48",
+    "brand": "Kayali",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cherry",
+    "brand": "Paris Corner",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sinful",
+    "brand": "Oakcha",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sparkling Lychee 39",
+    "brand": "Kayali",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hareem Al Sultan Gold",
+    "brand": "Khadlaj",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cream Velvet",
+    "brand": "Khadlaj",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Soft",
+    "brand": "Al Rehab",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Italiano",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "King",
+    "brand": "Bharara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Voux Elegante",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "1981x",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Infini Musk",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Blanc",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Psychedelic Love",
+    "brand": "Initio",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Not Another Cherry",
+    "brand": "Fine'ry",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Intense Peach",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amber Oud White Edition",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rose",
+    "brand": "Just Jack",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bohemian Water",
+    "brand": "ALT Fragrances",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Morning Rain",
+    "brand": "Oakcha",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Blanc Ensoleillé",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vibrant Vetiver Delight",
+    "brand": "Emir",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amber Oud Exclusif Bleu",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vetiver Pamplemousse",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rich Santal",
+    "brand": "Emir",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Santal",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Eau Noir",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Citrus Tea",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Floral Rose",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dirty Rose",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Philosykos",
+    "brand": "Diptyque",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fig",
+    "brand": "Paris Corner",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tubereuse Noir",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Eau Duelle",
+    "brand": "Diptyque",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vanilla",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fleur de Peau",
+    "brand": "Diptyque",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "A Perfume in Rose",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Chance Eau Fraîche",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Chatte",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gabrielle",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Floral Honeysuckle",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Coromandel",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Poisonous",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pure Poison",
+    "brand": "Dior",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Femme",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tag Her Prestige",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawaii",
+    "brand": "Milton Lloyd",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Golden Decade Winter",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Opera Noir",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Black Opium Le Parfum",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Vanilla",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nayel Queen",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Idôle",
+    "brand": "Lancôme",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "In Flames",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Shaghaf Oud",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Oud Bouquet",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sì",
+    "brand": "Giorgio Armani",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Temptation Summer",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "La Femme",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Evoke Gold For Her",
+    "brand": "Ajmal",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sacrifice for Her",
+    "brand": "Ajmal",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Alien Goddess",
+    "brand": "Mugler",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Angel",
+    "brand": "Mugler",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "River of Love",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Athena",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Her",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Go Fruity",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nebulas",
+    "brand": "Oakcha",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Flora Gorgeous Jasmine",
+    "brand": "Gucci",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tuberose",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cash Woman",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "La Belle Le Parfum",
+    "brand": "Jean Paul Gaultier",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Flowerbomb Nectar",
+    "brand": "Viktor & Rolf",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Good Fortune",
+    "brand": "Viktor & Rolf",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pure Musc",
+    "brand": "Narciso Rodriguez",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Musc Noir Rose",
+    "brand": "Narciso Rodriguez",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Decadence",
+    "brand": "Marc Jacobs",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cheirosa 62",
+    "brand": "Sol de Janeiro",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "32",
+    "brand": "Miim Miic",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tropic Glow",
+    "brand": "Tree Hut",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Supreme Vanilla",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Not a Perfume",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Musky Musk",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Kaleidoscope",
+    "brand": "Bath & Body Works",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ace",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Replica Beach Walk",
+    "brand": "Maison Margiela",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Elegantly Tokyo",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aquatic Coconut",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Replica Lazy Sunday Morning",
+    "brand": "Maison Margiela",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Replica Coffee Break",
+    "brand": "Maison Margiela",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Spicy Orchid",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Before the Rainbow",
+    "brand": "Fine'ry",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fruity Honey",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Peony & Blush Suede",
+    "brand": "Jo Malone",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Myrrh & Tonka",
+    "brand": "Jo Malone",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sand Desert at Sunset",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Woody Chestnut",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amber Oud Neroli",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Love in White",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Roses Vanille",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Intense Cafe",
+    "brand": "Montale",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Chocolate Greedy",
+    "brand": "Montale",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Choco Musk",
+    "brand": "Al Rehab",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Jean Lowe Vibe",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Coastal Breeze",
+    "brand": "Lucianno",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pinnace White",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "XO Xclusif Oud Bleu",
+    "brand": "Orientica",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Monarch",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ambre Eve",
+    "brand": "Barakkat",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Leather",
+    "brand": "Ahmed Al Maghribi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aqua Pura",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Enigma Deux",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Club de Nuit Iconic",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dubai Nights Midnight",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sunrise on the Red Sand Dunes",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "La Nuit",
+    "brand": "Pendora Scents",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "9PM Rebel",
+    "brand": "Afnan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nuke 2.0",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "L'Aventure Intense",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Jean Lowe Noir",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Night",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Titan",
+    "brand": "Lucianno",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Midori",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Perceval",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Niche",
+    "brand": "Bharara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Hawaii Volcano",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Anubis Kiss",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Shiyaaka Silver",
+    "brand": "Khadlaj",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Casino Royale Nights",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Amber",
+    "brand": "Orientica",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Blessed Baraka",
+    "brand": "Initio",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Woody Tobacco",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fabled",
+    "brand": "Just Jack",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Spectre Wraith",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Dark Knight",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Interplay Extrait",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Tobacco",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tonka",
+    "brand": "Karisma",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bleu de Chanel Parfum",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Allure Homme Édition Blanche",
+    "brand": "Chanel",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Red Line",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Candid Pour Homme",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Man in Black",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gourmand Addict",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rich Warm Addictive",
+    "brand": "Zara",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bleu Noir",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Meteorite",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Storm",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sur la Route",
+    "brand": "Louis Vuitton",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "On The Road",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Habdan",
+    "brand": "Parfums de Marly",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Aoud",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Royal Oud",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Intense Black",
+    "brand": "Lomani",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Conqueror",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Beau De Jour",
+    "brand": "Tom Ford",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "White Suede",
+    "brand": "Tom Ford",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Game Time",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amyris Homme",
+    "brand": "Maison Francis Kurkdjian",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Homme",
+    "brand": "Montagne Parfums",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Celestial",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rehab",
+    "brand": "Initio",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Musk Mood",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Renaissance",
+    "brand": "Xerjoff",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "1981",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Black Saffron",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Citrus Ginger",
+    "brand": "Dossier",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Citrus Splash",
+    "brand": "Alexandria",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Tam Dao",
+    "brand": "Diptyque",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Niche Sapphire",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Light Blue Forever",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Le Male Aviator",
+    "brand": "Jean Paul Gaultier",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Glacier",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gold",
+    "brand": "Cuba",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pure XS",
+    "brand": "Paco Rabanne",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase",
       "url": ""
     }
   }
