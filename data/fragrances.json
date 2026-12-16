@@ -33704,37 +33704,6 @@
   }
  },
  {
-  "name": "Pride Art Of Arabia I",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Mint"
-  ],
-  "heart": [
-   "Black Tea",
-   "Ginger",
-   "Lavender"
-  ],
-  "base": [
-   "Ambroxan",
-   "Frankincense",
-   "Cinnamon"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Lattafa Pride Art Of Arabia I EDP",
-   "url": "https://www.chaosfragrances.com/products/lattafa-pride-art-of-arabia-i-edp"
-  }
- },
- {
   "name": "Hectic",
   "brand": "Bujairami",
   "role": "alternative",
@@ -53012,40 +52981,6 @@
   "source": {
    "name": "Chaos Fragrances: Maison Alhambra Perseus Exclusif",
    "url": "https://www.chaosfragrances.com/products/maison-alhambra-perseus-exclusif"
-  }
- },
- {
-  "name": "Pride Art Of Arabia Ii",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2023,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Heliotrope",
-   "Pink Pepper",
-   "Cardamom",
-   "Bergamot"
-  ],
-  "heart": [
-   "Almond",
-   "Jasmine",
-   "Lavender"
-  ],
-  "base": [
-   "Agarwood (Oud)",
-   "Vanilla",
-   "Sandalwood",
-   "Guaiac Wood"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Lattafa Pride Art Of Arabia Ii EDP",
-   "url": "https://www.chaosfragrances.com/products/lattafa-pride-art-of-arabia-ii-edp"
   }
  },
  {
@@ -84537,7 +84472,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "",
   "tier": "Not rated",
@@ -84561,7 +84496,10 @@
   "source": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/art-of-arabia-i"
-  }
+  },
+  "aliases": [
+   "Pride Art Of Arabia I"
+  ]
  },
  {
   "name": "God of Fire",
@@ -94641,8 +94579,8 @@
   "name": "Art of Arabia II",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
-  "concentration": "",
+  "year": 2023,
+  "concentration": "EDP",
   "gender": "",
   "size": "",
   "tier": "Not rated",
@@ -94669,7 +94607,10 @@
   "source": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/art-of-arabia-ii"
-  }
+  },
+  "aliases": [
+   "Pride Art Of Arabia Ii"
+  ]
  },
  {
   "name": "Art of Arabia III",
@@ -112644,6 +112585,106 @@
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Sanaya",
+  "brand": "Junaid Perfumes",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": "",
+  "source": {
+   "name": "",
+   "url": ""
+  }
+ },
+ {
+  "name": "Hersh 2",
+  "brand": "Alezz Oud",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": "",
+  "source": {
+   "name": "",
+   "url": ""
+  }
+ },
+ {
+  "name": "Inception",
+  "brand": "Mykonos",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": "",
+  "source": {
+   "name": "",
+   "url": ""
+  }
+ },
+ {
+  "name": "The Imaginary",
+  "brand": "Montagne Parfums",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": "",
+  "source": {
+   "name": "",
+   "url": ""
+  }
+ },
+ {
+  "name": "French Tobacco",
+  "brand": "Ibraheem Al Qurashi",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": "",
+  "source": {
+   "name": "",
    "url": ""
   }
  }
