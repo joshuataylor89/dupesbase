@@ -159,9 +159,10 @@ ${ids.map((f) => { const p = pairOf(f); return `<tr><td><a href="#${f.slug}">${e
 // ---------- Page shell ----------
 const NAV = [['/', 'Database'], ['/compare/', 'Compare'], ['/guides/', 'Latest'], ['/about/', 'About']];
 const CF_TOKEN = (process.env.CF_BEACON_TOKEN || cfg.cfBeaconToken || '').trim();
-function page({ title, desc, url, body, type = 'website', datePublished, wide = false, scripts = '', crumbs = null, product = null, image = null }) {
+function page({ title, desc, url, body, type = 'website', datePublished, wide = false, scripts = '', crumbs = null, product = null, image = null, faq = null }) {
   const full = cfg.domain + url;
   const graph = [];
+  if (faq && faq.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   if (type === 'article') {
     graph.push({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: `${cfg.domain}/og-image.png`, datePublished, dateModified: datePublished, mainEntityOfPage: full, author: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain }, publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain } });
     const faqs = [...String(body).matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map((m) => ({ '@type': 'Question', name: m[1].replace(/<[^>]+>/g, ''), acceptedAnswer: { '@type': 'Answer', text: m[2].replace(/<[^>]+>/g, '') } }));
@@ -911,6 +912,36 @@ const similarList = (f) => {
   (f.pairs || []).forEach((q) => rel.set(q.with, q));
   return [...rel].map(([s, q]) => `<a class="hh-row" href="/fragrance/${s}/"><span class="hh-rimg">${pic(BY[s])}</span><span class="hh-rmain"><b>${esc(BY[s].full)}</b><span class="hh-rtags"><span class="hh-tag">${roleLabel(BY[s])}</span></span></span><span class="hh-rside"><b>${q.main == null ? '—' : (q.rep != null ? '~' : '') + q.main + '%'}</b><span>${q.main == null ? 'not rated' : q.lab}</span></span></a>`).join('');
 };
+// Direct answers to "what is X a dupe/clone of" and "best X dupe/clone" searches.
+const GENERIC_NAME = /^(eau de (parfum|toilette)|extrait de parfum|parfum|cologne|pour homme|original|man|homme|edp|edt)$/i;
+const plainList = (a) => (a.length <= 1 ? a.join('') : a.length === 2 ? a.join(' and ') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1]);
+const votesOf = (q) => { const m = /"reminds me of" votes \((\d+) yes/.exec((q.source && q.source.name) || ''); return m ? +m[1] : 0; };
+const figTxt = (q) => (q.rep != null ? ` (reported ~${q.main}% match)` : votesOf(q) ? ` (${votesOf(q)} Fragrantica "reminds me of" votes)` : q.main == null ? '' : ` (${q.main}% published notes overlap)`);
+const qScore = (q) => (q.rep != null ? 3e6 + q.main : votesOf(q) ? 2e6 + votesOf(q) : q.main != null ? 1e6 + q.main : 0);
+const byBest = (arr) => arr.slice().sort((x, y) => qScore(y) - qScore(x));
+const quickAnswer = (f) => {
+  const short = !GENERIC_NAME.test(f.name) && f.name.length > 3 && f.name.toLowerCase() !== f.brand.toLowerCase();
+  if (f.role === 'alternative' && (f.origs || []).length) {
+    const os = byBest(f.origs).slice(0, 3), o = BY[os[0].with], more = os.slice(1).map((q) => BY[q.with].full);
+    const sn = os[0].source ? os[0].source.name : '';
+    const src = /^Reported/i.test(sn) ? ' The similarity figure was supplied to us and is not our own testing.' : sn ? ` Source: ${sn.replace(/ \(.*$/, '')}. We have not tested either.` : ' We have not tested either.';
+    const ans = `${f.full} is a dupe (clone) of ${o.full}${figTxt(os[0])}.${more.length ? ` It is also compared to ${plainList(more)}.` : ''}`;
+    const faq = [[`What is ${f.full} a dupe of?`, ans + src], [`What is ${f.full} a clone of?`, `${f.full} is a clone of ${o.full}.${more.length ? ` It is also compared to ${plainList(more)}.` : ''}`]];
+    if (short) faq.push([`What is ${f.name} a dupe of?`, `${f.name} by ${f.brand} is a dupe of ${o.name} by ${o.brand}.`], [`Is ${f.name} a clone of ${o.name}?`, `Yes. ${f.full} is commonly listed as a clone of ${o.full}${figTxt(os[0])}.`]);
+    const html = `<section class="dv-panel qa"><h2>What is ${esc(f.full)} a dupe of?</h2><p class="qa-a"><b>${esc(f.full)}</b> is a dupe (clone) of <a href="/fragrance/${o.slug}/"><b>${esc(o.full)}</b></a>${esc(figTxt(os[0]))}.${more.length ? ` It is also compared to ${os.slice(1).map((q) => `<a href="/fragrance/${BY[q.with].slug}/">${esc(BY[q.with].full)}</a>`).join(' and ')}.` : ''}</p><p class="hh-note">${esc(src.trim())} <a href="/compare/${pairSlug(o, f)}/">Compare ${esc(f.name)} vs ${esc(o.name)}</a>.</p></section>`;
+    return { html, faq, lead: `${f.full} is a dupe (clone) of ${o.full}.` };
+  }
+  if ((f.pairs || []).length) {
+    const cs = byBest(f.pairs).slice(0, 3), c = BY[cs[0].with], more = cs.slice(1).map((q) => BY[q.with].full);
+    const basis = cs[0].rep != null ? 'the closest reported match we list' : votesOf(cs[0]) ? 'the most-voted comparison we list' : cs[0].main != null ? 'the closest match on published notes' : 'the most compared alternative we list';
+    const ans = `The best ${f.full} dupe is ${c.full}${figTxt(cs[0])}, ${basis}.${more.length ? ` Other ${f.name} clones: ${plainList(more)}.` : ''}`;
+    const faq = [[`What is the best ${f.full} dupe?`, ans + ' We have not tested these fragrances.'], [`What is the best ${f.full} clone?`, `The best ${f.name} clone in our database is ${c.full}${figTxt(cs[0])}.${more.length ? ` Others: ${plainList(more)}.` : ''}`]];
+    if (short) faq.push([`What is the best ${f.name} dupe?`, `${c.full}${figTxt(cs[0])}.`], [`What is a cheaper alternative to ${f.full}?`, `${c.full} is the alternative most closely compared to ${f.full}${figTxt(cs[0])}.`]);
+    const html = `<section class="dv-panel qa"><h2>What is the best ${esc(f.full)} dupe?</h2><p class="qa-a">The best ${esc(f.name)} dupe (clone) is <a href="/fragrance/${c.slug}/"><b>${esc(c.full)}</b></a>${esc(figTxt(cs[0]))}, ${basis}.${more.length ? ` Other ${esc(f.name)} clones: ${cs.slice(1).map((q) => `<a href="/fragrance/${BY[q.with].slug}/">${esc(BY[q.with].full)}</a>`).join(' and ')}.` : ''}</p><p class="hh-note">We have not tested these fragrances. Figures and pairings come from the sources named on each page. <a href="/compare/${pairSlug(f, c)}/">Compare ${esc(f.name)} vs ${esc(c.name)}</a>.</p></section>`;
+    return { html, faq, lead: `Best ${f.full} dupe: ${c.full}.` };
+  }
+  return null;
+};
 const topThree = (f) => {
   const asOrig = (f.pairs || []).length > 0;
   const arr = (asOrig ? f.pairs : (f.origs || [])).filter((q) => q.main != null).slice().sort((x, y) => y.main - x.main).slice(0, 3);
@@ -980,6 +1011,7 @@ for (const f of F) {
   const p = pairOf(f);
   const other = p ? BY[p.with] : null;
   const sp = ogSpec(f); OG_SPECS.push(sp);
+  const qa = quickAnswer(f);
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/database/">Database</a> / <a href="${esc(houseHref(f.brand))}"${houseCount[f.brand] > 1 ? '' : ' rel="nofollow"'}>${esc(f.brand)}</a> / ${esc(f.name)}</nav>
 <div class="dv">
 <aside class="dv-side">
@@ -992,6 +1024,7 @@ for (const f of F) {
   <div class="buy-m">${buyBtn(f, 'hh-buy dv-buy')}</div>
 </aside>
 <div class="dv-main">
+  ${qa ? qa.html : ''}
   ${topThree(f)}
   ${reviewBox(f)}
   <section class="dv-panel"><h2>Published notes</h2>${f.allNotes.length ? pyramid(f) : '<p class="meta">Not added yet.</p>'}<p class="hh-note">${f.source ? `${f.allNotes.length ? 'Notes as published by ' : 'Brand page: '}<a href="${esc(f.source.url)}" rel="noopener nofollow" target="_blank">${esc(f.source.name)}</a>. ` : ''}We have not tested this fragrance. ${esc(f.notesNote || 'Note lists differ between sources.')}</p></section>
@@ -1004,7 +1037,7 @@ for (const f of F) {
 </div>`;
   const product = { '@type': 'Product', name: f.full, brand: { '@type': 'Brand', name: f.brand }, description: `${f.full}${f.concentration ? ' ' + f.concentration : ''} for ${f.gender || 'everyone'}. Published notes: ${f.allNotes.join(', ')}.`, ...(f.img ? { image: `${cfg.domain}/img/f/${f.slug}/icon.webp` } : f.imageUrl ? { image: f.imageUrl } : {}) };
   delete product['@type']; const productLd = { ...product };
-  write(`fragrance/${f.slug}`, page({ title: fragTitle(f), desc: ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
+  write(`fragrance/${f.slug}`, page({ faq: qa ? qa.faq : null, title: fragTitle(f), desc: (qa && (qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.').length <= 160 ? qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.' : qa ? qa.lead : null) || ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
 }
 
 // ---- house pages ----
