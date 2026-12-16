@@ -1548,7 +1548,11 @@
   {
     "original": "Le Labo Santal 33",
     "clone": "Dossier Woody Sandalwood",
-    "pct": 88
+    "pct": 93,
+    "source": {
+      "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+      "url": ""
+    }
   },
   {
     "original": "Byredo Mojave Ghost",
@@ -2731,9 +2735,9 @@
   {
     "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
     "clone": "ALT Fragrances Crystal",
-    "pct": 90,
+    "pct": 93,
     "source": {
-      "name": "Chaos Fragrances: Maison Francis Kurkdjian Baccarat Rouge 540 clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Maison Francis Kurkdjian Baccarat Rouge 540 clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/maison-francis-kurkdjian-baccarat-rouge-540-edp"
     }
   },
@@ -2749,9 +2753,9 @@
   {
     "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
     "clone": "Dossier Ambery Saffron",
-    "pct": 89,
+    "pct": 94,
     "source": {
-      "name": "Chaos Fragrances: Maison Francis Kurkdjian Baccarat Rouge 540 clones (estimated scent match, Dec 2026; not our testing)",
+      "name": "Chaos Fragrances: Maison Francis Kurkdjian Baccarat Rouge 540 clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://www.chaosfragrances.com/clones/maison-francis-kurkdjian-baccarat-rouge-540-edp"
     }
   },
@@ -6691,9 +6695,9 @@
   {
     "original": "Jo Malone English Pear & Freesia",
     "clone": "Dossier Floral Pear",
-    "pct": null,
+    "pct": 91,
     "source": {
-      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
+      "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": "https://scentclones.com/"
     }
   },
@@ -8590,9 +8594,9 @@
   {
     "original": "Tom Ford Lost Cherry",
     "clone": "Dossier Ambery Cherry",
-    "pct": null,
+    "pct": 93,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -8905,9 +8909,9 @@
   {
     "original": "Yves Saint Laurent Mon Paris",
     "clone": "Dossier Fruity Brown Sugar",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -9184,9 +9188,9 @@
   {
     "original": "Tom Ford Metallique",
     "clone": "Dossier Powdery Hawthorn",
-    "pct": null,
+    "pct": 90,
     "source": {
-      "name": "Community dupe list supplied to DupesBase (not our testing)",
+      "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -14998,9 +15002,9 @@
   {
     "original": "Tom Ford Lost Cherry",
     "clone": "Fine'ry Not Another Cherry",
-    "pct": 88,
+    "pct": 92,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -15052,9 +15056,9 @@
   {
     "original": "Byredo Gypsy Water",
     "clone": "ALT Fragrances Bohemian Water",
-    "pct": 88,
+    "pct": 90,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -15151,18 +15155,18 @@
   {
     "original": "Le Labo Thé Noir 29",
     "clone": "Dossier Citrus Tea",
-    "pct": 88,
+    "pct": 92,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
   {
     "original": "Le Labo Rose 31",
     "clone": "Dossier Floral Rose",
-    "pct": 90,
+    "pct": 92,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16231,9 +16235,9 @@
   {
     "original": "Jo Malone Wood Sage & Sea Salt",
     "clone": "Fine'ry Before the Rainbow",
-    "pct": 88,
+    "pct": 90,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -16969,9 +16973,9 @@
   {
     "original": "Maison Margiela Jazz Club",
     "clone": "Dossier Woody Tobacco",
-    "pct": 88,
+    "pct": 91,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -17383,9 +17387,9 @@
   {
     "original": "Le Labo Bergamote 22",
     "clone": "Dossier Citrus Ginger",
-    "pct": 90,
+    "pct": 91,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
       "url": ""
     }
   },
@@ -17510,6 +17514,987 @@
     "original": "Valentino Uomo Intense",
     "clone": "Armaf Futura La Homme",
     "pct": 82,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Black Opium",
+    "clone": "Dossier Ambery Vanilla",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Wood Sage & Sea Salt",
+    "clone": "Dossier Woody Sage",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "Dossier Powdery Tobacco",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Nectarine Blossom & Honey",
+    "clone": "Dossier Fruity Honey",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "Dossier Musky Oakmoss",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Elizabeth Arden Green Tea",
+    "clone": "Dossier Citrus Green Tea",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mugler Alien",
+    "clone": "Dossier Ambery Cedarwood",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl",
+    "clone": "Dossier Fruity Almond",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Another 13",
+    "clone": "Dossier Musky Musk",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela By The Fireplace",
+    "clone": "Dossier Woody Chestnut",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Beach Walk",
+    "clone": "Dossier Aquatic Coconut",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Gypsy Water",
+    "clone": "Dossier Woody Coriander",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Bal d'Afrique",
+    "clone": "Dossier Ambery Vetiver",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Oud Wood",
+    "clone": "Dossier Woody Oakmoss",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "Dossier Fruity Neroli",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Bitter Peach",
+    "clone": "Dossier Ambery Peach",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Orchid",
+    "clone": "Dossier Spicy Orchid",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre",
+    "clone": "Dossier Floral Lavender",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Dossier Aromatic Star Anise",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Miss Dior Blooming Bouquet",
+    "clone": "Dossier Floral Peony",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Hypnotic Poison",
+    "clone": "Dossier Gourmand Orange Blossom",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Sì",
+    "clone": "Dossier Woody Freesia",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani My Way",
+    "clone": "Dossier Floral Violet",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gio",
+    "clone": "Dossier Aquatic Lime",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDP",
+    "clone": "Dossier Aromatic Ginger",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Babycat",
+    "clone": "Dossier Spicy Vanilla",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Chance Eau Tendre",
+    "clone": "Dossier Citrus Peony",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Dossier Woody Raspberry",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Bleu de Chanel",
+    "clone": "Dossier Citrus Bergamot",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Dossier Floral Berries",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "Dossier Woody Basil",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Gaiac 10 Tokyo",
+    "clone": "Dossier Musky Gaiac",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Chance Eau Fraîche",
+    "clone": "Dossier Woody Hyacinth",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus for Women",
+    "clone": "Dossier Fruity Oakmoss",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus Cologne",
+    "clone": "Dossier Aromatic Pineapple",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Diptyque Philosykos",
+    "clone": "Dossier Green Fig",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Marc Jacobs Daisy",
+    "clone": "Dossier Floral Grapefruit",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme La Vie Est Belle",
+    "clone": "Dossier Gourmand Patchouli",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy L'interdit Rouge",
+    "clone": "Dossier Ambery Tuberose",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gucci Bloom",
+    "clone": "Dossier Floral Honeysuckle",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior J'adore",
+    "clone": "Dossier Fruity Jasmine",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Mimosa & Cardamom",
+    "clone": "Dossier Spicy Mimosa",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Straight To Heaven",
+    "clone": "Dossier Woody Rum",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
+    "clone": "Dossier Ambery Oakmoss",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Narciso Rodriguez For Her",
+    "clone": "Dossier Musky Rose",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gioia",
+    "clone": "Dossier Aquatic Peony",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel No. 5",
+    "clone": "Dossier Ambery Ylang-Ylang",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Sol de Janeiro Cheirosa 62",
+    "clone": "Dossier Caramelized Almond",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Soleil Blanc",
+    "clone": "Dossier Powdery Coconut",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana L'imperatrice",
+    "clone": "Dossier Aromatic Watermelon",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "DKNY Be Delicious",
+    "clone": "Dossier Fruity Honeydew",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Billie Eilish Eilish",
+    "clone": "Fine'ry Sweet on the Outside",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+    "clone": "Fine'ry The New Rouge",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Black Opium",
+    "clone": "Fine'ry Midnight Cafe",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Sundazed",
+    "clone": "Fine'ry Magnetic Candy",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Santal 33",
+    "clone": "Fine'ry Jungle Santal",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Chance Eau Tendre",
+    "clone": "Fine'ry Flower Bed",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Fine'ry Born to Empress",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Soleil Blanc",
+    "clone": "Fine'ry Sun-Phoria",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Phlur Missing Person",
+    "clone": "Fine'ry Without a Trace",
+    "pct": 93,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Gypsy Water",
+    "clone": "Fine'ry Mysterious Nomad",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Sol de Janeiro Cheirosa 62",
+    "clone": "Fine'ry Pistachio Please",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Princess",
+    "clone": "Fine'ry No Prince Required",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "Fine'ry Rosa Lina",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl",
+    "clone": "Fine'ry She's a Goodie",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela By The Fireplace",
+    "clone": "Fine'ry Allegedly",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "Fine'ry Madame Chérie",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "Fine'ry Ultra",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDP",
+    "clone": "Fine'ry Why Not",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Hermes Terre d'Hermès",
+    "clone": "Fine'ry Smoke & Vetiver",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gio",
+    "clone": "Fine'ry Aquatica",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Diptyque Philosykos",
+    "clone": "Fine'ry Mystic Fig'ures",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "Fine'ry Petal Please",
+    "pct": 88,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Orchid",
+    "clone": "Fine'ry After Hours",
+    "pct": 87,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
+    "clone": "ALT Fragrances Crystal Intense",
+    "pct": 93,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus",
+    "clone": "ALT Fragrances Executive",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus Cologne",
+    "clone": "ALT Fragrances Executive Cologne",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Lost Cherry",
+    "clone": "ALT Fragrances Cherry Smash",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Tobacco Vanille",
+    "clone": "ALT Fragrances Nicotianna",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Santal 33",
+    "clone": "ALT Fragrances Simply Santal",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre",
+    "clone": "ALT Fragrances Farrah",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Neroli Portofino",
+    "clone": "ALT Fragrances Just Porter",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Bitter Peach",
+    "clone": "ALT Fragrances Peach Smash",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Orchid",
+    "clone": "ALT Fragrances Fleur Noir",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Mojave Ghost",
+    "clone": "ALT Fragrances Desert Phantom",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Bibliothèque",
+    "clone": "ALT Fragrances Novel",
+    "pct": 89,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Love Don't Be Shy",
+    "clone": "ALT Fragrances Bold Love",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela By The Fireplace",
+    "clone": "ALT Fragrances Fireside Marshmallow",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Jazz Club",
+    "clone": "ALT Fragrances Saxophone",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Beach Walk",
+    "clone": "ALT Fragrances Beachside",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Bubble Bath",
+    "clone": "ALT Fragrances Suds",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Layton",
+    "clone": "ALT Fragrances Stallion",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina",
+    "clone": "ALT Fragrances Princess",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina Exclusif",
+    "clone": "ALT Fragrances Duchess",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Pegasus",
+    "clone": "ALT Fragrances Throne",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Herod",
+    "clone": "ALT Fragrances King",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Green Irish Tweed",
+    "clone": "ALT Fragrances Emerald",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Virgin Island Water",
+    "clone": "ALT Fragrances Caribbean Water",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Another 13",
+    "clone": "ALT Fragrances Reality",
+    "pct": 92,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Rose 31",
+    "clone": "ALT Fragrances Thorned Rose",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Bergamote 22",
+    "clone": "ALT Fragrances Bergamot 22",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Gentle Fluidity Gold",
+    "clone": "ALT Fragrances Duchess of Windsor",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Grand Soir",
+    "clone": "ALT Fragrances Grand Evening",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage",
+    "clone": "ALT Fragrances Pristine",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Elixir",
+    "clone": "ALT Fragrances Pristine Elixir",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Black Opium",
+    "clone": "ALT Fragrances Cafe Noir",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Tuxedo",
+    "clone": "ALT Fragrances Tux",
+    "pct": 91,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Valentino Donna Born in Roma",
+    "clone": "ALT Fragrances Rome",
+    "pct": 90,
+    "source": {
+      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Burberry Her Elixir",
+    "clone": "ALT Fragrances Strawberry Milkshake",
+    "pct": 91,
     "source": {
       "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
       "url": ""
