@@ -928,6 +928,17 @@ const ogDesc = (sp, f) => {
   const tail = ' Published notes, similar fragrances and where to find it on Amazon.';
   return f.role === 'alternative' ? `${f.full}, ${rel} ${sp.origFull}${pr}.${tail}` : `${f.full} alternative: ${sp.clone.full}, ${rel.replace('similar to', 'similar').replace('notes overlap with', 'notes overlap')}${pr}.${tail}`;
 };
+const withSite = (t) => (t.length + cfg.siteName.length + 3 <= 70 ? `${t} | ${cfg.siteName}` : t);
+const fragTitle = (f) => {
+  if (f.role === 'alternative' && f.pair && BY[f.pair.with]) {
+    const o = BY[f.pair.with]; let t = `${f.full}: Dupe of ${o.full}`;
+    if (t.length > 66 && !f.full.includes(o.brand)) { const t2 = `${f.full}: Dupe of ${o.name}`; if (o.name.length > 3) t = t2; }
+    return withSite(t);
+  }
+  const n = (f.pairs || []).length;
+  if (f.role === 'original' && n) return withSite(`${f.full} Dupes: ${n} Cheaper Alternative${n === 1 ? '' : 's'}`);
+  return `${f.full}: Notes, Dupes and Alternatives | ${cfg.siteName}`;
+};
 const ogFile = (slug) => (fs.existsSync(path.join(root, 'static', 'og', slug + '.png')) ? `/og/${slug}.png` : null);
 for (const f of F) {
   const p = pairOf(f);
@@ -957,7 +968,7 @@ for (const f of F) {
 </div>`;
   const product = { '@type': 'Product', name: f.full, brand: { '@type': 'Brand', name: f.brand }, description: `${f.full}${f.concentration ? ' ' + f.concentration : ''} for ${f.gender || 'everyone'}. Published notes: ${f.allNotes.join(', ')}.`, ...(f.img ? { image: `${cfg.domain}/img/f/${f.slug}/icon.webp` } : f.imageUrl ? { image: f.imageUrl } : {}) };
   delete product['@type']; const productLd = { ...product };
-  write(`fragrance/${f.slug}`, page({ title: `${f.full}: Notes, Dupes and Alternatives | ${cfg.siteName}`, desc: ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
+  write(`fragrance/${f.slug}`, page({ title: fragTitle(f), desc: ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
 }
 
 // ---- house pages ----
