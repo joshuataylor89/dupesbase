@@ -1,4 +1,4 @@
-# Every 30 minutes (checks for due articles): if an article in data/article-plan.json came due in the last 35 minutes,
+# Every 30 minutes (checks for due articles): if an article in data/article-plan.json or data/guides.json came due in the last 35 minutes,
 # push an empty commit so Cloudflare rebuilds the site (build.mjs only includes articles whose time has passed).
 name: publish-scheduled
 on:
@@ -16,7 +16,7 @@ jobs:
         id: due
         run: |
           node -e '
-            const p=JSON.parse(require("fs").readFileSync("data/article-plan.json","utf8"));
+            const fs=require("fs");const p=JSON.parse(fs.readFileSync("data/article-plan.json","utf8")).concat(fs.existsSync("data/guides.json")?JSON.parse(fs.readFileSync("data/guides.json","utf8")):[]);
             const n=Date.now();
             const due=p.some(a=>{const t=Date.parse(a.at);return t<=n&&t>n-35*60000});
             console.log("due="+due);

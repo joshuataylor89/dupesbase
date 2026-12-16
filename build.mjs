@@ -737,6 +737,42 @@ ${disclosureBox}
   }
 }
 
+// ---------- Ranked guides (data/guides.json) ----------
+{
+  const gPath = path.join(root, 'data', 'guides.json');
+  const GUIDES = fs.existsSync(gPath) ? JSON.parse(fs.readFileSync(gPath, 'utf8')) : [];
+  const nowG = process.env.BUILD_NOW ? Date.parse(process.env.BUILD_NOW) : Date.now();
+  const fmtD = (ms) => new Date(ms).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+  for (const g of GUIDES) {
+    if (Date.parse(g.at) > nowG) continue;
+    const items = g.items.map((it) => { const f = byFull[it.full]; if (!f) throw new Error('guides.json: unknown ' + it.full); return { ...it, f }; });
+    const ref = (it) => { const p = pairOf(it.f); return p && p.asClone ? BY[p.with] : null; };
+    const rows = items.map((it, i) => { const o = ref(it); return `<tr><td>${i + 1}</td><td><a href="#${it.f.slug}">${esc(it.f.full)}</a></td><td>${esc(it.f.concentration || '—')}</td><td>${it.f.year || '—'}</td><td>${o ? `<a href="/fragrance/${o.slug}/">${esc(o.full)}</a>` : esc(it.ref || '—')}</td></tr>`; }).join('\n');
+    const body = `<article>
+<span class="pill">${esc(g.kicker)}</span>
+<h1>${esc(g.h1 || g.title)}</h1>
+<p class="meta">Published ${esc(fmtD(Date.parse(g.at)))} · Updated ${esc(fmtD(Math.max(Date.parse(g.at), Date.parse(cfg.updated) || 0)))}</p>
+${g.intro.map((x, i) => `<p${i ? '' : ' class="lead"'}>${x}</p>`).join('\n')}
+<p><b>How this list works.</b> ${g.how || 'This is an editorial ranking. We have not tested these fragrances ourselves, so the notes come from the published sources linked on each fragrance page, and every "compared to" link is named with its source. Use the list to build a shortlist, then sample before you buy a full bottle.'}</p>
+<h2>${esc(g.tableHead || 'The list at a glance')}</h2>
+<div class="tablewrap"><table>
+<tr><th>#</th><th>Fragrance</th><th>Concentration</th><th>Released</th><th>${esc(g.refHead || 'Commonly compared to')}</th></tr>
+${rows}
+</table></div>
+<h2>${esc(g.listHead || 'The picks')}</h2>
+${items.map((it, i) => `${productCard(it.f, i + 1)}
+<p><b>Why it made the list:</b> ${it.why}${ref(it) ? ` <a href="/compare/${pairSlug(ref(it), it.f)}/">Compare it with ${esc(ref(it).full)}</a>.` : ''}</p>`).join('\n')}
+${g.outro ? `<h2>${esc(g.outroHead || 'How to choose')}</h2>\n${g.outro}` : ''}
+${faqBlock(g.faq)}
+${sourcesFor(items.map((x) => x.f))}
+${disclosureBox}
+</article>`;
+    const post = { slug: g.slug, title: g.title, desc: g.desc, body, blurb: g.blurb, kicker: g.kicker, hero: items[0].f, at: g.at, photoFr: items.map((x) => x.f) };
+    let idx = -1; posts.forEach((q, i) => { if (q.at && q.at <= g.at) idx = i; });
+    if (idx >= 0) posts.splice(idx + 1, 0, post); else posts.push(post);
+  }
+}
+
 // ---------- Static pages ----------
 const aboutFaq = [
   ['What is a fragrance clone, and how is it different from a fake perfume?', 'A fragrance clone, also called a perfume dupe or cologne alternative, is a fragrance made and sold under its own name by a real perfume house, inspired by the scent profile of a popular designer or niche original. A fake perfume copies the original brand’s name and packaging. Clones are sold openly by retailers worldwide.'],

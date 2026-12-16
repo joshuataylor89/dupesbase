@@ -4780,7 +4780,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2023,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
@@ -6725,7 +6725,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2024,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
@@ -14667,7 +14667,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2022,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
@@ -14702,7 +14702,10 @@
     "source": {
       "name": "Fragrantica: Lattafa Perfumes Ishq Al Shuyukh Silver",
       "url": "https://www.fragrantica.com/"
-    }
+    },
+    "aliases": [
+      "Ishq Al Shuyukh Silver"
+    ]
   },
   {
     "name": "The One Mysterious Night",
@@ -19159,7 +19162,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2025,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -19314,7 +19317,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2025,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -20474,7 +20477,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 2023,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
@@ -28523,7 +28526,7 @@
     "brand": "Dior",
     "role": "original",
     "year": 2026,
-    "concentration": "",
+    "concentration": "Extrait",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -28898,7 +28901,7 @@
     "brand": "Giorgio Armani",
     "role": "original",
     "year": 2026,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -29195,7 +29198,7 @@
     "brand": "Giorgio Armani",
     "role": "original",
     "year": 2026,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -32903,7 +32906,7 @@
     "brand": "Lattafa",
     "role": "alternative",
     "year": 0,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "",
     "size": "",
     "tier": "Not rated",
@@ -36215,7 +36218,7 @@
     "brand": "Givenchy",
     "role": "original",
     "year": 0,
-    "concentration": "",
+    "concentration": "EDP",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -36242,7 +36245,7 @@
     "brand": "Paco Rabanne",
     "role": "original",
     "year": 0,
-    "concentration": "",
+    "concentration": "Parfum",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -36261,14 +36264,17 @@
     "source": {
       "name": "Chaos Fragrances: Rabanne Invictus Elixir",
       "url": "https://www.chaosfragrances.com/products/rabanne-invictus-elixir"
-    }
+    },
+    "aliases": [
+      "Rabanne Invictus Elixir"
+    ]
   },
   {
     "name": "Scandal Elixir",
     "brand": "Jean Paul Gaultier",
     "role": "original",
     "year": 0,
-    "concentration": "",
+    "concentration": "Parfum",
     "gender": "Men",
     "size": "",
     "tier": "Not rated",
@@ -36287,7 +36293,10 @@
     "source": {
       "name": "Chaos Fragrances: Jean Paul Gaultier Scandal Elixir",
       "url": "https://www.chaosfragrances.com/products/jean-paul-gaultier-scandal-elixir"
-    }
+    },
+    "aliases": [
+      "Scandal Pour Homme Elixir"
+    ]
   },
   {
     "name": "19 Degree",
@@ -48145,7 +48154,10 @@
     "source": {
       "name": "Chaos Fragrances: Lattafa Pride Art Of Nature Ii EDP",
       "url": "https://www.chaosfragrances.com/products/lattafa-pride-art-of-nature-ii-edp"
-    }
+    },
+    "aliases": [
+      "Art of Nature II"
+    ]
   },
   {
     "name": "Seville",
@@ -53427,6 +53439,872 @@
       "Amyris",
       "Amber",
       "Lily"
+    ]
+  },
+  {
+    "name": "I Will",
+    "brand": "Giorgio Armani",
+    "role": "original",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Cardamom"
+    ],
+    "heart": [
+      "Violet Leaf",
+      "Lavender"
+    ],
+    "base": [
+      "Vanilla",
+      "Leather",
+      "Woody Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Giorgio Armani I Will",
+      "url": "https://www.chaosfragrances.com/products/i-will"
+    }
+  },
+  {
+    "name": "Y Iced Cologne",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 2026,
+    "concentration": "Cologne",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mint",
+      "Ice"
+    ],
+    "heart": [
+      "Mint tea",
+      "Mint",
+      "Blue sage"
+    ],
+    "base": [
+      "Patchouli",
+      "Ambroxan"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Yves Saint Laurent Y Iced Cologne",
+      "url": "https://www.chaosfragrances.com/products/y-iced-cologne"
+    }
+  },
+  {
+    "name": "Polo 67 Eau de Parfum Extreme",
+    "brand": "Ralph Lauren",
+    "role": "original",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Cardamom",
+      "Lemon"
+    ],
+    "heart": [
+      "Pineapple",
+      "Clary sage",
+      "Bourbon geranium"
+    ],
+    "base": [
+      "Cedarwood",
+      "Leather",
+      "Sandalwood",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ralph Lauren Polo 67 Eau de Parfum Extreme",
+      "url": "https://www.chaosfragrances.com/products/polo-67-eau-de-parfum-extreme"
+    }
+  },
+  {
+    "name": "Paradigme Le Parfum",
+    "brand": "Prada",
+    "role": "original",
+    "year": 0,
+    "concentration": "Parfum",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Gourmand Geranium"
+    ],
+    "heart": [
+      "Leather-Vanilla"
+    ],
+    "base": [
+      "Amberever®"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Prada Paradigme Le Parfum",
+      "url": "https://www.chaosfragrances.com/products/paradigme-le-parfum"
+    }
+  },
+  {
+    "name": "1 Million Black",
+    "brand": "Paco Rabanne",
+    "role": "original",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blood orange",
+      "Roasted pineapple"
+    ],
+    "heart": [
+      "Vanilla"
+    ],
+    "base": [
+      "Ebony"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Rabanne 1 Million Black",
+      "url": "https://www.chaosfragrances.com/products/1-million-black"
+    }
+  },
+  {
+    "name": "Ralph's Club New York Parfum",
+    "brand": "Ralph Lauren",
+    "role": "original",
+    "year": 2026,
+    "concentration": "Parfum",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Blackcurrant",
+      "Cardamom",
+      "Cypress"
+    ],
+    "heart": [
+      "Cognac",
+      "Diva lavender",
+      "Geranium",
+      "Oud"
+    ],
+    "base": [
+      "Cashmeran",
+      "Fir balsam absolute",
+      "Oud",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ralph Lauren Ralph's Club New York Parfum",
+      "url": "https://www.chaosfragrances.com/products/ralph-s-club-new-york-parfum"
+    }
+  },
+  {
+    "name": "The One Elixir",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cardamom",
+      "Lemon"
+    ],
+    "heart": [
+      "Whiskey",
+      "Smoke",
+      "Oak",
+      "Davana",
+      "Patchouli",
+      "Clary Sage",
+      "Guaiac Wood"
+    ],
+    "base": [
+      "Leather",
+      "Amber",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Dolce & Gabbana The One Elixir",
+      "url": "https://www.chaosfragrances.com/products/the-one-elixir"
+    },
+    "aliases": [
+      "The One For Men Elixir"
+    ]
+  },
+  {
+    "name": "Sceptre Malachite",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Green Mandarin",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "heart": [
+      "Aromatic Notes",
+      "Lavender",
+      "Spicy Notes",
+      "Pink Pepper",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Amber",
+      "Woody Notes",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Maison Alhambra Sceptre Malachite Eau de Parfum",
+      "url": "https://www.chaosfragrances.com/products/maison-alhambra-sceptre-malachite-edp"
+    }
+  },
+  {
+    "name": "Mishlah",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Black Pepper",
+      "Lavender",
+      "Bergamot"
+    ],
+    "heart": [
+      "Iris",
+      "Petitgrain"
+    ],
+    "base": [
+      "Olibanum",
+      "Amber",
+      "Musk",
+      "Cedarwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Perfumes Mishlah",
+      "url": "https://www.chaosfragrances.com/products/lattafa-perfumes-mishlah"
+    }
+  },
+  {
+    "name": "Habik For Men",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pepper",
+      "Cardamom",
+      "Artemisia",
+      "Bergamot"
+    ],
+    "heart": [
+      "Lavender",
+      "Cinnamon",
+      "Sage"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Sandalwood",
+      "Patchouli",
+      "Musk",
+      "Amberwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Perfumes Habik For Men",
+      "url": "https://www.chaosfragrances.com/products/lattafa-perfumes-habik-for-men"
+    }
+  },
+  {
+    "name": "Fahad",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mandarin",
+      "Pineapple",
+      "Black Pepper"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Lavender",
+      "Artemisia"
+    ],
+    "base": [
+      "Incense",
+      "Patchouli",
+      "Cedarwood",
+      "Ambroxan"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Perfumes Fahad",
+      "url": "https://www.chaosfragrances.com/products/lattafa-perfumes-fahad"
+    }
+  },
+  {
+    "name": "Maahir Honor",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Sweet Lemon",
+      "Mint",
+      "Thyme"
+    ],
+    "heart": [
+      "Lavender",
+      "Rosemary",
+      "Jasmine",
+      "Arabian Moringa"
+    ],
+    "base": [
+      "Musk",
+      "Cedarwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Maahir Honor",
+      "url": "https://www.chaosfragrances.com/products/lattafa-perfumes-maahir-honor"
+    }
+  },
+  {
+    "name": "Teriaq Intense",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Saffron",
+      "Bergamot"
+    ],
+    "heart": [
+      "Plum Liquor",
+      "Cinnamon"
+    ],
+    "base": [
+      "Amber",
+      "Tonka Bean",
+      "Benzoin"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Teriaq Intense EDP",
+      "url": "https://www.chaosfragrances.com/products/lattafa-teriaq-intense-edp"
+    }
+  },
+  {
+    "name": "The Lion's Club Majestueux",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cinnamon",
+      "Pepper"
+    ],
+    "heart": [
+      "Tobacco Leaf",
+      "Incense",
+      "Osmanthus",
+      "Labdanum"
+    ],
+    "base": [
+      "Vanilla",
+      "Vetiver",
+      "Cypriol",
+      "Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: The Lion's Club Majestueux",
+      "url": "https://www.chaosfragrances.com/products/the-lions-club-majestueux"
+    }
+  },
+  {
+    "name": "Fahad Gaze",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Spicy Notes",
+      "Elemi",
+      "Metallic Notes"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Incense",
+      "Patchouli"
+    ],
+    "base": [
+      "Ambergris",
+      "Vanilla",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Arabiyat Prestige Fahad Gaze",
+      "url": "https://www.chaosfragrances.com/products/fahad-gaze-edp"
+    }
+  },
+  {
+    "name": "Fierté",
+    "brand": "French Avenue",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Incense",
+      "Tobacco",
+      "Saffron"
+    ],
+    "heart": [
+      "Elemi",
+      "Cedarwood",
+      "Spices"
+    ],
+    "base": [
+      "Vanilla",
+      "Tonka",
+      "Benzoin"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: French Avenue Fierté EDP",
+      "url": "https://www.chaosfragrances.com/products/fragrance-world-fierte"
+    }
+  },
+  {
+    "name": "Noirè Absolu",
+    "brand": "Arabiyat Prestige",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Clary Sage",
+      "Raspberry",
+      "Bergamot"
+    ],
+    "heart": [
+      "Cedarwood",
+      "Amber"
+    ],
+    "base": [
+      "Leather",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Arabiyat Prestige Noirè Absolu",
+      "url": "https://www.chaosfragrances.com/products/arabiyat-prestige-noire-absolu"
+    }
+  },
+  {
+    "name": "Maestro",
+    "brand": "Gulf Orchid",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Blackcurrant",
+      "Liqueur",
+      "Orange"
+    ],
+    "heart": [
+      "Amber",
+      "Leather",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Patchouli",
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Gulf Orchid Maestro",
+      "url": "https://www.chaosfragrances.com/products/maestro"
+    }
+  },
+  {
+    "name": "Orion",
+    "brand": "Velixir",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cinnamon",
+      "Bergamot"
+    ],
+    "heart": [
+      "Bourbon Vanilla",
+      "Ambroxan",
+      "Praline"
+    ],
+    "base": [
+      "Amber",
+      "Woody Notes",
+      "Musk",
+      "Heliotrope"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Velixir Orion",
+      "url": "https://www.chaosfragrances.com/products/velixir-orion"
+    }
+  },
+  {
+    "name": "Celerio Verdant",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "Extrait",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Lavandin",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Geranium",
+      "Mango",
+      "Dry Wood"
+    ],
+    "base": [
+      "Patchouli",
+      "Moss",
+      "Ambergris"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Dumont Celerio Verdant",
+      "url": "https://www.chaosfragrances.com/products/dumont-celerio-verdant"
+    }
+  },
+  {
+    "name": "Wolf",
+    "brand": "Rayhaan",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cardamom"
+    ],
+    "heart": [
+      "Toffee"
+    ],
+    "base": [
+      "Amberwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Rayhaan Wolf",
+      "url": "https://www.chaosfragrances.com/products/wolf-edp"
+    }
+  },
+  {
+    "name": "Why Not?",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Calabrian Bergamot",
+      "Cardamom"
+    ],
+    "heart": [
+      "Provence Lavender",
+      "Violet Leaf",
+      "Sage"
+    ],
+    "base": [
+      "Madagascar Vanilla Absolute",
+      "Woodleather Accord",
+      "Dual Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bujairami Why Not?",
+      "url": "https://www.chaosfragrances.com/products/bujairami-why-not-edp"
+    }
+  },
+  {
+    "name": "Stylish",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Roasted Pineapple / Tropical Notes",
+      "Blood Orange",
+      "Cardamom"
+    ],
+    "heart": [
+      "Madagascar Vanilla",
+      "Bourbon Vanilla",
+      "Classic Vanilla",
+      "Coconut",
+      "Clary Sage"
+    ],
+    "base": [
+      "Ebony Wood",
+      "Tonka Bean",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bujairami Stylish",
+      "url": "https://www.chaosfragrances.com/products/bujairami-stylish-edp"
+    }
+  },
+  {
+    "year": 2021,
+    "size": "",
+    "tier": "Not rated",
+    "accords": [],
+    "season": [],
+    "name": "Torino21",
+    "brand": "Xerjoff",
+    "role": "original",
+    "concentration": "",
+    "gender": "Unisex",
+    "top": [
+      "Mint",
+      "Lemon",
+      "Basil",
+      "Thyme"
+    ],
+    "heart": [
+      "Black Currant",
+      "Rosemary",
+      "Lavender",
+      "Jasmine"
+    ],
+    "base": [
+      "Lemon Verbena",
+      "Musk"
+    ],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Xerjoff Torino21",
+      "url": "https://www.chaosfragrances.com/products/xerjoff-torino21"
+    }
+  },
+  {
+    "year": 2012,
+    "size": "",
+    "tier": "Not rated",
+    "accords": [],
+    "season": [],
+    "name": "Spicebomb",
+    "brand": "Viktor & Rolf",
+    "role": "original",
+    "concentration": "EDT",
+    "gender": "Men",
+    "top": [
+      "Pink Pepper",
+      "Elemi",
+      "Bergamot",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Cinnamon",
+      "Saffron",
+      "Paprika"
+    ],
+    "base": [
+      "Tobacco",
+      "Leather",
+      "Vetiver"
+    ],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Viktor & Rolf Spicebomb EDT",
+      "url": "https://www.chaosfragrances.com/products/viktor-rolf-spicebomb"
+    }
+  },
+  {
+    "year": 2026,
+    "size": "",
+    "tier": "Not rated",
+    "accords": [],
+    "season": [],
+    "name": "Light Blue Pour Homme Eau de Parfum",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "concentration": "EDP",
+    "gender": "Men",
+    "top": [
+      "Calabrian Yellow Mandarin"
+    ],
+    "heart": [
+      "Seawater Cypress"
+    ],
+    "base": [
+      "Cedarwood"
+    ],
+    "notesNote": "Notes as listed by the retailer. Dolce&Gabbana publishes one note per layer for this fragrance.",
+    "source": {
+      "name": "Harrods: Dolce&Gabbana Light Blue Pour Homme Eau de Parfum",
+      "url": "https://www.harrods.com/en-lv/p/dolceandgabbana-light-blue-pour-homme-eau-de-parfum-50ml-000000000000182098"
+    },
+    "aliases": [
+      "Light Blue Pour Homme EDP",
+      "D&G Light Blue Pour Homme EDP"
+    ]
+  },
+  {
+    "year": 2024,
+    "size": "",
+    "tier": "Not rated",
+    "accords": [],
+    "season": [],
+    "name": "Al Embratur Elixir",
+    "brand": "Zimaya",
+    "role": "alternative",
+    "concentration": "EDP",
+    "gender": "Men",
+    "top": [
+      "Lavender",
+      "Cardamom",
+      "Pepper"
+    ],
+    "heart": [
+      "Patchouli",
+      "Incense"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "notesNote": "Notes as listed by the retailer.",
+    "source": {
+      "name": "Carrefour UAE: Zimaya Al Embratur Elixir Eau de Parfum (sold by Afnan)",
+      "url": "https://www.carrefouruae.com/mafuae/en/perfumes/zimaya-al-embratur-elixir-eau-de-parfum-for-men-100-ml/p/6290171074960"
+    },
+    "aliases": [
+      "Embratur Elixir"
     ]
   }
 ]
