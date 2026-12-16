@@ -5200,12 +5200,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Sage",
+   "Lavender",
+   "Bergamot"
+  ],
+  "heart": [
+   "Hibiscus",
+   "Iris"
+  ],
+  "base": [
+   "Cedarwood",
+   "Vetiver",
+   "Leather",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet."
+  "notesNote": "Published notes have not been added yet.",
+  "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/camaro-homme-intense"
+  }
  },
  {
   "name": "Bad Boy Cobalt",
@@ -20234,13 +20250,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Tobacco leaf",
+   "Spices"
+  ],
+  "heart": [
+   "Tonka bean",
+   "Tobacco flower",
+   "Vanilla",
+   "Cocoa"
+  ],
+  "base": [
+   "Dry fruit accord",
+   "Woods"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
-  "link": "https://www.amazon.com/clp/B08DL1WP8Q"
+  "link": "https://www.amazon.com/clp/B08DL1WP8Q",
+  "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/charuto-tobacco-vanille"
+  }
  },
  {
   "name": "360 Red for Men",
@@ -73943,15 +73974,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "-ORANGE",
+   "CINNAMON",
+   "GREEN APPLE"
+  ],
+  "heart": [
+   "-WHITE FLOWERS",
+   "CLARY SAGE",
+   "AMBER"
+  ],
+  "base": [
+   "-VANILLA",
+   "TONKA BEAN",
+   "AMBERY WOODS",
+   "MUSC"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/prodigy-100ml"
   }
  },
  {
@@ -74303,15 +74347,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Cherry",
+   "Cherry Liqueur",
+   "Almond",
+   "Sour Cherry"
+  ],
+  "heart": [
+   "Plum",
+   "Damask Rose",
+   "Jasmine Sambac",
+   "Raspberry"
+  ],
+  "base": [
+   "Cloves",
+   "Cedar",
+   "Patchouli",
+   "Vetiver",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/cherry-bouquet"
   }
  },
  {
@@ -74343,15 +74403,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Cinnamon",
+   "Cardamom"
+  ],
+  "heart": [
+   "Elemi",
+   "Vanilla",
+   "Sugar"
+  ],
+  "base": [
+   "Musk",
+   "Almond",
+   "Tonka",
+   "Wood",
+   "Praline",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/historic-sahara"
   }
  },
  {
@@ -74363,15 +74438,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fresh spicy",
+   "Aromatic",
+   "Woody"
+  ],
+  "heart": [
+   "Patchouli",
+   "Lavender",
+   "Citrus"
+  ],
+  "base": [
+   "Warm Spicy",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/patchouli-on-fire"
   }
  },
  {
@@ -74723,15 +74809,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mango",
+   "Blackberry",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Jasmine",
+   "Orris",
+   "Lotus"
+  ],
+  "base": [
+   "Vanilla",
+   "Icing pink",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/mango-punch"
   }
  },
  {
@@ -74763,15 +74861,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Raspberry",
+   "Cinnamon",
+   "Cognac (Liquor)"
+  ],
+  "heart": [
+   "Frozen Rose Petals",
+   "Caramel",
+   "Moss"
+  ],
+  "base": [
+   "Oakwood",
+   "Myrrh",
+   "Cedarwood",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/fire-on-ice"
   }
  },
  {
@@ -75143,15 +75254,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Berries",
+   "Mandarin Orange"
+  ],
+  "heart": [
+   "Vanilla",
+   "Cacao",
+   "Rose"
+  ],
+  "base": [
+   "Sugar",
+   "Tonka Bean",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/nebras"
   }
  },
  {
@@ -75743,15 +75866,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Ginger",
+   "Osmanthus",
+   "Citruses",
+   "Artemisia"
+  ],
+  "heart": [
+   "Tobacco",
+   "Patchouli",
+   "Guaiac Wood",
+   "Vetiver"
+  ],
+  "base": [
+   "Tonka Bean"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/paris-corner-perfumes"
   }
  },
  {
@@ -76323,15 +76458,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Cassis"
+  ],
+  "heart": [
+   "Patchouli",
+   "Rose"
+  ],
+  "base": [
+   "Oakmoss",
+   "Musk",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/shaheen-silver"
   }
  },
  {
@@ -77663,15 +77808,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rose",
+   "Patchouli"
+  ],
+  "heart": [
+   "Musk",
+   "Labdanum"
+  ],
+  "base": [
+   "Musk",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/velvet-rose"
   }
  },
  {
@@ -77803,15 +77957,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Bergamot"
+  ],
+  "heart": [
+   "Turkish Rose",
+   "Bulgarian Rose",
+   "Jasmine"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Amber",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/badee-al-oud-amethyst"
   }
  },
  {
@@ -77983,15 +78148,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Lavender",
+   "Bergamot",
+   "Mint"
+  ],
+  "heart": [
+   "Cardamom",
+   "Sage"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ramz-silver"
   }
  },
  {
@@ -78603,15 +78781,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pineapple",
+   "Saffron"
+  ],
+  "heart": [
+   "Balsam Fir",
+   "Jasmine"
+  ],
+  "base": [
+   "Amber",
+   "Cedar",
+   "Agarwood (Oud)"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/qaed-al-fursan"
   }
  },
  {
@@ -78623,15 +78811,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Apple",
+   "Black Currant"
+  ],
+  "heart": [
+   "Lavender",
+   "Patchouli",
+   "Oak Moss"
+  ],
+  "base": [
+   "Saffron",
+   "Musk",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/supremacy-not-only-intense"
   }
  },
  {
@@ -78783,15 +78983,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Pear"
+  ],
+  "heart": [
+   "Sweet Notes",
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk",
+   "Raspberry"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ansaam-gold"
   }
  },
  {
@@ -78903,15 +79114,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Caramel",
+   "Saffron"
+  ],
+  "heart": [
+   "Suede",
+   "Leather",
+   "Tonka Bean"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ishq-al-shuyukh-gold"
   }
  },
  {
@@ -79243,15 +79465,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Cherry Accord",
+   "Bitter Almond"
+  ],
+  "heart": [
+   "Griotte Sirup Scenttrek",
+   "Rose Absolute Orpur"
+  ],
+  "base": [
+   "Peru Balsam",
+   "Roasted Tonka Orpur"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "The Dua Brand official store",
+   "url": "https://theduabrand.com/products/popped-cherry"
   }
  },
  {
@@ -79563,15 +79794,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Warm Spicy",
+   "Tobacco",
+   "Woody"
+  ],
+  "heart": [
+   "Sweet",
+   "Fresh Spicy",
+   "Lavender"
+  ],
+  "base": [
+   "Amber",
+   "Cedarwood",
+   "Oud"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/tobacco-rush"
   }
  },
  {
@@ -80343,15 +80586,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lime",
+   "Mint",
+   "Grapefruit",
+   "Lavender",
+   "Pineapple"
+  ],
+  "heart": [
+   "Black Pepper",
+   "Juniper Berry",
+   "Rosemary",
+   "Geranium",
+   "Frankincense"
+  ],
+  "base": [
+   "Ambroxan",
+   "Vetiver",
+   "Oakmoss",
+   "Tonka Bean",
+   "Cashmeran"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/maahir-legacy"
   }
  },
  {
@@ -80683,15 +80944,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rose",
+   "Musk",
+   "Floral"
+  ],
+  "heart": [
+   "Wood",
+   "Rose",
+   "Jasmine"
+  ],
+  "base": [
+   "Apricot",
+   "Musk",
+   "Peony"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/turathi-red-femme"
   }
  },
  {
@@ -80843,15 +81116,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Ylang-Ylang",
+   "Neroli"
+  ],
+  "heart": [
+   "Vetiver",
+   "White Musk",
+   "Vanilla"
+  ],
+  "base": [
+   "Jasmine",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/supremacy-gold"
   }
  },
  {
@@ -81103,15 +81387,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mint",
+   "Lemon",
+   "Apple"
+  ],
+  "heart": [
+   "Marine Notes",
+   "Clary Sage",
+   "Geranium"
+  ],
+  "base": [
+   "Patchouli",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/blue-sapphire"
   }
  },
  {
@@ -81563,15 +81858,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Peach",
+   "Black Currant",
+   "Pear",
+   "Sweet Orange"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine Sambac",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Sandalwood",
+   "White Musk",
+   "Vanilla",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ramz-gold"
   }
  },
  {
@@ -81663,15 +81973,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fruity",
+   "Jasmine"
+  ],
+  "heart": [
+   "Cedarwood",
+   "Vanilla"
+  ],
+  "base": [
+   "Woody",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/inara-white"
   }
  },
  {
@@ -81743,15 +82062,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Berries",
+   "Peach",
+   "Bergamot"
+  ],
+  "heart": [
+   "Jasmine",
+   "Peony",
+   "Red Lily"
+  ],
+  "base": [
+   "Sandalwood",
+   "Vanilla Flower",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/maahir"
   }
  },
  {
@@ -83904,15 +84235,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Ginger"
+  ],
+  "heart": [
+   "Ambroxan",
+   "Sandalwood"
+  ],
+  "base": [
+   "Musk",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-al-qiam-silver"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/al-qiam-silver"
   }
  },
  {
@@ -83944,15 +84284,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Mint"
+  ],
+  "heart": [
+   "Black Tea",
+   "Ginger",
+   "Lavender"
+  ],
+  "base": [
+   "Ambroxan",
+   "Frankincense",
+   "Cinnamon"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-art-of-arabia-i"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/art-of-arabia-i"
   }
  },
  {
@@ -83984,15 +84335,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Ginger",
+   "Grapefruit",
+   "Mango"
+  ],
+  "heart": [
+   "Jasmine",
+   "Violet",
+   "Cedarwood"
+  ],
+  "base": [
+   "Ambergris",
+   "Woody",
+   "Oakmoss",
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-opulent-dubai"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/opulent-dubai"
   }
  },
  {
@@ -84044,15 +84409,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rum",
+   "Cinnamon",
+   "Sugar"
+  ],
+  "heart": [
+   "Caramel",
+   "Cacao",
+   "Coffee",
+   "Oakmoss"
+  ],
+  "base": [
+   "Vanilla",
+   "Cashmere Wood",
+   "Tonka Bean",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-artisan-ethnique"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/artisan-ethnique"
   }
  },
  {
@@ -84084,15 +84463,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Raspberry"
+  ],
+  "heart": [
+   "Marshmallow",
+   "Freesia"
+  ],
+  "base": [
+   "Vanilla",
+   "Cream",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-mallow-maddnes"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/mallow-madness"
   }
  },
  {
@@ -84104,15 +84493,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pistachio",
+   "Hazelnut",
+   "Black Currant"
+  ],
+  "heart": [
+   "Lactones",
+   "Jasmine",
+   "Lily of the Valley",
+   "Raspberry"
+  ],
+  "base": [
+   "Lactones",
+   "Vanilla",
+   "Tonka Bean"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-affection"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/affection"
   }
  },
  {
@@ -84144,15 +84546,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Passion Flower",
+   "Dew Drop"
+  ],
+  "heart": [
+   "Orchid",
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Amberwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-atheeri"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/atheeri"
   }
  },
  {
@@ -84164,15 +84575,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot"
+  ],
+  "heart": [
+   "Orange Blossom"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Ambroxan",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-angham-second-song"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/angham-second-song"
   }
  },
  {
@@ -84184,15 +84604,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon Meringue Pie"
+  ],
+  "heart": [
+   "Neroli"
+  ],
+  "base": [
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-victoria"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/victoria"
   }
  },
  {
@@ -84264,15 +84690,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Bergamot"
+  ],
+  "heart": [
+   "Cherry Jam",
+   "Cacao"
+  ],
+  "base": [
+   "Vanilla",
+   "Patchouli",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-mayar-cherry-intense"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/mayar-cherry-intense"
   }
  },
  {
@@ -84284,15 +84720,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Grapefruit",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Tuberose",
+   "Solar Notes",
+   "Artemisia"
+  ],
+  "base": [
+   "Amber",
+   "Cashmeran",
+   "Leather",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-fakhar-extrait"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/fakhar-extrait"
   }
  },
  {
@@ -84324,15 +84773,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rum",
+   "Mandarin",
+   "Amaretto"
+  ],
+  "heart": [
+   "Amber",
+   "Patchouli",
+   "Caramel"
+  ],
+  "base": [
+   "Benzoin",
+   "Sandalwood",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-bade-e-al-oud-amethyst-fusion"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/badee-al-oud-amethyst-fusion"
   }
  },
  {
@@ -84344,15 +84805,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Amber",
+   "Cardamom",
+   "Cinnamon",
+   "Benzoin"
+  ],
+  "heart": [
+   "Cashmere",
+   "Heliotrope",
+   "Jasmine",
+   "Tobaco"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-taureau-de-combat"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/taureau-de-combat"
   }
  },
  {
@@ -84384,15 +84859,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pitaya",
+   "Orange",
+   "Candied Cherry"
+  ],
+  "heart": [
+   "Peony",
+   "Frangipani",
+   "Raspberry",
+   "Water Lily"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-jouri"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/jouri"
   }
  },
  {
@@ -84404,15 +84892,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Ylang Ylang",
+   "Nutmeg",
+   "Grapefruit Zest"
+  ],
+  "heart": [
+   "Asmine",
+   "Rose",
+   "White Florals"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Soft Woods"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-queen-of-arabia"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/queen-of-arabia"
   }
  },
  {
@@ -84504,15 +85004,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pineapple",
+   "Creme Brulee"
+  ],
+  "heart": [
+   "Cinnamon",
+   "Turmeric",
+   "Black Pepper",
+   "Benzoin"
+  ],
+  "base": [
+   "Vanilla",
+   "Sandalwood",
+   "Cashmeran",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-bade-e-al-oud-honour-and-glory"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/badee-al-oud-honor-and-glory"
   }
  },
  {
@@ -84524,15 +85037,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pineapple",
+   "Bergamot",
+   "Apple"
+  ],
+  "heart": [
+   "Birch",
+   "Patchouli",
+   "Jasmine"
+  ],
+  "base": [
+   "Leather",
+   "Musk",
+   "Oakmoss",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-al-dur-al-maknoon-silver"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/al-dur-al-maknoon-silver"
   }
  },
  {
@@ -84724,15 +85250,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Rosemary",
+   "Pepper"
+  ],
+  "heart": [
+   "Sea Notes",
+   "Violet"
+  ],
+  "base": [
+   "Musk",
+   "Amber",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-liam-blue-shine"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/liam-blue-shine"
   }
  },
  {
@@ -84784,15 +85321,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Caramel",
+   "Licorice",
+   "Guaiac Wood",
+   "Cedar"
+  ],
+  "heart": [
+   "Agarwood (Oud)",
+   "Sugar",
+   "Sandalwood",
+   "Cashmere Wood"
+  ],
+  "base": [
+   "Incense",
+   "Vanilla",
+   "Amber",
+   "Oakmoss",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-raghba-wood-intense-for-man"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/raghba-wood-intense"
   }
  },
  {
@@ -84884,15 +85437,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Kiwi",
+   "Red Currant",
+   "Rhubarb",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Watermelon",
+   "Cyclamen",
+   "Jasmine"
+  ],
+  "base": [
+   "Musk",
+   "Cedar",
+   "Sandalwood",
+   "Woodsy Notes"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-tamima"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/tamima"
   }
  },
  {
@@ -85704,15 +86271,32 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black currant",
+   "Orange",
+   "Citron",
+   "Mint",
+   "Coriander",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Apricot",
+   "Basil",
+   "Rose",
+   "Violet Leaf"
+  ],
+  "base": [
+   "Fig",
+   "Dates",
+   "Ambrette",
+   "Amberwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-rare-reef"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/rare-reef"
   }
  },
  {
@@ -85724,15 +86308,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Raspberry",
+   "Rose",
+   "Cassis"
+  ],
+  "heart": [
+   "Pink Pepper",
+   "Peony",
+   "Jasmine"
+  ],
+  "base": [
+   "S: Virginia Cedar",
+   "Patchouli",
+   "White Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-modest-deux"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/modest-deux"
   }
  },
  {
@@ -85744,15 +86340,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Â Pear Blossom",
+   "Red Berries",
+   "Mandarin Orange"
+  ],
+  "heart": [
+   "Gardenia",
+   "Frangipani",
+   "Honeysuckle"
+  ],
+  "base": [
+   "Vanilla",
+   "Brown Sugar",
+   "Caramel",
+   "Praline",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-supremacy-gala"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/supremacy-gala-luxury-collection"
   }
  },
  {
@@ -85764,15 +86374,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Vanilla",
+   "White Floral",
+   "Bergamot"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Sugar",
+   "Rum",
+   "Panna cotta",
+   "Honey"
+  ],
+  "base": [
+   "Tonka Beans",
+   "Musk",
+   "Caramel",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-delicious-bouquet"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/delicious-bouquet"
   }
  },
  {
@@ -85784,15 +86410,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Litchi",
+   "Rhubarb",
+   "Bergamot"
+  ],
+  "heart": [
+   "Rose",
+   "Muguet",
+   "Peony",
+   "Vanilla"
+  ],
+  "base": [
+   "Musk",
+   "Cashmere Wood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-souvenir-floral-bouquet"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/souvenir-floral-bouquet"
   }
  },
  {
@@ -85824,15 +86463,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Vetiver",
+   "Ambrofix"
+  ],
+  "heart": [
+   "Saffron",
+   "Raspberry"
+  ],
+  "base": [
+   "Dry Amber",
+   "Carnation",
+   "Cashmere Wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-mirsaal-of-trust"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/mirsaal-of-trust"
   }
  },
  {
@@ -85844,15 +86493,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Lavandin",
+   "Geranium"
+  ],
+  "heart": [
+   "Sandalwood",
+   "Patchouli",
+   "Dry Amber"
+  ],
+  "base": [
+   "Cedarwood",
+   "Musk",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/afnan-ornament-pour-homme"
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/ornament-pour-homme"
   }
  },
  {
@@ -86904,15 +87565,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rum",
+   "Saffron"
+  ],
+  "heart": [
+   "Cinnamon",
+   "Cedar"
+  ],
+  "base": [
+   "Vanilla",
+   "Tobacco"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-farah"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/farah"
   }
  },
  {
@@ -86984,15 +87654,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "-GRAPEFRUIT",
+   "BERGAMOT",
+   "ORANGE",
+   "BASIL"
+  ],
+  "heart": [
+   "-JASMINE",
+   "ORANGE"
+  ],
+  "base": [
+   "-CARAMEL",
+   "TONKA BEAN",
+   "VANILLA",
+   "MUSK",
+   "SANDALWOOD"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-voux-zeste"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/voux-zeste"
   }
  },
  {
@@ -87004,15 +87688,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "GINGER",
+   "SEA SALT"
+  ],
+  "heart": [
+   "AQUATIC",
+   "ALGAE"
+  ],
+  "base": [
+   "VETIVER",
+   "CEDARWOOD",
+   "OAKMOSS"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-zodiac-solmaris"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/zodiac-solmaris"
   }
  },
  {
@@ -87044,15 +87738,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "PEAR",
+   "PEACH",
+   "MANDARIN",
+   "RUM"
+  ],
+  "heart": [
+   "JASMINE",
+   "TUBEROSE"
+  ],
+  "base": [
+   "VANILLA",
+   "SANDAL WOOD",
+   "VETIVER",
+   "MUSK"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-azm"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/azm"
   }
  },
  {
@@ -87084,15 +87791,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "-WHITE CHOCOLATE"
+  ],
+  "heart": [
+   "-MILKY",
+   "CARAMEL"
+  ],
+  "base": [
+   "-BROWN SUGAR",
+   "VANILLA",
+   "PRALINE"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-molten-caramel"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/molten-caramel"
   }
  },
  {
@@ -87124,15 +87840,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "-DATES",
+   "ORANGE",
+   "COFFEE"
+  ],
+  "heart": [
+   "-CARAMEL",
+   "SUGARY",
+   "BEZOIN"
+  ],
+  "base": [
+   "-SANDALWOOD",
+   "VANILLA",
+   "AMBER"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-date-caramel"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/date-caramel"
   }
  },
  {
@@ -87144,15 +87872,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "CARDAMOM",
+   "BERGAMOT",
+   "CINNAMON"
+  ],
+  "heart": [
+   "ORANGE BLOSSOM",
+   "PRALINE",
+   "WHIPPED CREAM"
+  ],
+  "base": [
+   "GUAIAC WOOD",
+   "VANILLA",
+   "DRY WOOD"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-perseviron"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/perseviron"
   }
  },
  {
@@ -87204,15 +87944,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "-BLACKCURRANT",
+   "RASPBERRY",
+   "GREEN TEA"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "-MUSK",
+   "CEDAR WOOD",
+   "CASHMERAN"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-zahri-amara"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/zahri-amara"
   }
  },
  {
@@ -87884,15 +88632,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lavender",
+   "Sage",
+   "Bergamot"
+  ],
+  "heart": [
+   "Plum",
+   "Palo Santo",
+   "Black Pepper"
+  ],
+  "base": [
+   "Sandalwood",
+   "Oud"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://sunnahscents.com/clones"
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/vintage-radio"
   }
  },
  {
@@ -90579,15 +91338,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Pink Pepper",
+   "Black Current"
+  ],
+  "heart": [
+   "Tubercose",
+   "Jasmine",
+   "Almond"
+  ],
+  "base": [
+   "Vanilla",
+   "Cashmeran",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/yara-moi"
   }
  },
  {
@@ -90979,15 +91750,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Banana Cream",
+   "Dulce De Leche"
+  ],
+  "heart": [
+   "Whipped Cream",
+   "Vanilla"
+  ],
+  "base": [
+   "Praline",
+   "Biscuit",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/eclaire-banoffi"
   }
  },
  {
@@ -93399,15 +94180,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Bergamot",
+   "Mint",
+   "Ginger"
+  ],
+  "heart": [
+   "Pear",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Musk",
+   "Amber",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/art-of-universe"
   }
  },
  {
@@ -93419,15 +94212,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Heliotrope",
+   "Pink Pepper",
+   "Cardamom",
+   "Bergamot"
+  ],
+  "heart": [
+   "Almond",
+   "Jasmine",
+   "Lavender"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Vanilla",
+   "Sandalwood",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/art-of-arabia-ii"
   }
  },
  {
@@ -93439,15 +94246,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Olibanum",
+   "Davana",
+   "Bergamot"
+  ],
+  "heart": [
+   "Dates",
+   "Tobacco",
+   "Sandalwood",
+   "Tuberose"
+  ],
+  "base": [
+   "Myrrh",
+   "Vanilla",
+   "Tonka Bean",
+   "Labdanum",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/art-of-arabia-iii"
   }
  },
  {
@@ -93459,15 +94281,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mint",
+   "Bergamot"
+  ],
+  "heart": [
+   "Clary Sage",
+   "Lavender"
+  ],
+  "base": [
+   "Musk",
+   "Vetiver",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/tharwah-silver"
   }
  },
  {
@@ -93479,15 +94311,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mango",
+   "Saffron",
+   "Lemon",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Violet Leaf",
+   "Osmanthus",
+   "Orange Blossom",
+   "Ginger"
+  ],
+  "base": [
+   "Mineral notes",
+   "Suede",
+   "Amber",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/masa"
   }
  },
  {
@@ -93499,15 +94346,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pineapple",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Fig",
+   "Lavender"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/shaheen-gold"
   }
  },
  {
@@ -93519,15 +94376,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Bergamot",
+   "Lemon"
+  ],
+  "heart": [
+   "Cedar"
+  ],
+  "base": [
+   "Sandalwood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/pisa"
   }
  },
  {
@@ -93539,15 +94405,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Olibanum",
+   "Orange"
+  ],
+  "heart": [
+   "Lavender",
+   "Vanilla"
+  ],
+  "base": [
+   "Cedarwood",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/winners-trophy-silver"
   }
  },
  {
@@ -93559,15 +94434,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/winners-trophy-gold"
   }
  },
  {
@@ -93579,15 +94463,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Brioche",
+   "Bergamot",
+   "Freesia"
+  ],
+  "heart": [
+   "Balsam Fir",
+   "Heliotrope"
+  ],
+  "base": [
+   "Vanilla",
+   "Benzoin",
+   "Praline"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/brioche-vanille"
   }
  },
  {
@@ -93619,15 +94514,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Fruits",
+   "Saffron",
+   "Nutmeg"
+  ],
+  "heart": [
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Oud",
+   "Cedar",
+   "Benzoin",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/natural-oud"
   }
  },
  {
@@ -93639,15 +94546,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Raspberry"
+  ],
+  "heart": [
+   "Cedarwood",
+   "Osmanthus",
+   "Orris"
+  ],
+  "base": [
+   "Leather",
+   "Vanilla",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/king-of-arabia"
   }
  },
  {
@@ -94579,15 +95497,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Spices",
+   "Pimento",
+   "Mandarin"
+  ],
+  "heart": [
+   "Incense",
+   "Labdanum",
+   "Orange Blossom",
+   "Patchouli"
+  ],
+  "base": [
+   "Tobacco",
+   "Praline",
+   "Amber",
+   "Tonka Bean",
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/khamrah-dukhan"
   }
  },
  {
@@ -94639,15 +95572,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rose Milk"
+  ],
+  "heart": [
+   "Meringue",
+   "Almond"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/badee-al-oud-noble-blush"
   }
  },
  {
@@ -94699,15 +95641,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Pepper",
+   "Pink Pepper",
+   "Saffron"
+  ],
+  "heart": [
+   "Cade Oil",
+   "Labdanum",
+   "Gurjan Balsam",
+   "Rhubarb"
+  ],
+  "base": [
+   "Leather",
+   "Cedar",
+   "Guaiac Wood",
+   "Patchouli",
+   "Musk",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/maahir-black-edition"
   }
  },
  {
@@ -94839,15 +95797,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fig",
+   "Green Tangerine",
+   "Melon",
+   "Coconut Water"
+  ],
+  "heart": [
+   "Lotus",
+   "Water Lily",
+   "Jasmine"
+  ],
+  "base": [
+   "Ambroxan",
+   "Musk",
+   "Sandalwood",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/mayar-natural-intense"
   }
  },
  {
@@ -94879,15 +95851,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Champagne",
+   "Strawberry",
+   "Tangerine",
+   "Blood Orange",
+   "Rose"
+  ],
+  "heart": [
+   "Gardenia",
+   "Jasmine",
+   "Vanilla Orchid"
+  ],
+  "base": [
+   "Amber",
+   "Sandalwood",
+   "Chestnut"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/haya"
   }
  },
  {
@@ -94899,15 +95885,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Spices",
+   "Bergamot",
+   "Orange"
+  ],
+  "heart": [
+   "Coconut",
+   "Ylang Ylang",
+   "Ambroxan",
+   "Mahonial"
+  ],
+  "base": [
+   "Sandalwood",
+   "Musk",
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/musamam-white-intense"
   }
  },
  {
@@ -94959,15 +95958,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Saffron",
+   "Raspberry"
+  ],
+  "heart": [
+   "Rose",
+   "Geranium",
+   "Patchouli"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Amber",
+   "Leather",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/rouat-al-oud"
   }
  },
  {
@@ -95079,15 +96090,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Guava",
+   "Pink Grapefruit",
+   "Litchi",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Rose",
+   "Peony",
+   "Magnolia"
+  ],
+  "base": [
+   "Leather",
+   "Musk",
+   "Ambergris",
+   "Vanilla",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ajwad-pink-to-pink"
   }
  },
  {
@@ -95099,15 +96125,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Passionfruit",
+   "Ozonic Notes",
+   "Mandarin Orange"
+  ],
+  "heart": [
+   "Raspberry",
+   "Rose",
+   "Sea Salt",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Toffee",
+   "Praline",
+   "Vanilla",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/sakeena"
   }
  },
  {
@@ -98019,15 +99059,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Saffron",
+   "Bitter Almond from Morocco"
+  ],
+  "heart": [
+   "Grandiflorum Jasmine from Egypt",
+   "Ethyl Maltol"
+  ],
+  "base": [
+   "Ambroxan",
+   "Cashmeran",
+   "Ambergris Accord"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "The Dua Brand official store",
+   "url": "https://theduabrand.com/products/casino-royale-nights"
   }
  },
  {
@@ -98699,15 +99749,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citruses",
+   "Fruits"
+  ],
+  "heart": [
+   "White Musk",
+   "Floral Notes",
+   "Vanilla"
+  ],
+  "base": [
+   "White Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/musk-mood"
   }
  },
  {
@@ -101379,15 +102439,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Leather",
+   "Cardamom"
+  ],
+  "heart": [
+   "Jasmine",
+   "Floral Accords"
+  ],
+  "base": [
+   "Patchouli",
+   "Amber",
+   "Vetiver",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/shadow-leather"
   }
  },
  {
@@ -101659,15 +102730,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Crisp Bergamot",
+   "Lush Pineapple",
+   "Offering a fresh",
+   "Inviting opening"
+  ],
+  "heart": [
+   "Exotic Jasmine",
+   "Delicate Lily",
+   "Evoking the lush"
+  ],
+  "base": [
+   "Warm Amber",
+   "Sensual Musk",
+   "Comforting finish",
+   "Reminiscent of the luxurious interiors",
+   "Refined lifestyle of its inspiration"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/venetian"
   }
  },
  {
@@ -101719,15 +102805,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Delicate floral whispers"
+  ],
+  "heart": [
+   "At its core",
+   "The star of this fragrance",
+   "A hint of orchid",
+   "Seductive power of vanilla"
+  ],
+  "base": [
+   "Warm amber",
+   "Sensuous depth of Vanilla S*x",
+   "Ensuring a lasting impression"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/sensual-vanilla"
   }
  },
  {
@@ -101779,15 +102876,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Marine Accord",
+   "Citrus"
+  ],
+  "heart": [
+   "Aquatic Florals",
+   "Sea Salt"
+  ],
+  "base": [
+   "Clean Woods",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/daytime-drift"
   }
  },
  {
@@ -101799,15 +102906,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "The fragrance opens with the opulent",
+   "Iconic feminine scent"
+  ],
+  "heart": [
+   "Adding a lively",
+   "Sensual dimension to the fragrance"
+  ],
+  "base": [
+   "The scent concludes with the rich",
+   "Extreme sensuality",
+   "Providing a leathery",
+   "Distinctive character"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/amore-a-aroma"
   }
  },
  {
@@ -101819,15 +102937,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Nutmeg"
+  ],
+  "heart": [
+   "Tuberose"
+  ],
+  "base": [
+   "Musk",
+   "Lasting finish"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/melodia"
   }
  },
  {
@@ -101899,15 +103024,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Delicate Violet",
+   "Fresh Green Accords"
+  ],
+  "heart": [
+   "Enchanting Iris",
+   "Romantic Rose",
+   "Sensual Jasmine"
+  ],
+  "base": [
+   "Warm Musk",
+   "Subtle Woody Undertones"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/spell-breaker"
   }
  },
  {
@@ -101939,15 +103074,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Vibrant Pink Pepper",
+   "Juicy Mandarin",
+   "Crisp Apple"
+  ],
+  "heart": [
+   "Lush Peony",
+   "Romantic Rose",
+   "Exotic Jasmine"
+  ],
+  "base": [
+   "Sensual Patchouli",
+   "Warm Amber",
+   "Soft Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/haters"
   }
  },
  {
@@ -101979,15 +103126,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Sparkling Bergamot",
+   "Juicy Lychee",
+   "Vibrant Ginger"
+  ],
+  "heart": [
+   "Delicate Peony",
+   "Exotic Turkish Rose"
+  ],
+  "base": [
+   "Rich Cacao",
+   "Earthy Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/dream-chaser"
   }
  },
  {
@@ -101999,15 +103156,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Juicy Pineapple",
+   "Aromatic Cardamom"
+  ],
+  "heart": [
+   "Fresh Blackcurrant Buds",
+   "Lily of the Valley",
+   "Warm Cedar"
+  ],
+  "base": [
+   "Sensual Musk",
+   "Earthy Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/star-island"
   }
  },
  {
@@ -102039,15 +103206,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "A delightful blend of raspberry",
+   "Blackberry",
+   "Apple blossom",
+   "Freesia"
+  ],
+  "heart": [
+   "A harmonious fusion of sweet vanilla",
+   "Honeysuckle",
+   "White hibiscus",
+   "Evoking a sense of romantic charm"
+  ],
+  "base": [
+   "A warm",
+   "Inviting base of peach",
+   "Sandalwood",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/starstruck"
   }
  },
  {
@@ -102659,15 +103842,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citruses",
+   "Lavender",
+   "Orange",
+   "Cardamom",
+   "Myrtle"
+  ],
+  "heart": [
+   "Pepper",
+   "Patchouli",
+   "Lily-of-the-Valley",
+   "Cinnamon Leaf"
+  ],
+  "base": [
+   "Ambroxan",
+   "Woodsy Notes",
+   "Amber",
+   "Cedar",
+   "Oakmoss",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Designer alternative pairing supplied to DupesBase",
-   "url": ""
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ejaazi"
   }
  },
  {
@@ -102799,15 +104000,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Melon",
+   "Cucumber",
+   "Pineapple",
+   "Bergamot",
+   "Black Current"
+  ],
+  "heart": [
+   "Patchouli",
+   "Jasmine",
+   "Sage",
+   "Basil"
+  ],
+  "base": [
+   "Musk",
+   "Woody notes",
+   "Vanilla",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/north-stag-sept-vii"
   }
  },
  {
@@ -102819,15 +104036,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink pepper",
+   "Bergamot",
+   "Lavender",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Saffron",
+   "Cinnamon",
+   "Black pepper"
+  ],
+  "base": [
+   "Tobacco",
+   "Vanilla",
+   "Leather",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/north-stag-huit-viii"
   }
  },
  {
@@ -102899,15 +104130,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Calabrian bergamot",
+   "Italian Orange"
+  ],
+  "heart": [
+   "Agarwood (Oud)",
+   "Amyris",
+   "Coriander"
+  ],
+  "base": [
+   "Leather",
+   "Atlas Cedar",
+   "Sandalwood",
+   "Musk",
+   "Indonesian Patchouli Leaf"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/resurrection"
   }
  },
  {
@@ -102919,15 +104163,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "TANGERINE",
+   "CARDAMOM",
+   "SAFFRON"
+  ],
+  "heart": [
+   "ROSE",
+   "APPLE",
+   "MILKY NOTES"
+  ],
+  "base": [
+   "VANILLA",
+   "SANDALWOOD"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/voux-patisserie"
   }
  },
  {
@@ -102939,15 +104194,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "-GRAPEFRUIT",
+   "BERGAMOT",
+   "ORANGE",
+   "BASIL"
+  ],
+  "heart": [
+   "-JASMINE",
+   "ORANGE"
+  ],
+  "base": [
+   "-CARAMEL",
+   "TONKA BEAN",
+   "VANILLA",
+   "MUSK",
+   "SANDALWOOD"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/voux-zeste"
   }
  },
  {
@@ -103059,15 +104328,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "PINK PEPPER",
+   "CORIANDER",
+   "TANGERINE",
+   "VIOLET"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "AMBERGRIS",
+   "VANILLA",
+   "WOODY",
+   "BENZOIN"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/rifaaqat-adorn"
   }
  },
  {
@@ -103079,15 +104358,32 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Peach",
+   "Blood Orange",
+   "Cardamom"
+  ],
+  "heart": [
+   "Heliotrope",
+   "Davana",
+   "Cognac",
+   "Jasmine"
+  ],
+  "base": [
+   "Sandalwood",
+   "Benzoin",
+   "Cashmeran",
+   "Vanilla",
+   "Tonka Bean",
+   "Labdanum",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/taskeen-1"
   }
  },
  {
@@ -103119,15 +104415,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cocoa",
+   "Incense"
+  ],
+  "heart": [
+   "Jasmine",
+   "Tuberose"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka bean",
+   "Milky"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/taskeen-lactea-divina-100ml"
   }
  },
  {
@@ -103139,15 +104445,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Dark chocolate",
+   "Orange",
+   "Whipped cream"
+  ],
+  "heart": [
+   "Coconut",
+   "Marshmallow",
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Soft woods",
+   "White musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/qissa-delicious"
   }
  },
  {
@@ -103159,15 +104477,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Coconut"
+  ],
+  "heart": [
+   "Heliotrop",
+   "Violet",
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Cashmeran",
+   "Cedar wood",
+   "Sandalwood",
+   "Patchouli",
+   "Vanilla",
+   "Sugary"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/qissa-pink"
   }
  },
  {
@@ -103399,15 +104732,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mango",
+   "Lemon",
+   "Ginger",
+   "Red Berries"
+  ],
+  "heart": [
+   "Woody Notes",
+   "Coumarin",
+   "Jasmine"
+  ],
+  "base": [
+   "Musk",
+   "Amber Oud",
+   "Cypriol Oil"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/ophidian-mango-bliss"
   }
  },
  {
@@ -103419,15 +104765,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Sugar",
+   "Red Berries",
+   "Mandarin Orange"
+  ],
+  "heart": [
+   "Vanilla",
+   "Cacao",
+   "Spicy Notes",
+   "Rose"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Amber Musk",
+   "Woody Notes"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/ophidian-sweet-surrender"
   }
  },
  {
@@ -104059,15 +105418,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange",
+   "Bergamot",
+   "Peach"
+  ],
+  "heart": [
+   "Sweet Amber",
+   "White Musk"
+  ],
+  "base": [
+   "Pear",
+   "Musk",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/supremacy-purple"
   }
  },
  {
@@ -104079,15 +105449,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Peppercorn",
+   "Violet"
+  ],
+  "heart": [
+   "Rose",
+   "Peony",
+   "Muguet"
+  ],
+  "base": [
+   "Musk",
+   "Dry Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/supremacy-pink"
   }
  },
  {
@@ -104099,15 +105479,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Pineapple",
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Moss",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/turathi-purple-femme"
   }
  },
  {
@@ -104119,15 +105509,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange Blossom",
+   "Lemon Zest Bitter",
+   "Raspberry"
+  ],
+  "heart": [
+   "Tuberose",
+   "Mandarin",
+   "Jasmine",
+   "Ambroxan"
+  ],
+  "base": [
+   "Musk",
+   "Woody",
+   "Jasmine Sambac"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/historic-doria"
   }
  },
  {
@@ -104139,15 +105542,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Peach",
+   "Raspberry",
+   "Cassis"
+  ],
+  "heart": [
+   "Heliotrope",
+   "Lily of the Valley",
+   "White Musk"
+  ],
+  "base": [
+   "Sandalwood",
+   "Citrus",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/souvenir-desert-rose"
   }
  },
  {
@@ -104219,15 +105634,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pimento",
+   "Nutmeg"
+  ],
+  "heart": [
+   "Cashmere Wood",
+   "Amber"
+  ],
+  "base": [
+   "Vetiver",
+   "Incense",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/tribute-blue"
   }
  },
  {
@@ -104239,15 +105665,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Saffron",
+   "Jasmine",
+   "Caramel"
+  ],
+  "heart": [
+   "Wood",
+   "Oud"
+  ],
+  "base": [
+   "Amberwood",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/mirsaal-with-love"
   }
  },
  {
@@ -104279,15 +105715,32 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Agarwood",
+   "Saffron",
+   "Lavender",
+   "Bergamot"
+  ],
+  "heart": [
+   "Tonka Bean",
+   "Sandalwood",
+   "Cedar",
+   "Geranium",
+   "Tobacco"
+  ],
+  "base": [
+   "Leather",
+   "Patchouli",
+   "Amber",
+   "Brazilian Rosewood",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/edict-ouddiction"
   }
  },
  {
@@ -104299,15 +105752,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Musk",
+   "Cardamom",
+   "Saffron"
+  ],
+  "heart": [
+   "Lily of the Valley",
+   "Vanilla"
+  ],
+  "base": [
+   "Mint",
+   "Musk",
+   "Oud"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/edict-musctique"
   }
  },
  {
@@ -104319,15 +105783,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cinnamon",
+   "Honey",
+   "Saffron",
+   "Incense"
+  ],
+  "heart": [
+   "Tonka Bean",
+   "Oak",
+   "Praline"
+  ],
+  "base": [
+   "Dates",
+   "Sandalwood",
+   "Caramel",
+   "Dark Chocolate"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/portrait-revival"
   }
  },
  {
@@ -104339,15 +105817,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Vetiver",
+   "Rhubarb",
+   "Incense"
+  ],
+  "heart": [
+   "Rose",
+   "Tonka Bean"
+  ],
+  "base": [
+   "Sandalwood",
+   "Leather",
+   "Cedarwood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/portrait-abstract"
   }
  },
  {
@@ -104359,15 +105849,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Woody",
+   "Saffron",
+   "Bergamot"
+  ],
+  "heart": [
+   "Caramel",
+   "Amber",
+   "Orange",
+   "Citrus Peel"
+  ],
+  "base": [
+   "Ambergris",
+   "Oak Moss",
+   "Ancient Woods"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/violet-bouquet"
   }
  },
  {
@@ -104379,15 +105882,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Lavandin",
+   "Geranium"
+  ],
+  "heart": [
+   "Sandalwood",
+   "Patchouli",
+   "Dry Amber"
+  ],
+  "base": [
+   "Cedarwood",
+   "Musk",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Afnan official store",
+   "url": "https://afnan.com/products/ornament-pour-homme"
   }
  },
  {
