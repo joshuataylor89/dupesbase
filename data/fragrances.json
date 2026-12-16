@@ -20786,7 +20786,9 @@
   "source": {
    "name": "Fragrantica: Jo Milano Paris Game of Spades Full House",
    "url": "https://www.fragrantica.com/"
-  }
+  },
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "longevity": "5.5–7 hours"
  },
  {
   "name": "Prestige Marwa",
@@ -20824,7 +20826,9 @@
   "source": {
    "name": "Parfumo: Arabiyat Prestige Marwa",
    "url": "https://www.parfumo.com/Perfumes/arabiyat-prestige/marwa"
-  }
+  },
+  "projection": "Moderate (arms-length for 1.5–2 hrs)",
+  "longevity": "7–8.5 hours"
  },
  {
   "name": "Khamrah Qahwa",
@@ -33545,7 +33549,9 @@
   "source": {
    "name": "Chaos Fragrances: Zimaya Mazaaj Infused",
    "url": "https://www.chaosfragrances.com/products/mazaaj-infused-edp"
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6.5–8 hours"
  },
  {
   "name": "Reality",
@@ -33603,7 +33609,9 @@
   "source": {
    "name": "Chaos Fragrances: Khadlaj Perfumes Karus Blu Spice",
    "url": "https://www.chaosfragrances.com/products/khadlaj-perfumes-karus-blu-spice"
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Intimation",
@@ -33668,7 +33676,9 @@
   "source": {
    "name": "Chaos Fragrances: Rasasi Hawas Kobra",
    "url": "https://www.chaosfragrances.com/products/hawas-kobra-edp"
-  }
+  },
+  "projection": "Strong / Loud (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Hectic",
@@ -33701,7 +33711,9 @@
   "source": {
    "name": "Chaos Fragrances: Bujairami Hectic",
    "url": "https://www.chaosfragrances.com/products/bujairami-hectic"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours"
  },
  {
   "name": "Exec Cologne",
@@ -37854,7 +37866,9 @@
   "source": {
    "name": "Chaos Fragrances: Arabiyat Prestige Marwa Extrait",
    "url": "https://www.chaosfragrances.com/products/marwa-extrait-extrait-de-parfum"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–10.5 hours"
  },
  {
   "name": "L'Homme",
@@ -99340,7 +99354,9 @@
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "longevity": "4.5–6 hours"
  },
  {
   "name": "La Nuit",
@@ -104891,7 +104907,9 @@
   "aliases": [
    "Expressions III Trois",
    "North Stag Expressions III Trois"
-  ]
+  ],
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6.5–8 hours"
  },
  {
   "name": "North Stag Expressions IV Quatre",
@@ -111680,7 +111698,9 @@
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "longevity": "6–7.5 hours"
  },
  {
   "name": "Intense Tiare",
@@ -112649,7 +112669,9 @@
   "source": {
    "name": "Junaid Perfumes official store",
    "url": "https://world.junaidperfumes.com/products/sanaya-for-him-and-her-western-perfume-200-ml"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours"
  },
  {
   "name": "Hersh 2",
@@ -112703,7 +112725,9 @@
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8.5–10 hours"
  },
  {
   "name": "Imaginary",
@@ -112773,6 +112797,8 @@
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  }
 ]

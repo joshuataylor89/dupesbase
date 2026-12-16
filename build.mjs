@@ -402,6 +402,65 @@ ${disclosureBox}
   posts.push({ slug, title, desc, body, blurb: 'My 10 favorite winter clones for men, ranked, with the original each one is inspired by, my score and how long it lasts on me.', kicker: 'WINTER · MEN' });
 }
 
+// SERIES: Attack of the Clones (deathmatch rankings, worst to best of the top clones)
+const AOTC = [];
+const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = '' }) => {
+  const o = F.find((f) => f.full === orig); if (!o) throw new Error('aotc: unknown ' + orig);
+  const list = (o.pairs || []).filter((p) => p.rep != null).slice(0, n).map((p) => ({ p, f: BY[p.with] }));
+  const N = list.length;
+  const oNotes = new Set(o.nk);
+  const entry = ({ p, f }, i) => {
+    const rank = i + 1;
+    const shared = [...new Set(f.allNotes)].filter((x) => oNotes.has(norm(x)));
+    const lead = (f.top.length ? f.top : f.flat).slice(0, 3);
+    const notesLine = lead.length ? `Opens with ${esc(lead.join(', ').replace(/, ([^,]*)$/, ' and $1'))}.` : 'Notes not listed yet.';
+    const sharedLine = shared.length ? ` Shares ${shared.length} of ${esc(o.name)}'s published notes: ${esc(shared.slice(0, 5).join(', '))}${shared.length > 5 ? ' and more' : ''}.` : '';
+    const tag = rank === 1 ? 'WINNER' : rank <= 3 ? 'PODIUM' : rank === N ? 'FIRST OUT' : '';
+    return `<section class="dv-panel aotc-card" id="rank-${rank}"><div class="aotc-rank">#${rank}${tag ? `<small>${tag}</small>` : ''}</div><div class="aotc-img">${pic(f)}</div><div class="aotc-main"><h2><a href="/fragrance/${f.slug}/">${esc(f.full)}</a></h2><div class="aotc-bar"><span style="width:${p.main}%"></span></div><p class="aotc-pct"><b>${p.main}%</b> closeness to ${esc(o.name)}</p><p>${notesLine}${sharedLine} ${f.tier && f.tier !== 'Not rated' ? `Price tier: ${esc(f.tier)}.` : ''}</p>${perf[f.full] ? `<div class="aotc-perf"><span><small>Projection</small>${esc(perf[f.full][0])}</span><span><small>Longevity (how long it lasts)</small>${esc(perf[f.full][1])}</span></div>` : ''}<p class="aotc-links"><a href="/fragrance/${f.slug}/">Full notes</a> · <a href="/compare/${pairSlug(o, f)}/">Compare with ${esc(o.name)}</a></p></div></section>`;
+  };
+  const cards = list.map(entry).reverse().join('\n');
+  const desc = `Attack of the Clones: the top ${N} ${o.full} dupes ranked from worst to best, from #${N} down to the #1 closest clone, with closeness percentages and links.`;
+  const body = `<article class="aotc">
+<span class="pill">ATTACK OF THE CLONES</span>
+<h1>${esc(title)}</h1>
+<p class="meta">Updated ${esc(cfg.updated)}</p>
+${intro}
+<div class="aotc-hero"><div>${pic(o)}</div><div><b>The original</b><br><a href="/fragrance/${o.slug}/">${esc(o.full)}</a>${o.tier ? `<br><span class="meta">${esc(o.tier)}</span>` : ''}</div></div>
+<h2 class="aotc-h">The deathmatch: #${N} to #1</h2>
+${cards}
+<h2>The final standings</h2>
+<div class="tbl-wrap"><table class="cmp-table"><thead><tr><th>Rank</th><th>Clone</th><th>Closeness</th>${Object.keys(perf).length ? '<th>Projection</th><th>Longevity</th>' : ''}</tr></thead><tbody>${list.map(({ p, f }, i) => `<tr><td>#${i + 1}</td><td><a href="/fragrance/${f.slug}/">${esc(f.full)}</a></td><td>${p.main}%</td>${Object.keys(perf).length ? `<td>${esc((perf[f.full] || ['Not rated yet'])[0].replace(/ \(.*$/, ''))}</td><td>${esc((perf[f.full] || ['', 'Not rated yet'])[1])}</td>` : ''}</tr>`).join('')}</tbody></table></div>
+${perfNote}<p class="hh-note">Closeness percentages are the match scores listed on DupesBase, from supplied rankings and clone lists. We have not lab tested these fragrances, and every clone is its own fragrance, so it won't smell identical to the original on your skin.</p>
+<p class="aotc-more"><a class="btn" href="/attack-of-the-clones/">See other Attack of the Clones here →</a></p>
+${disclosureBox}
+</article>`;
+  const post = { slug, title, desc, body, blurb: `The top ${N} ${o.name} clones fight it out, ranked worst to best with closeness percentages.`, kicker: 'ATTACK OF THE CLONES', hero: o, at, series: 'aotc' };
+  AOTC.push(post); posts.push(post);
+};
+aotcPost({
+  slug: 'attack-of-the-clones-louis-vuitton-imagination-dupe-deathmatch',
+  title: 'Attack of the Clones: Louis Vuitton Imagination Dupe Deathmatch',
+  orig: 'Louis Vuitton Imagination',
+  at: '2026-12-16T17:00:00Z',
+  perf: {
+    "Arabiyat Prestige Marwa": ["Moderate (arms-length for 1.5\u20132 hrs)", "7\u20138.5 hours"],
+    "Mykonos Inception": ["Moderate-Strong (2\u20132.5 hrs)", "8.5\u201310 hours"],
+    "Ibraheem Al Qurashi French Tobacco": ["Strong (2.5\u20133 hrs)", "9\u201311 hours"],
+    "Arabiyat Prestige Marwa Extrait": ["Strong (2.5\u20133 hrs)", "9\u201310.5 hours"],
+    "Rasasi Hawas Kobra": ["Strong / Loud (2.5\u20133 hrs)", "9\u201311 hours"],
+    "Jo Milano Game of Spades Full House": ["Light-Moderate (1\u20131.5 hrs)", "5.5\u20137 hours"],
+    "Zimaya Mazaaj Infused": ["Moderate (1.5\u20132 hrs)", "6.5\u20138 hours"],
+    "Khadlaj Karus Blu Spice": ["Moderate (1.5\u20132 hrs)", "6\u20138 hours"],
+    "Paris Corner North Stag Expressions III Trois": ["Moderate (1.5\u20132 hrs)", "6.5\u20138 hours"],
+    "Ard Al Zaafaran Saheb Intense": ["Light-Moderate (1\u20131.5 hrs)", "6\u20137.5 hours"],
+    "Junaid Perfumes Sanaya": ["Moderate-Strong (2\u20132.5 hrs)", "8\u20139.5 hours"],
+    "Bujairami Hectic": ["Moderate-Strong (2\u20132.5 hrs)", "8\u20139.5 hours"],
+    "Zara Sunrise on the Red Sand Dunes": ["Light-Moderate (1\u20131.5 hrs)", "4.5\u20136 hours"]
+  },
+  perfNote: `<p class="hh-note">Projection and longevity are wear estimates supplied to DupesBase by the site owner, not lab measurements. Projection is how far the scent reaches and for how long; longevity is how many hours it lasts on skin. Your skin, climate and how many sprays you use will change both.</p>`,
+  intro: `<p class="lead">Welcome to Attack of the Clones, where the cheap copies of famous fragrances fight it out and only one walks away with the crown. First up is Louis Vuitton Imagination, the bright citrus, tea and ginger scent with a luxury price tag and more clones chasing it than almost anything else right now.</p>
+<p>We took the 13 closest Imagination clones in our database and ranked them from worst to best. It starts at #13, the first one knocked out, and counts down to the #1 clone that gets closest to the real thing. Every name links to its full page with notes, and every entry shows its closeness percentage so you can see how tight the fight really was.</p>`
+});
 // POST: 10 winter clones for women (owner's own picks, written in his voice)
 {
   const slug = 'best-winter-fragrance-dupes-for-women-2026';
@@ -1061,6 +1120,7 @@ for (const f of F) {
   ${qa ? qa.html : ''}
   ${topThree(f)}
   ${reviewBox(f)}
+  ${f.projection || f.longevity ? `<section class="dv-panel"><h2>Projection and longevity</h2><div class="aotc-perf"><span><small>Projection</small>${esc(f.projection || 'Not rated yet')}</span><span><small>Longevity (how long it lasts)</small>${esc(f.longevity || 'Not rated yet')}</span></div><p class="hh-note">Wear estimates supplied to DupesBase by the site owner, not lab measurements. Your skin, climate and number of sprays will change them.</p></section>` : ''}
   <section class="dv-panel"><h2>Published notes</h2>${f.allNotes.length ? pyramid(f) : '<p class="meta">Not added yet.</p>'}<p class="hh-note">${f.source ? `${f.allNotes.length ? 'Notes as published by ' : 'Brand page: '}${f.source.url ? `<a href="${esc(f.source.url)}" rel="noopener nofollow" target="_blank">${esc(f.source.name)}</a>` : esc(f.source.name)}. ` : ''}We have not tested this fragrance. ${esc(f.notesNote || 'Note lists differ between sources.')}</p></section>
   ${f.accords.length ? `<section class="dv-panel"><h2>Main accords (as listed)</h2><div class="hh-tags">${f.accords.map((t) => tagA('accord', t)).join('')}</div></section>` : ''}
   ${f.season.length ? `<section class="dv-panel"><h2>Season</h2><div class="hh-tags">${f.season.map((t) => tagA('season', t)).join('')}</div><p class="hh-note">Our editorial read of the published accords, not a test result.</p></section>` : ''}
@@ -1142,8 +1202,17 @@ ${disclosureBox}`;
 ${disclosureBox}`;
   write('notes', page({ title: `Fragrance Notes: Browse Perfumes and Dupes by Note | ${cfg.siteName}`, desc: `Browse ${sorted.length} fragrance notes, from bergamot to vanilla, and see the originals and dupes that list each one.`, url: '/notes/', body, crumbs: [['Home', '/'], ['Notes', '/notes/']] }));
 }
+{
+  const list = [...AOTC].reverse();
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/guides/">Latest</a> / Attack of the Clones</nav>
+<span class="pill">SERIES</span><h1>Attack of the Clones</h1>
+<p class="lead">Our deathmatch series. In each one, the top clones of a famous fragrance are ranked from worst to best, with closeness percentages and links to every bottle.</p>
+<div class="cards">${list.map((p) => `<a class="postcard" href="/${p.slug}/"><span class="pc-photos"><span class="pc-img">${pic(p.hero)}</span></span><span class="pill">${esc(p.kicker)}</span><h2>${esc(p.title)}</h2><p>${esc(p.blurb)}</p></a>`).join('\n')}</div>
+${disclosureBox}`;
+  write('attack-of-the-clones', page({ title: `Attack of the Clones: Fragrance Dupe Deathmatches | ${cfg.siteName}`, desc: 'Attack of the Clones: famous fragrances and their top clones, ranked from worst to best with closeness percentages.', url: '/attack-of-the-clones/', body, crumbs: [['Home', '/'], ['Latest', '/guides/'], ['Attack of the Clones', '/attack-of-the-clones/']] }));
+}
 // ---- sitemap, robots, headers ----
-const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/notes/', ...NOTE_PAGES.map(([k]) => `/note/${noteSlug(k)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
+const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/attack-of-the-clones/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/notes/', ...NOTE_PAGES.map(([k]) => `/note/${noteSlug(k)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
 fs.writeFileSync(path.join(root, 'tools', 'og-cards.json'), JSON.stringify(OG_SPECS));
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${cfg.domain}${u}</loc><lastmod>${published}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n# Filtered and pre-filled tool views are the same page as /database/ and /compare/\nDisallow: /database/?\nDisallow: /compare/?\nSitemap: ${cfg.domain}/sitemap.xml\n`);
