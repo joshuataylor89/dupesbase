@@ -8517,7 +8517,7 @@
   },
   {
     "original": "Tom Ford Noir Extreme",
-    "clone": "Just Jack Nior Endurance",
+    "clone": "Just Jack Noir Endurance",
     "pct": null,
     "source": {
       "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -10362,7 +10362,7 @@
   },
   {
     "original": "Bond No. 9 Tribeca",
-    "clone": "Lattafa Bade'e Al Oud Honour and Glory",
+    "clone": "Lattafa Bade'e Al Oud Honor & Glory",
     "pct": null,
     "source": {
       "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
@@ -12067,6 +12067,555 @@
     "pct": null,
     "source": {
       "name": "Parfumo community \"smells similar\" (top suggestion; not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Acqua di Parma Oud",
+    "clone": "Fragrance World Essenza Di Oud",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Amouage Interlude 53",
+    "clone": "Afnan Supremacy Incense",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Azzaro Wanted by Night",
+    "clone": "Lattafa Ansaam Silver",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 The Scent Of Peace",
+    "clone": "Maison Alhambra Kingsman",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Blanche",
+    "clone": "Fragrance World Pure White",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Mojave Ghost Absolu",
+    "clone": "Lattafa Mohra Silky Rose",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Rose Of No Man's Land",
+    "clone": "Lattafa Mohra Silky Rose",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Bad Boy Cobalt Parfum Electrique",
+    "clone": "Lattafa Bade'e Al Oud Honor & Glory",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl Blush Elixir",
+    "clone": "Maison Alhambra Candid",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl Suprême",
+    "clone": "Maison Alhambra BAD Femme",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle Intense",
+    "clone": "Armaf Club de Nuit Woman",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Original Vetiver",
+    "clone": "Fragrance World Vetiver",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Fahrenheit Le Parfum",
+    "clone": "Fragrance World Renheit",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Hypnotic Poison",
+    "clone": "Maison Alhambra Versencia Rouge",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior Sauvage Extrait",
+    "clone": "Lattafa Asad",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Diptyque Do Son",
+    "clone": "Fragrance World Do Son",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue Eau Intense",
+    "clone": "Armaf Aura Fresh",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana The One Royal Night",
+    "clone": "Fragrance World The One & Only Moonlit Night",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua di Giò Parfum",
+    "clone": "Lattafa Suqraat",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Stronger With You Leather",
+    "clone": "Fragrance World Proud Of You Absolute",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Stronger With You Oud",
+    "clone": "Fragrance World Proud of You Oud",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Givenchy Gentleman Boisee",
+    "clone": "Fragrance World Gentleman",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gucci Flora Gorgeous Magnolia",
+    "clone": "Lattafa Yara Moi",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Guerlain L'Homme Ideal Parfum",
+    "clone": "Fragrance World Supreme L'homme Extreme",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Initio Atomic Rose Hair Perfume",
+    "clone": "Maison Alhambra Infini Rose",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier La Belle Paradise Garden",
+    "clone": "Lattafa Khamrah Qahwa",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Scandal Absolu",
+    "clone": "Armaf Odyssey Mandarin Sky",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Lovefest Burning Cherry 48 All Over Body Spray",
+    "clone": "Fragrance World Lush Cherry",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kayali Yum Pistachio Gelato 33 All Over Body Spray",
+    "clone": "Khadlaj Cloud Candy",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Woman In Gold",
+    "clone": "Fragrance World Women in Gold",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme Tresor La Nuit",
+    "clone": "Armaf Club de Nuit Intense Woman",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Bergamote 22",
+    "clone": "Fragrance World Bergamote",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Rose 31",
+    "clone": "Fragrance World Rose 31",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Santal 33",
+    "clone": "Fragrance World Santal",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Thé Noir 29",
+    "clone": "Fragrance World Thé Noir",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian A La Rose",
+    "clone": "Maison Alhambra La Rose",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Jazz Club",
+    "clone": "Fragrance World Olfactory Music Fest",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mancera Aoud Vanille",
+    "clone": "Fragrance World Aoud Vanille",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Montale Sensual Instinct",
+    "clone": "Fragrance World Sensual Instinct",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Narciso Rodriguez For Her Musc Noir",
+    "clone": "Maison Alhambra Narcotic Flower",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Athalia",
+    "clone": "Maison Alhambra Athalia",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Cassili",
+    "clone": "Maison Alhambra Cassili",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Delina La Rosee",
+    "clone": "Maison Alhambra Delilah",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Galloway",
+    "clone": "Fragrance World Galloway",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Safanad",
+    "clone": "Maison Alhambra Safanad",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Parfums de Marly Valaya Exclusif",
+    "clone": "Afnan Mystique Bouquet",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada Candy",
+    "clone": "Maison Alhambra Candy",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada L'Homme Intense",
+    "clone": "Ajmal Evoke Gold for Him",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada Paradoxe Intense",
+    "clone": "Maison Alhambra Paradox Rossa",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Roja Parfums Danger Pour Homme",
+    "clone": "Fragrance World Danger",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Roja Parfums Enigma",
+    "clone": "Fragrance World Enigma Une",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Noir Extreme Parfum",
+    "clone": "Just Jack Noir Endurance",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ombré Leather Reserve",
+    "clone": "Maison Alhambra Amber & Leather",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Oud Wood Intense",
+    "clone": "Maison Alhambra Woody Oud",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Valentino Donna Born In Roma Coral Fantasy",
+    "clone": "Lattafa Ana Abiyed Coral",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Valentino Uomo",
+    "clone": "Fragrance World Uomo",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Viktor & Rolf Spicebomb Night Vision",
+    "clone": "Fragrance World Nuke",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Xerjoff Casamorati Italica",
+    "clone": "Lattafa Eclaire Banoffi",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Libre Le Parfum",
+    "clone": "Maison Alhambra Libbra Intense",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDT",
+    "clone": "Lattafa Fakhar Black",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent Y Eau de Parfum Intense",
+    "clone": "Armaf Odyssey Mega",
+    "pct": null,
+    "source": {
+      "name": "Pairing supplied to DupesBase (not our testing)",
       "url": ""
     }
   }

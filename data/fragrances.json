@@ -79333,7 +79333,7 @@
     }
   },
   {
-    "name": "Nior Endurance",
+    "name": "Noir Endurance",
     "brand": "Just Jack",
     "role": "alternative",
     "year": 0,
@@ -84513,7 +84513,7 @@
     }
   },
   {
-    "name": "Bade'e Al Oud Honour and Glory",
+    "name": "Bade'e Al Oud Honor & Glory",
     "brand": "Lattafa",
     "role": "alternative",
     "year": 0,
@@ -90405,6 +90405,606 @@
     "source": {
       "name": "FragIndex",
       "url": "https://www.fragindex.com/fragrance/coach-coach-the-fragrance"
+    }
+  },
+  {
+    "name": "Essenza Di Oud",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pure White",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Mohra Silky Rose",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Vetiver",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Renheit",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Do Son",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "The One & Only Moonlit Night",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Proud of You Oud",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Gentleman",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Yara Moi",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cloud Candy",
+    "brand": "Khadlaj",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Women in Gold",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Bergamote",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Rose 31",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Santal",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Thé Noir",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "La Rose",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Olfactory Music Fest",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aoud Vanille",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Sensual Instinct",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Athalia",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cassili",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Galloway",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Safanad",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Candy",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Paradox Rossa",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Danger",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Uomo",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nuke",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Eclaire Banoffi",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Pairing supplied to DupesBase",
+      "url": ""
     }
   }
 ]
