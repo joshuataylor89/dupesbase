@@ -110293,15 +110293,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Italian Mandarin",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Strawberry",
+   "Milky Matcha",
+   "Black Tea"
+  ],
+  "base": [
+   "Mate",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the Armaf official store.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-valer"
+   "name": "Armaf official store (The Lion's Club Valer)",
+   "url": "https://armaf.com/products/the-lions-club-valer"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
@@ -121197,15 +121208,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Lavender",
+   "Bergamot",
+   "Orange"
+  ],
+  "heart": [
+   "Violet",
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Cardamom",
+   "Sandalwood",
+   "Pepper",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Date Night Inspired By Layton Parfums de Marly.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Date Night)",
+   "url": "https://bujairami.com.au/products/date-night-inspired-by-layton-parfums-de-marly"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
@@ -121290,15 +121315,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Green Apple",
+   "Calabrian bergamot",
+   "Orange"
+  ],
+  "heart": [
+   "Cashmeran",
+   "Pomarose",
+   "Cedar",
+   "Violet"
+  ],
+  "base": [
+   "Musk",
+   "Amberwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Wicked Inspired by Greenley Parfums de Marly.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Wicked)",
+   "url": "https://bujairami.com.au/products/greenley-life-inspired-by-greenley-parfums-de-marly"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
@@ -121445,15 +121482,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bitter Almond",
+   "Saffron"
+  ],
+  "heart": [
+   "Jasmine",
+   "Cedar"
+  ],
+  "base": [
+   "Ambergrisand Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Lavish life Inspired by Baccarat Rouge 540 Extrait.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Lavish life)",
+   "url": "https://bujairami.com.au/products/lavish-life-inspired-by-baccarat-rouge-540-extrait"
   },
   "factsSource": {
    "name": "Bujairami official store",
@@ -121471,15 +121516,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citrus",
+   "Lavandin"
+  ],
+  "heart": [
+   "Benzoin",
+   "Labdanum",
+   "Woody"
+  ],
+  "base": [
+   "Amergris",
+   "Tonka",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Halo Inspired by Grand Soir Maison Francis Kurkdjian.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Halo)",
+   "url": "https://bujairami.com.au/products/halo-inspired-by-grand-soir-maison-francis-kurkdjian"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
@@ -121536,15 +121592,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cinnamon",
+   "Nutmeg",
+   "Cardamom",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Lavender"
+  ],
+  "base": [
+   "Licorice",
+   "Sandalwood",
+   "Amber",
+   "Patchouli",
+   "Haitian Vetive"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Tip-Top Inspired by Dior Sauvage Elixir.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Tip-Top)",
+   "url": "https://bujairami.com.au/products/tip-top-inspired-by-dior-sauvage-elixir-1"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
   "longevity": "12+ hours"
@@ -121558,15 +121627,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lavender"
+  ],
+  "heart": [
+   "Iris",
+   "Ambrette (Musk Mallow)",
+   "Pear"
+  ],
+  "base": [
+   "Virginia Cedar",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Iris Intense Inspired by Dior Homme Intense.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Iris Intense)",
+   "url": "https://bujairami.com.au/products/iris-intense-inspired-by-dior-homme-intense"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
@@ -121580,15 +121658,36 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Lemon",
+   "Mint",
+   "Pink Pepper",
+   "Bergamot",
+   "Aldehydes",
+   "Coriander"
+  ],
+  "heart": [
+   "Ginger",
+   "Nutmeg",
+   "Jasmine",
+   "Melon"
+  ],
+  "base": [
+   "Incense",
+   "Amber",
+   "Cedar",
+   "Sandalwood",
+   "Patchouli",
+   "Amberwood",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Shu Helou Inspired by BLEU DE CHANEL EDP.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Shu Helou)",
+   "url": "https://bujairami.com.au/products/shu-helou-inspired-by-bleu-de-chanel-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
@@ -121645,15 +121744,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom"
+  ],
+  "heart": [
+   "Lavender",
+   "Virginia Cedar",
+   "Bergamot"
+  ],
+  "base": [
+   "Vetiver",
+   "Caraway"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Crave Inspired by La Nuit de l'Homme YSL.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Crave)",
+   "url": "https://bujairami.com.au/products/crave-inspired-by-la-nuit-de-l-homme-ysl"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
@@ -121667,15 +121775,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lavender",
+   "Bergamot",
+   "Lemon"
+  ],
+  "heart": [
+   "Honey",
+   "Cinnamon",
+   "Cashmeran",
+   "Jasmine Sambac"
+  ],
+  "base": [
+   "Tobacco Leaf",
+   "Vanilla",
+   "Tonka Bean"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Casanova XJ 1861 Naxos Xerjoff.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Casanova)",
+   "url": "https://bujairami.com.au/products/casanova-xj-1861-naxos-xerjoff"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
@@ -121711,15 +121832,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Tobacco Leaf",
+   "Spicy Notes"
+  ],
+  "heart": [
+   "Vanilla",
+   "Cacao",
+   "Tonka Bean",
+   "Tobacco blossom"
+  ],
+  "base": [
+   "Dried Fruits",
+   "Woody Notes"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Vanacco Inspired by Tobacco Vanille Tom Ford.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Vanacco)",
+   "url": "https://bujairami.com.au/products/vanacco-inspired-by-tobacco-vanille-tom-ford"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
@@ -121733,18 +121865,14 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours",
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "notesNote": ""
  },
  {
   "name": "Royal Oud",
@@ -121755,15 +121883,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Lemon",
+   "Sicilian Bergamot"
+  ],
+  "heart": [
+   "Cedar",
+   "Angelica",
+   "Galbanum"
+  ],
+  "base": [
+   "Sandalwood",
+   "Agarwood (Oud)",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Majestic Oud Inspired by Royal Oud Creed - Extrait.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Majestic Oud)",
+   "url": "https://bujairami.com.au/products/majestic-oud-inspired-by-royal-oud-creed-extrait"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
@@ -121777,15 +121917,34 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cinnamon",
+   "Agarwood (Oud)",
+   "Saffron",
+   "Incense",
+   "Nutmeg",
+   "Green Apple",
+   "White Pear"
+  ],
+  "heart": [
+   "Patchouli",
+   "Jasmine"
+  ],
+  "base": [
+   "Tobacco",
+   "Madagascar Vanilla",
+   "Amber",
+   "Guaiac Wood",
+   "Sandalwood",
+   "White Musk",
+   "Haitian Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Havana Inspired by Mancera Red Tobacco.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Havana)",
+   "url": "https://bujairami.com.au/products/me-n-u-inspired-by-mancera-red-tobacco"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
   "longevity": "12+ hours"
@@ -121913,15 +122072,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Blackberry"
+  ],
+  "heart": [
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the official store page for Endless Love Inspired by Her Elixir de Parfum Burberry.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store (Endless Love)",
+   "url": "https://bujairami.com.au/products/endless-love-inspired-by-her-elixir-de-parfum-burberry"
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
