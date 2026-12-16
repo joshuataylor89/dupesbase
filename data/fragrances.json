@@ -76628,15 +76628,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Coconut",
+   "Lime",
+   "Bergamot",
+   "Mandarin"
+  ],
+  "heart": [
+   "Ginger",
+   "Ylang-Ylang",
+   "Indian Jasmine",
+   "Hibiscus"
+  ],
+  "base": [
+   "White Rum",
+   "Sugar Cane",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/secret-lagoon"
   }
  },
  {
@@ -78421,15 +78435,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Violet",
+   "Cardamom"
+  ],
+  "heart": [
+   "Iris",
+   "Ambrox"
+  ],
+  "base": [
+   "Cedarwood",
+   "Leather",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/ruhe"
   }
  },
  {
@@ -92520,15 +92544,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Are Orange",
+   "Green Lemon",
+   "Mint",
+   "Black Currant"
+  ],
+  "heart": [
+   "Are Apricot",
+   "Basil",
+   "Aqueous accord",
+   "May Rose"
+  ],
+  "base": [
+   "Are Dates",
+   "Fig",
+   "Mossm Amberis"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store",
+   "url": "https://bujairami.com.au/products/mad-love-inspired-by-pacific-chill-louis-vuitton"
   }
  },
  {
@@ -92620,15 +92658,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Is Caramel"
+  ],
+  "heart": [
+   "Are Coumarin",
+   "Honey"
+  ],
+  "base": [
+   "Are Vanilla",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Bujairami official store",
+   "url": "https://bujairami.com.au/products/vanilla-dream-inspired-by-bianco-latte-giardini-di-toscana"
   }
  },
  {
@@ -96379,15 +96425,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Currant",
+   "Pink Pepper",
+   "Bergamot"
+  ],
+  "heart": [
+   "Jasmine Sambac",
+   "Jasmine",
+   "Jasmine Tea"
+  ],
+  "base": [
+   "Vanilla",
+   "Cashmere",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/love-in-rome"
   }
  },
  {
@@ -96419,15 +96477,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Ginger"
+  ],
+  "heart": [
+   "Green Tea",
+   "Peach",
+   "Jasmine",
+   "Apple"
+  ],
+  "base": [
+   "Marshmallow",
+   "Vanilla",
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/secret-duchess"
   }
  },
  {
@@ -96519,15 +96589,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cherry",
+   "Cherry Liqueur",
+   "Bitter almond"
+  ],
+  "heart": [
+   "Cherry Syrup",
+   "Rose",
+   "Jasmine"
+  ],
+  "base": [
+   "Sandalwood",
+   "Vetiver",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/sinful-100ml"
   }
  },
  {
@@ -96879,15 +96961,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Juniper",
+   "Lemon",
+   "Bergamot",
+   "Pepper"
+  ],
+  "heart": [
+   "Pine Needles",
+   "Incense",
+   "Orris Root"
+  ],
+  "base": [
+   "Sandalwood",
+   "Vanilla",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/morning-rain"
   }
  },
  {
@@ -108614,15 +108709,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Lemon"
+  ],
+  "heart": [
+   "Jasmine",
+   "Caremel"
+  ],
+  "base": [
+   "Musk",
+   "Vanila"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/empire-victor-100-ml-edp-spray-best-perfume-for-women"
   }
  },
  {
@@ -108634,15 +108738,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Ginger",
+   "Amber"
+  ],
+  "base": [
+   "Musk",
+   "Vetiver",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/empire-crown-100-ml-edp-spray-best-perfume-spray-for-men-online-dubai-uae"
   }
  },
  {
@@ -108654,15 +108768,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Saffron"
+  ],
+  "heart": [
+   "Rose",
+   "Patchouli",
+   "Lavender"
+  ],
+  "base": [
+   "Musk",
+   "Cashmere",
+   "Caramel",
+   "Sandalwood",
+   "Cedarwood",
+   "Leather",
+   "Nutmeg"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/empire-regent-100-ml-edp-spray-luxury-perfume-for-men-and-women-dubai-uae"
   }
  },
  {
@@ -108674,15 +108803,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Rose",
+   "Davana"
+  ],
+  "heart": [
+   "Nutmeg",
+   "Cardamom"
+  ],
+  "base": [
+   "Vanilla",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/karus-oud-fire-100-ml-edp-spray"
   }
  },
  {
@@ -108694,15 +108833,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pepper",
+   "Pink Peppercorns",
+   "Ginger"
+  ],
+  "heart": [
+   "Incense",
+   "Lavender",
+   "Cypress"
+  ],
+  "base": [
+   "Patchouli",
+   "Labdanum",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/gaith-100-ml-edp-spray-men-perfumes-dubai-uae"
   }
  },
  {
@@ -108714,15 +108865,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Coconut"
+  ],
+  "heart": [
+   "Jasmine",
+   "Heliotrope",
+   "Rose"
+  ],
+  "base": [
+   "Sandalwood",
+   "Cashmeran",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/nuha-85-ml-edp-spray-perfume-for-women-dubai-uae"
   }
  },
  {
@@ -108754,15 +108916,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "The delicate allure of Jasmine",
+   "Creating a fresh"
+  ],
+  "heart": [
+   "At its heart",
+   "The nutty smoothness of Almond",
+   "Delivering a soft",
+   "Indulgent middle"
+  ],
+  "base": [
+   "As the fragrance settles",
+   "A comforting",
+   "Spicy base of Vanilla",
+   "Cedarwood",
+   "Nutmeg lingers",
+   "Leaving a lasting impression of warmth",
+   "Refinement"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/khadlaj-fursan-white-100-ml-edp-spray-perfume-for-women-best-price-in-dubai-uae"
   }
  },
  {
