@@ -52233,7 +52233,9 @@
   "source": {
    "name": "Chaos Fragrances: Rasasi Hawas Thunder",
    "url": "https://www.chaosfragrances.com/products/hawas-thunder-thunder"
-  }
+  },
+  "projection": "Strong (arms-length+ for 2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "True Self Absolute",
@@ -52293,7 +52295,9 @@
   "source": {
    "name": "Chaos Fragrances: Mykonos Conquer",
    "url": "https://www.chaosfragrances.com/products/conquer"
-  }
+  },
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "Bianca Artisan Aspiration",
@@ -54847,7 +54851,9 @@
   "source": {
    "name": "Fragrantica: Dumont Nitro Elixir",
    "url": "https://www.fragrantica.com/designers/Dumont.html"
-  }
+  },
+  "projection": "Nuclear / room-filling (3.5–4+ hrs)",
+  "longevity": "11–12+ hours"
  },
  {
   "name": "Nitro White",
@@ -111871,16 +111877,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Neroli",
+   "Lily of the valley"
+  ],
+  "base": [
+   "Clearwood",
+   "Ambroxan",
+   "Patchouli",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9 hours"
  },
  {
   "name": "Momento",
@@ -112800,5 +112821,72 @@
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "9–11 hours"
+ },
+ {
+  "name": "Modhesh Noble",
+  "brand": "Zimaya",
+  "role": "alternative",
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom",
+   "Black currant"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Lavender",
+   "Musk"
+  ],
+  "base": [
+   "Amber",
+   "Patchouli"
+  ],
+  "source": {
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8.5–10 hours",
+  "year": 0,
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Mosaic",
+  "brand": "Gulf Orchid",
+  "role": "alternative",
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Orris"
+  ],
+  "base": [
+   "Modern amber",
+   "Patchouli",
+   "Musks"
+  ],
+  "source": {
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours",
+  "year": 0,
+  "accords": [],
+  "season": []
  }
 ]

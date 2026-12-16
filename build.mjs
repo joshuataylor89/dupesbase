@@ -404,10 +404,12 @@ ${disclosureBox}
 
 // SERIES: Attack of the Clones (deathmatch rankings, worst to best of the top clones)
 const AOTC = [];
-const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = '' }) => {
-  const o = F.find((f) => f.full === orig); if (!o) throw new Error('aotc: unknown ' + orig);
+const aotcPost = ({ slug, title, orig, short, n = 13, intro, at, perfNote = '' }) => {
+  const o0 = F.find((f) => f.full === orig); if (!o0) throw new Error('aotc: unknown ' + orig);
+  const o = short ? { ...o0, name: short } : o0;
   const list = (o.pairs || []).filter((p) => p.rep != null).slice(0, n).map((p) => ({ p, f: BY[p.with] }));
   const N = list.length;
+  const perf = Object.fromEntries(list.filter(({ f }) => f.projection || f.longevity).map(({ f }) => [f.full, [f.projection || 'Not rated yet', f.longevity || 'Not rated yet']]));
   const oNotes = new Set(o.nk);
   const entry = ({ p, f }, i) => {
     const rank = i + 1;
@@ -425,7 +427,7 @@ const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = 
 <h1>${esc(title)}</h1>
 <p class="meta">Updated ${esc(cfg.updated)}</p>
 ${intro}
-<div class="aotc-hero"><div>${pic(o)}</div><div><b>The original</b><br><a href="/fragrance/${o.slug}/">${esc(o.full)}</a>${o.tier ? `<br><span class="meta">${esc(o.tier)}</span>` : ''}</div></div>
+<div class="aotc-hero"><div>${pic(o)}</div><div><b>The original</b><br><a href="/fragrance/${o.slug}/">${esc(o.full)}</a>${o.tier && o.tier !== 'Not rated' ? `<br><span class="meta">${esc(o.tier)}</span>` : ''}</div></div>
 <h2 class="aotc-h">The deathmatch: #${N} to #1</h2>
 ${cards}
 <h2>The final standings</h2>
@@ -442,24 +444,20 @@ aotcPost({
   title: 'Attack of the Clones: Louis Vuitton Imagination Dupe Deathmatch',
   orig: 'Louis Vuitton Imagination',
   at: '2026-12-16T17:00:00Z',
-  perf: {
-    "Arabiyat Prestige Marwa": ["Moderate (arms-length for 1.5\u20132 hrs)", "7\u20138.5 hours"],
-    "Mykonos Inception": ["Moderate-Strong (2\u20132.5 hrs)", "8.5\u201310 hours"],
-    "Ibraheem Al Qurashi French Tobacco": ["Strong (2.5\u20133 hrs)", "9\u201311 hours"],
-    "Arabiyat Prestige Marwa Extrait": ["Strong (2.5\u20133 hrs)", "9\u201310.5 hours"],
-    "Rasasi Hawas Kobra": ["Strong / Loud (2.5\u20133 hrs)", "9\u201311 hours"],
-    "Jo Milano Game of Spades Full House": ["Light-Moderate (1\u20131.5 hrs)", "5.5\u20137 hours"],
-    "Zimaya Mazaaj Infused": ["Moderate (1.5\u20132 hrs)", "6.5\u20138 hours"],
-    "Khadlaj Karus Blu Spice": ["Moderate (1.5\u20132 hrs)", "6\u20138 hours"],
-    "Paris Corner North Stag Expressions III Trois": ["Moderate (1.5\u20132 hrs)", "6.5\u20138 hours"],
-    "Ard Al Zaafaran Saheb Intense": ["Light-Moderate (1\u20131.5 hrs)", "6\u20137.5 hours"],
-    "Junaid Perfumes Sanaya": ["Moderate-Strong (2\u20132.5 hrs)", "8\u20139.5 hours"],
-    "Bujairami Hectic": ["Moderate-Strong (2\u20132.5 hrs)", "8\u20139.5 hours"],
-    "Zara Sunrise on the Red Sand Dunes": ["Light-Moderate (1\u20131.5 hrs)", "4.5\u20136 hours"]
-  },
   perfNote: `<p class="hh-note">Projection and longevity are wear estimates supplied to DupesBase by the site owner, not lab measurements. Projection is how far the scent reaches and for how long; longevity is how many hours it lasts on skin. Your skin, climate and how many sprays you use will change both.</p>`,
   intro: `<p class="lead">Welcome to Attack of the Clones, where the cheap copies of famous fragrances fight it out and only one walks away with the crown. First up is Louis Vuitton Imagination, the bright citrus, tea and ginger scent with a luxury price tag and more clones chasing it than almost anything else right now.</p>
 <p>We took the 13 closest Imagination clones in our database and ranked them from worst to best. It starts at #13, the first one knocked out, and counts down to the #1 clone that gets closest to the real thing. Every name links to its full page with notes, and every entry shows its closeness percentage so you can see how tight the fight really was.</p>`
+});
+aotcPost({
+  slug: 'attack-of-the-clones-ysl-myslf-labsolu-dupe-deathmatch',
+  title: "Attack of the Clones: YSL MYSLF L'Absolu Dupe Deathmatch",
+  orig: "Yves Saint Laurent Myslf L'Absolu",
+  short: "MYSLF L'Absolu",
+  n: 6,
+  at: '2026-12-17T15:00:00Z',
+  perfNote: `<p class="hh-note">Projection and longevity are wear estimates supplied to DupesBase by the site owner, not lab measurements. Projection is how far the scent reaches and for how long; longevity is how many hours it lasts on skin. Your skin, climate and how many sprays you use will change both.</p>`,
+  intro: `<p class="lead">Attack of the Clones is back, and this time the target is Yves Saint Laurent MYSLF L'Absolu, the deeper, spicier take on MYSLF built around ginger, cardamom, orange blossom and patchouli. It's a designer bottle with a designer price, and the clone houses wasted no time going after it.</p>
+<p>Six clones made it into the ring. We ranked them from worst to best, starting at #6, the first one knocked out, and counting down to the #1 clone that gets closest to the real thing. Every name links to its full page, and every entry shows its closeness percentage plus how far it projects and how long it lasts.</p>`
 });
 // POST: 10 winter clones for women (owner's own picks, written in his voice)
 {
