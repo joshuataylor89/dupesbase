@@ -35940,34 +35940,40 @@
     "name": "9am Dive",
     "brand": "Afnan",
     "role": "alternative",
-    "year": 0,
+    "year": 2022,
     "concentration": "",
-    "gender": "",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [
-      "Lemon",
       "Mint",
-      "Black Currant",
+      "Blackcurrant",
+      "Lemon",
       "Pink Pepper"
     ],
     "heart": [
       "Apple",
-      "Incense",
-      "Cedar"
+      "Cedar",
+      "Frankincense"
     ],
     "base": [
+      "Patchouli",
       "Ginger",
       "Sandalwood",
-      "Patchouli",
       "Jasmine"
     ],
-    "accords": [],
+    "accords": [
+      "Fresh",
+      "Aquatic",
+      "Citrus",
+      "Fruity",
+      "Sweet"
+    ],
     "season": [],
-    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "notesNote": "Notes as listed on Parfumo, where it is part of the 9am / 9pm collection and is marked as appearing to be discontinued.",
     "source": {
-      "name": "Chaos Fragrances: Afnan 9am Dive",
-      "url": "https://www.chaosfragrances.com/products/afnan-9am-dive"
+      "name": "Parfumo: 9am Dive by Afnan Perfumes",
+      "url": ""
     }
   },
   {

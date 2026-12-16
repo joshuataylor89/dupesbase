@@ -12132,5 +12132,14 @@
       "name": "FragIndex best clone (reported match; not our testing)",
       "url": "https://www.fragindex.com/fragrance/carolina-herrera-virgin-mint"
     }
+  },
+  {
+    "original": "Yves Saint Laurent Y EDT",
+    "clone": "Afnan 9am Dive",
+    "pct": null,
+    "source": {
+      "name": "Parfumo community \"smells similar\" (top suggestion; not our testing)",
+      "url": ""
+    }
   }
 ]
