@@ -1,0 +1,47 @@
+# Daily Amazon Creators API sync: finds ASINs for fragrances that don't have one yet (direct product links)
+# and refreshes product titles/images for known ASINs (Amazon content must stay current).
+# Needs repository secrets AMZ_CREDENTIAL_ID and AMZ_CREDENTIAL_SECRET (Associates Central > Tools > Creators API).
+name: amazon-sync
+on:
+  schedule:
+    - cron: '41 7 * * *'
+  workflow_dispatch:
+    inputs:
+      max:
+        description: 'Max new lookups this run'
+        default: '7000'
+permissions:
+  contents: write
+concurrency: amazon-sync
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      AMZ_CREDENTIAL_ID: ${{ secrets.AMZ_CREDENTIAL_ID }}
+      AMZ_CREDENTIAL_SECRET: ${{ secrets.AMZ_CREDENTIAL_SECRET }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Check secrets
+        id: chk
+        run: |
+          if [ -z "$AMZ_CREDENTIAL_ID" ] || [ -z "$AMZ_CREDENTIAL_SECRET" ]; then echo "Creators API secrets not set yet; skipping."; echo "go=false" >> $GITHUB_OUTPUT; else echo "go=true" >> $GITHUB_OUTPUT; fi
+      - name: Refresh known products
+        if: steps.chk.outputs.go == 'true'
+        run: node tools/amazon.mjs refresh
+      - name: Look up new products
+        if: steps.chk.outputs.go == 'true'
+        run: node tools/amazon.mjs search --max ${{ github.event.inputs.max || '6000' }}
+      - name: Commit
+        if: steps.chk.outputs.go == 'true'
+        run: |
+          git config user.name "dupesbase-bot"
+          git config user.email "bot@dupesbase.com"
+          git add data/amazon*.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Amazon sync: product links and images"
+          git pull --rebase
+          git push

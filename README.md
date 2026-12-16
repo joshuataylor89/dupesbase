@@ -40,3 +40,12 @@ Names are matched loosely, and `aliases` in `data/fragrances.json` (for example 
 ## Adding a fragrance
 
 Add an object to `data/fragrances.json` with `top`/`heart`/`base` (or `flat`), a `source`, and for an alternative `similarTo` (the original's `name`) plus `pairSource`. Pair pages, compare pages, sitemap and the Pairs view are generated automatically.
+
+## Amazon product links and images (Creators API)
+
+`tools/amazon.mjs` uses Amazon's official Creators API (PA-API 5's replacement) to find each fragrance's ASIN, so the
+Amazon button goes straight to the product page, and to show Amazon's own product image when we have no photo.
+It runs daily from `.github/workflows/amazon-sync.yml` once the repository secrets `AMZ_CREDENTIAL_ID` and
+`AMZ_CREDENTIAL_SECRET` exist (Associates Central > Tools > Creators API > Create Application > Add credential).
+Confident matches go to `data/amazon.json`; unsure ones go to `data/amazon-review.json` for a person to check.
+Images are refreshed every day and the build drops any image older than 36 hours. No scraping of Amazon.

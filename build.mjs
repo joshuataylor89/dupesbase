@@ -22,6 +22,7 @@ const F = JSON.parse(fs.readFileSync(path.join(root, 'data/fragrances.json'), 'u
 const PRICES_RAW = fs.existsSync(path.join(root, 'data/prices.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data/prices.json'), 'utf8')) : {};
 // Each entry: { size: "3.4 oz / 100 ml", quotes: [{ amount, source, date }] }. The site shows the average of the quotes.
 const PRICES = {};
+const AMZ = fs.existsSync(path.join(root, 'data/amazon.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data/amazon.json'), 'utf8')) : {};
 for (const [k, v] of Object.entries(PRICES_RAW)) {
   const qs = (v.quotes || []).filter((q) => q.amount > 0);
   if (!qs.length) continue;
@@ -44,6 +45,9 @@ const norm = (n) => { const k = n.toLowerCase().trim(); return SYN[k] || k; };
     f.allNotes = [...f.top, ...f.heart, ...f.base, ...f.flat];
     f.nk = [...new Set(f.allNotes.map(norm))];
     f.accords = f.accords || []; f.season = f.season || [];
+    const az = AMZ[f.full];
+    if (az && az.asin && !f.asin && !f.link) f.asin = az.asin;
+    if (az && az.img && az.at && Date.now() - Date.parse(az.at) < 36 * 3600e3 && !f.imageUrl) f.imageUrl = az.img; // Amazon images must stay fresh: daily refresh, ignored after 36h
     const dir = path.join(root, 'static', 'img', 'f', f.slug);
     if (fs.existsSync(path.join(dir, 'icon.webp'))) f.img = 1;
     if (fs.existsSync(dir)) f.n = fs.readdirSync(dir).filter((x) => /^\d+\.webp$/.test(x)).length;
