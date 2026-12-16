@@ -924,8 +924,13 @@ const figTxt = (q) => (q.rep != null ? ` (reported ~${q.main}% match)` : votesOf
 const qScore = (q) => (q.rep != null ? 3e6 + q.main : votesOf(q) ? 2e6 + votesOf(q) : q.main != null ? 1e6 + q.main : 0);
 const byBest = (arr) => arr.slice().sort((x, y) => qScore(y) - qScore(x));
 const quickAnswer = (f) => {
+  const A = qaDupeOf(f), B = qaBest(f);
+  if (A && B) return { html: A.html + B.html, faq: [...A.faq, ...B.faq], lead: f.role === 'original' ? B.lead + ' ' + A.lead : A.lead + ' ' + B.lead };
+  return A || B;
+};
+const qaDupeOf = (f) => {
   const short = !GENERIC_NAME.test(f.name) && f.name.length > 3 && f.name.toLowerCase() !== f.brand.toLowerCase();
-  if (f.role === 'alternative' && (f.origs || []).length) {
+  if ((f.origs || []).length) {
     const os = byBest(f.origs).slice(0, 3), o = BY[os[0].with], more = os.slice(1).map((q) => BY[q.with].full);
     const sn = os[0].source ? os[0].source.name : '';
     const src = /^Reported/i.test(sn) ? ' The similarity figure was supplied to us and is not our own testing.' : sn ? ` Source: ${sn.replace(/ \(.*$/, '')}. We have not tested either.` : ' We have not tested either.';
@@ -935,6 +940,10 @@ const quickAnswer = (f) => {
     const html = `<section class="dv-panel qa"><h2>What is ${esc(f.full)} a dupe of?</h2><p class="qa-a"><b>${esc(f.full)}</b> is a dupe (clone) of <a href="/fragrance/${o.slug}/"><b>${esc(o.full)}</b></a>${esc(figTxt(os[0]))}.${more.length ? ` It is also compared to ${os.slice(1).map((q) => `<a href="/fragrance/${BY[q.with].slug}/">${esc(BY[q.with].full)}</a>`).join(' and ')}.` : ''}</p><p class="hh-note">${esc(src.trim())} <a href="/compare/${pairSlug(o, f)}/">Compare ${esc(f.name)} vs ${esc(o.name)}</a>.</p></section>`;
     return { html, faq, lead: `${f.full} is a dupe (clone) of ${o.full}.` };
   }
+  return null;
+};
+const qaBest = (f) => {
+  const short = !GENERIC_NAME.test(f.name) && f.name.length > 3 && f.name.toLowerCase() !== f.brand.toLowerCase();
   if ((f.pairs || []).length) {
     const cs = byBest(f.pairs).slice(0, 3), c = BY[cs[0].with], more = cs.slice(1).map((q) => BY[q.with].full);
     const basis = cs[0].rep != null ? 'the closest reported match we list' : votesOf(cs[0]) ? 'the most-voted comparison we list' : cs[0].main != null ? 'the closest match on published notes' : 'the most compared alternative we list';

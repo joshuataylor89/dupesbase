@@ -20109,7 +20109,7 @@
   {
     "name": "Cloud",
     "brand": "Ariana Grande",
-    "role": "alternative",
+    "role": "original",
     "year": 2018,
     "concentration": "",
     "gender": "Women",
@@ -90358,7 +90358,7 @@
     }
   },
   {
-    "name": "the Fragrance",
+    "name": "The Fragrance",
     "brand": "Coach",
     "role": "original",
     "year": 0,
@@ -102167,6 +102167,546 @@
     "notesNote": "Published notes have not been added yet.",
     "source": {
       "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "name": "Fierce",
+    "brand": "Abercrombie & Fitch",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Halloween Man Rock On",
+    "brand": "Jesus del Pozo",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Intense",
+    "brand": "Mercedes-Benz",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Swiss Army Black Steel",
+    "brand": "Victorinox",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Chrome Extreme",
+    "brand": "Azzaro",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Nuit d'Issey Pulse of the Night",
+    "brand": "Issey Miyake",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Aqva Atlantiqve",
+    "brand": "Bvlgari",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "The Scent Private Accord",
+    "brand": "Hugo Boss",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Santal Blush",
+    "brand": "Tom Ford",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "For Women",
+    "brand": "Adam Levine",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Los Angeles 1981",
+    "brand": "Guess",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Poker Face",
+    "brand": "Ted Lapidus",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Amethyst",
+    "brand": "Lalique",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Toy 2",
+    "brand": "Moschino",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "White in Black",
+    "brand": "Lalique",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Wave",
+    "brand": "Missoni",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Legend Eau de Parfum",
+    "brand": "Montblanc",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Reflection Man",
+    "brand": "Amouage",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Pour Homme Lion",
+    "brand": "Lalique",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Forever Sailing",
+    "brand": "Moschino",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Mod Vanilla",
+    "brand": "Ariana Grande",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "I'm a Musk",
+    "brand": "Fine'ry",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Cloud Nine",
+    "brand": "ALT Fragrances",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Office for Men",
+    "brand": "Fragrance One",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Ejaazi",
+    "brand": "Lattafa",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Santal Complet",
+    "brand": "Fragrance Du Bois",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
+      "url": ""
+    }
+  },
+  {
+    "name": "Factory Edition: Rich Santal",
+    "brand": "Paris Corner",
+    "role": "original",
+    "year": 0,
+    "concentration": "",
+    "gender": "",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Designer alternative pairing supplied to DupesBase",
       "url": ""
     }
   }
