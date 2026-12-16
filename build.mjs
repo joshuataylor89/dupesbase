@@ -404,10 +404,14 @@ ${disclosureBox}
 
 // SERIES: Attack of the Clones (deathmatch rankings, worst to best of the top clones)
 const AOTC = [];
-const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = '', only = null }) => {
-  const o = F.find((f) => f.full === orig); if (!o) throw new Error('aotc: unknown ' + orig);
+const aotcPost = ({ slug, title, orig, short, n = 10, intro, at, perf: perf0 = {}, perfNote = '', only = null }) => {
+  if (at && Date.parse(at) > (process.env.BUILD_NOW ? Date.parse(process.env.BUILD_NOW) : Date.now())) return;
+  const o0 = F.find((f) => f.full === orig); if (!o0) throw new Error('aotc: unknown ' + orig);
+  const o = short ? { ...o0, name: short } : o0;
   const list = (o.pairs || []).filter((p) => p.rep != null && (!only || only.includes(BY[p.with].full))).slice(0, n).map((p) => ({ p, f: BY[p.with] }));
   const N = list.length;
+  const perf = { ...perf0 };
+  for (const { f } of list) if (!perf[f.full] && (f.projection || f.longevity)) perf[f.full] = [f.projection || 'Not rated yet', f.longevity || 'Not rated yet', f.perfSource || ''];
   const oNotes = new Set(o.nk);
   const entry = ({ p, f }, i) => {
     const rank = i + 1;
@@ -416,10 +420,10 @@ const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = 
     const notesLine = lead.length ? `Opens with ${esc(lead.join(', ').replace(/, ([^,]*)$/, ' and $1'))}.` : 'Notes not listed yet.';
     const sharedLine = shared.length ? ` Shares ${shared.length} of ${esc(o.name)}'s published notes: ${esc(shared.slice(0, 5).join(', '))}${shared.length > 5 ? ' and more' : ''}.` : '';
     const tag = rank === 1 ? 'WINNER' : rank <= 3 ? 'PODIUM' : rank === N ? 'FIRST OUT' : '';
-    return `<section class="dv-panel aotc-card" id="rank-${rank}"><div class="aotc-rank">#${rank}${tag ? `<small>${tag}</small>` : ''}</div><div class="aotc-img">${pic(f)}</div><div class="aotc-main"><h2><a href="/fragrance/${f.slug}/">${esc(f.full)}</a></h2><div class="aotc-bar"><span style="width:${p.main}%"></span></div><p class="aotc-pct"><b>${p.main}%</b> closeness to ${esc(o.name)}</p><p>${notesLine}${sharedLine} ${f.tier && f.tier !== 'Not rated' ? `Price tier: ${esc(f.tier)}.` : ''}</p>${perf[f.full] ? `<div class="aotc-perf"><span><small>Projection</small>${esc(perf[f.full][0])}</span><span><small>Longevity (how long it lasts)</small>${esc(perf[f.full][1])}</span></div>` : ''}<p class="aotc-links"><a href="/fragrance/${f.slug}/">Full notes</a> · <a href="/compare/${pairSlug(o, f)}/">Compare with ${esc(o.name)}</a></p></div></section>`;
+    return `<section class="dv-panel aotc-card" id="rank-${rank}"><div class="aotc-rank">#${rank}${tag ? `<small>${tag}</small>` : ''}</div><div class="aotc-img">${pic(f)}</div><div class="aotc-main"><h2><a href="/fragrance/${f.slug}/">${esc(f.full)}</a></h2><div class="aotc-bar"><span style="width:${p.main}%"></span></div><p class="aotc-pct"><b>${p.main}%</b> closeness to ${esc(o.name)}</p><p>${notesLine}${sharedLine} ${f.tier && f.tier !== 'Not rated' ? `Price tier: ${esc(f.tier)}.` : ''}</p>${perf[f.full] ? `<div class="aotc-perf"><span><small>Projection</small>${esc(perf[f.full][0])}</span><span><small>Longevity (how long it lasts)</small>${esc(perf[f.full][1])}</span></div>${perf[f.full][2] ? `<p class="hh-note">Wear figures as described by ${esc(perf[f.full][2])}.</p>` : ''}` : ''}<p class="aotc-links"><a href="/fragrance/${f.slug}/">Full notes</a> · <a href="/compare/${pairSlug(o, f)}/">Compare with ${esc(o.name)}</a></p></div></section>`;
   };
   list.forEach(({ p, f }, i) => { (f.aotc = f.aotc || []).push({ rank: i + 1, N, slug, title, orig: o, pct: p.main }); });
-  (o.aotcOrig = o.aotcOrig || []).push({ N, slug, title });
+  (o0.aotcOrig = o0.aotcOrig || []).push({ N, slug, title });
   const cards = list.map(entry).reverse().join('\n');
   const desc = `Attack of the Clones: the top ${N} ${o.full} dupes ranked from worst to best, from #${N} down to the #1 closest clone, with closeness percentages and links.`;
   const body = `<article class="aotc">
@@ -443,6 +447,7 @@ aotcPost({
   slug: 'attack-of-the-clones-louis-vuitton-imagination-dupe-deathmatch',
   title: 'Attack of the Clones: Louis Vuitton Imagination Dupe Deathmatch',
   orig: 'Louis Vuitton Imagination',
+  n: 13,
   only: ["Arabiyat Prestige Marwa", "Mykonos Inception", "Ibraheem Al Qurashi French Tobacco", "Arabiyat Prestige Marwa Extrait", "Rasasi Hawas Kobra", "Jo Milano Game of Spades Full House", "Zimaya Mazaaj Infused", "Khadlaj Karus Blu Spice", "Paris Corner North Stag Expressions III Trois", "Ard Al Zaafaran Saheb Intense", "Junaid Perfumes Sanaya", "Bujairami Hectic", "Zara Sunrise on the Red Sand Dunes"],
   at: '2026-12-16T17:00:00Z',
   perf: {
@@ -464,6 +469,12 @@ aotcPost({
   intro: `<p class="lead">Welcome to Attack of the Clones, where the cheap copies of famous fragrances fight it out and only one walks away with the crown. First up is Louis Vuitton Imagination, the bright citrus, tea and ginger scent with a luxury price tag and more clones chasing it than almost anything else right now.</p>
 <p>We took the 13 closest Imagination clones in our database and ranked them from worst to best. It starts at #13, the first one knocked out, and counts down to the #1 clone that gets closest to the real thing. Every name links to its full page with notes, and every entry shows its closeness percentage so you can see how tight the fight really was.</p>`
 });
+{
+  const ap = path.join(root, 'data', 'aotc.json');
+  const AOTC_PLAN = fs.existsSync(ap) ? JSON.parse(fs.readFileSync(ap, 'utf8')) : [];
+  const PN = '<p class="hh-note">Projection and longevity are wear estimates supplied to DupesBase by the site owner unless a card names another source. They are not lab measurements, and your skin, climate and number of sprays will change them.</p>';
+  for (const a of AOTC_PLAN) aotcPost({ ...a, intro: a.intro.map((x, i) => `<p${i ? '' : ' class="lead"'}>${x}</p>`).join('\n'), perfNote: PN });
+}
 // POST: 10 winter clones for women (owner's own picks, written in his voice)
 {
   const slug = 'best-winter-fragrance-dupes-for-women-2026';

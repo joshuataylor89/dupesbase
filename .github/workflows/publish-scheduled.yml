@@ -16,7 +16,7 @@ jobs:
         id: due
         run: |
           node -e '
-            const fs=require("fs");const p=JSON.parse(fs.readFileSync("data/article-plan.json","utf8")).concat(fs.existsSync("data/guides.json")?JSON.parse(fs.readFileSync("data/guides.json","utf8")):[]);
+            const fs=require("fs");const p=JSON.parse(fs.readFileSync("data/article-plan.json","utf8")).concat(fs.existsSync("data/guides.json")?JSON.parse(fs.readFileSync("data/guides.json","utf8")):[]).concat(fs.existsSync("data/aotc.json")?JSON.parse(fs.readFileSync("data/aotc.json","utf8")):[]);
             const n=Date.now();
             const due=p.some(a=>{const t=Date.parse(a.at);return t<=n&&t>n-35*60000});
             console.log("due="+due);

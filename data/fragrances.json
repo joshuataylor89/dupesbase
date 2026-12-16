@@ -4722,7 +4722,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-vulcan-feu-extrait-parfum"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "8.5–10 hours"
  },
  {
   "name": "Soleil De Jeddah Mango Kiss",
@@ -4955,32 +4957,6 @@
   "longevity": "6–7 hours",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX"
- },
- {
-  "name": "Aether Extrait",
-  "brand": "Fragrance World",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [
-   "Woody",
-   "Floral"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Published notes have not been added yet.",
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
  },
  {
   "name": "Kalan",
@@ -10165,7 +10141,9 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-amber-empire-extrait-de-parfum-for-men"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "projection": "Strong / Dense (2.5–3 hrs)",
+  "longevity": "8–10+ hours (after maturation)"
  },
  {
   "name": "Back To Black",
@@ -11416,7 +11394,9 @@
   "factsSource": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/turathi-blue-homme"
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Soleil Blanc",
@@ -12083,7 +12063,7 @@
   "year": 2024,
   "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "55 ml",
   "tier": "Not rated",
   "top": [
    "Pineapple",
@@ -12122,7 +12102,10 @@
    "Fresh",
    "Earthy"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Armaf Club de Nuit Precieux I",
@@ -12131,7 +12114,21 @@
   "factsSource": {
    "name": "Armaf official store",
    "url": "https://armaf.com/products/club-de-nuit-precieux-1-extrait-de-parfum-55ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX",
+  "flat": [
+   "Pineapple",
+   "Caramel",
+   "Bergamot",
+   "Pink pepper"
+  ],
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Club de Nuit Precieux I",
+   "Armaf Club de Nuit Precieux I"
+  ]
  },
  {
   "name": "Nasheet",
@@ -16711,9 +16708,9 @@
   "brand": "French Avenue",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Mandarin Orange",
@@ -16737,7 +16734,9 @@
   "source": {
    "name": "Fragrantica: French Avenue Pinnace Oryn",
    "url": "https://www.fragrantica.com/"
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7.5–9 hours"
  },
  {
   "name": "1 Million Lucky",
@@ -21774,7 +21773,9 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-royal-blend-sequoia-extrait-de-parfum"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "projection": "Strong (3 hrs on skin)",
+  "longevity": "8.5–10 hours (on clothing)"
  },
  {
   "name": "Bottled Absolu",
@@ -22292,9 +22293,9 @@
    "name": "Afnan official store",
    "url": "https://afnan.com/products/turathi-electric"
   },
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
-  "seasonSource": "FragranceX"
+  "longevity": "6 hours",
+  "seasonSource": "FragranceX",
+  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Amber Oud Elixir",
@@ -23611,7 +23612,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/maison-asrar-muharib-eau-de-parfum-100ml"
-  }
+  },
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "5–6 hours"
  },
  {
   "name": "Libre Vanille Couture",
@@ -29232,9 +29235,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "4–6 hours",
-  "perfSource": "FragranceX",
-  "seasonSource": "FragranceX"
+  "longevity": "6–7 hours",
+  "seasonSource": "FragranceX",
+  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Odyssey Mandarin Sky Elixir",
@@ -36107,7 +36110,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Light-Moderate (1 hr)",
+  "longevity": "2–4 hours"
  },
  {
   "name": "Proud of You Tobacco",
@@ -51270,10 +51275,10 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
+  "longevity": "6–7 hours",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate-Strong (2 hrs)"
  },
  {
   "name": "Bora Bora",
@@ -52514,7 +52519,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–9 hours"
  },
  {
   "name": "Zenith Deep",
@@ -58330,14 +58337,14 @@
    "name": "Chaos Fragrances: Atralia Absolute Noir EDP",
    "url": "https://www.chaosfragrances.com/products/absolute-noir-edp"
   },
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
+  "longevity": "7–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Vanguard",
@@ -58381,7 +58388,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-asrar-vanguard-edp"
-  }
+  },
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "Supremacy Collector's Edition",
@@ -58424,7 +58433,9 @@
    "name": "Afnan official store",
    "url": "https://afnan.com/products/supremacy-collectors-edition"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–9 hours"
  },
  {
   "name": "Nitro Intense",
@@ -61843,7 +61854,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Light (45 min)",
+  "longevity": "2 hours"
  },
  {
   "name": "Mishlah",
@@ -86236,7 +86249,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8+ hours"
  },
  {
   "name": "Prodigy",
@@ -87599,7 +87614,9 @@
    "url": "https://lattafa-usa.com/products/fire-on-ice"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate (1.5 hrs on skin)",
+  "longevity": "4–6 hours (on clothing)"
  },
  {
   "name": "Elixir",
@@ -94582,7 +94599,11 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Voux Elegante",
+   "Fragrance World Voux Elegante"
+  ]
  },
  {
   "name": "Gardenia",
@@ -98176,7 +98197,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Light (45 min–1 hr)",
+  "longevity": "3.5–4.5 hours"
  },
  {
   "name": "Pur Oud",
@@ -100674,10 +100697,10 @@
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/opulent-dubai"
   },
-  "longevity": "8–12 hours",
-  "perfSource": "FragranceX",
+  "longevity": "7–8 hours",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Strong (2.5 hrs)"
  },
  {
   "name": "Le Beau Paradise Garden",
@@ -102374,44 +102397,6 @@
    "name": "Dupe Archive brand dupe list",
    "url": "https://dupearchive.com/perfume/lattafa-ejaazi-silver"
   }
- },
- {
-  "name": "Club de Nuit Precieux I",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "Extrait",
-  "gender": "",
-  "size": "55 ml",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [
-   "Woody",
-   "Amber"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by MyPerfumeShop.",
-  "source": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/armaf-club-de-nuit-precieux-i-extrait-de-parfum"
-  },
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX",
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/armaf-club-de-nuit-precieux-i-extrait-de-parfum"
-  },
-  "flat": [
-   "Pineapple",
-   "Caramel",
-   "Bergamot",
-   "Pink pepper"
-  ]
  },
  {
   "name": "Club de Nuit Iconic Extrait de Parfum",
@@ -112730,7 +112715,13 @@
   "factsSource": {
    "name": "FragranceHub",
    "url": "https://www.fragrancehub.co.uk/products/legacy-perfume-100ml-edp-royal-collection-by-maison-asrar"
-  }
+  },
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Legacy Royal Collection",
+   "Maison Asrar Legacy Royal Collection"
+  ]
  },
  {
   "name": "Regent",
@@ -112806,7 +112797,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/maison-asrar-faris-al-arab-eau-de-parfum-100ml"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "6 place Saint Sulpice",
@@ -113437,13 +113430,27 @@
   "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mango",
+   "Bergamot",
+   "Mandarin",
+   "Ginger"
+  ],
+  "heart": [
+   "Jasmine",
+   "Coumarin",
+   "Floral Notes"
+  ],
+  "base": [
+   "Amber",
+   "Vanilla",
+   "Musk",
+   "Cedar"
+  ],
   "accords": [
    "Amber",
    "Woody"
@@ -113452,15 +113459,15 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
   },
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
+  "longevity": "8–9 hours",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
   "name": "Gris Charnel Extrait",
@@ -114151,7 +114158,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -114180,7 +114187,9 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/art-of-universe"
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Art of Arabia II",
@@ -115014,20 +115023,41 @@
   "brand": "French Avenue",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Orange",
+   "Citron",
+   "Lemon",
+   "Mint"
+  ],
+  "heart": [
+   "Blackcurrant",
+   "Mint",
+   "Apricot",
+   "Basil"
+  ],
+  "base": [
+   "Ambroxan",
+   "Soft Musk",
+   "Fig"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–7 hours",
+  "aliases": [
+   "Pinnace White",
+   "Fragrance World Pinnace White"
+  ]
  },
  {
   "name": "Divin Asylum",
@@ -115725,7 +115755,9 @@
    "Lavender",
    "Honey",
    "White florals"
-  ]
+  ],
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "6–9 hours"
  },
  {
   "name": "Bleu de Chanel L'Exclusif",
@@ -115857,7 +115889,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/rayhaan-valhalla-eau-de-parfum-100ml"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs on skin)",
+  "longevity": "8–9 hours (on clothing)"
  },
  {
   "name": "Wood Noir",
@@ -117826,26 +117860,6 @@
   ],
   "factsSource": {
    "name": "FragranceNet",
-   "url": ""
-  }
- },
- {
-  "name": "Voux Elegante",
-  "brand": "Fragrance World",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
   }
  },
@@ -120538,10 +120552,10 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "longevity": "6–8 hours",
-  "perfSource": "FragranceX",
+  "longevity": "3–4 hours",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Light-Moderate (1 hr)"
  },
  {
   "name": "Coastal Breeze",
@@ -120550,38 +120564,37 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Orange",
+   "Mint",
+   "Lemon",
+   "Black Currant",
+   "Coriander"
+  ],
+  "heart": [
+   "Carrot Seeds",
+   "Apricot",
+   "Basil",
+   "May Rose"
+  ],
+  "base": [
+   "Fig",
+   "Dates",
+   "Ambrette",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
- },
- {
-  "name": "Pinnace White",
-  "brand": "Fragrance World",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  }
+  },
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "5–6.5 hours"
  },
  {
   "name": "XO Xclusif Oud Bleu",
@@ -127633,18 +127646,31 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Sicilian Orange",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ginger",
+   "Citrus Zest"
+  ],
+  "base": [
+   "Ambroxan",
+   "Ambergris",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "North Stag Sept VII",
@@ -129112,7 +129138,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -129145,7 +129171,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "7–9 hours"
  },
  {
   "name": "Muzn",
@@ -129721,20 +129749,37 @@
   "brand": "Afnan",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "90 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pineapple",
+   "Grapefruit",
+   "Bergamot",
+   "Black Currant"
+  ],
+  "heart": [
+   "Cedarwood",
+   "Patchouli",
+   "Jasmine",
+   "Lavender"
+  ],
+  "base": [
+   "Oakmoss",
+   "Musk",
+   "Woody Notes",
+   "Saffron"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "longevity": "4–6 hours"
  },
  {
   "name": "Rue Broca Hooked Pour Homme",
@@ -138269,13 +138314,13 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/riiffs-bleu-absolu-eau-de-parfum-100ml"
   },
-  "longevity": "up to 7 hours",
-  "perfSource": "FragranceX",
+  "longevity": "5–6 hours",
   "seasonSource": "FragranceX",
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/riiffs-bleu-absolu-eau-de-parfum-100ml"
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Elegant",
@@ -138561,7 +138606,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Dominant",
@@ -138708,8 +138755,14 @@
   "base": [
    "Musk"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes taken from the description on MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -138718,7 +138771,15 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-aether-extrait-de-parfum"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX",
+  "aliases": [
+   "Aether Extrait",
+   "Fragrance World Aether Extrait"
+  ]
  },
  {
   "name": "No. 1",
@@ -139896,6 +139957,927 @@
   "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "projection": "Strong / Room-Filling (3 hrs)",
   "longevity": "10–12 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Regent Royal",
+  "brand": "Gulf Orchid",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Grapefruit",
+   "Mandarin",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ginger",
+   "Magnolia",
+   "Powdery Florals"
+  ],
+  "base": [
+   "Amber",
+   "Musk",
+   "Cedar"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Vestige",
+  "brand": "Bravanzo",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Grapefruit",
+   "Mandarin",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ginger",
+   "Herbal Notes",
+   "Jasmine"
+  ],
+  "base": [
+   "Woody Notes",
+   "Cedar",
+   "Ambroxan",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7–11 hours (after maceration)",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Sorrento",
+  "brand": "Mykonos",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Mandarin",
+   "Grapefruit",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ginger",
+   "Magnolia",
+   "Powdery Notes"
+  ],
+  "base": [
+   "Musk",
+   "Cedarwood",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light-Moderate (1 hr)",
+  "longevity": "4.5–5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Philos Messenger",
+  "brand": "Maison Alhambra",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Grapefruit",
+   "Bergamot",
+   "Mandarin"
+  ],
+  "heart": [
+   "Ginger",
+   "Magnolia",
+   "Powdery Florals"
+  ],
+  "base": [
+   "Musk",
+   "Cedar",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light / Weak (30–45 min)",
+  "longevity": "1–2 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Onyx",
+  "brand": "Khadlaj",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Fruity Notes",
+   "Bergamot",
+   "Spices",
+   "Green Accord"
+  ],
+  "heart": [
+   "Amber",
+   "Blonde Tobacco",
+   "Floral Notes"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Benzoin",
+   "Woody Notes"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Maximus",
+  "brand": "Ragnar",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Dried Fruits",
+   "Spices",
+   "Bitter Orange",
+   "Rum"
+  ],
+  "heart": [
+   "Amber",
+   "Tobacco Leaf",
+   "Osmanthus"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Woods",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong opening (2 hrs)",
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Yes I Am The King",
+  "brand": "Geparlys",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Calabrian Bergamot",
+   "Lemon",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Lavender",
+   "Sichuan Pepper",
+   "Geranium",
+   "Nutmeg"
+  ],
+  "base": [
+   "Ambroxan",
+   "Cedarwood",
+   "Tonka Bean",
+   "Labdanum"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Modest Pour Homme Une",
+  "brand": "Afnan",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Pepper",
+   "Mint",
+   "Lavender"
+  ],
+  "heart": [
+   "Citrus",
+   "Spicy Notes",
+   "Eucalyptus"
+  ],
+  "base": [
+   "Ambroxan",
+   "Musk",
+   "Cedarwood",
+   "Vetiver"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "7–8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Suave Intense",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Calabrian Bergamot",
+   "Pepper"
+  ],
+  "heart": [
+   "Lavender",
+   "Sichuan Pepper",
+   "Star Anise",
+   "Nutmeg"
+  ],
+  "base": [
+   "Ambroxan",
+   "Vanilla",
+   "Woody Notes"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light-Moderate (1 hr)",
+  "longevity": "2–4 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Fierce",
+  "brand": "Dumont",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Pepper",
+   "Petitgrain"
+  ],
+  "heart": [
+   "Cardamom",
+   "Lavender",
+   "Rosemary"
+  ],
+  "base": [
+   "Cedarwood",
+   "Vetiver",
+   "Oakmoss",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "4–5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Taj 2",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "90 ml",
+  "tier": "Not rated",
+  "top": [
+   "Pineapple",
+   "Cardamom"
+  ],
+  "heart": [
+   "Sage",
+   "Vanilla Bean",
+   "Incense"
+  ],
+  "base": [
+   "Sandalwood",
+   "Tonka Bean",
+   "Patchouli"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Fire of God",
+  "brand": "Alexandria",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mango",
+   "Ginger",
+   "Lemon",
+   "Red Berries"
+  ],
+  "heart": [
+   "Coumarin",
+   "Jasmine",
+   "Cedarwood"
+  ],
+  "base": [
+   "Musk",
+   "Amber",
+   "Cypriol Oil",
+   "Agarwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "7–8.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Mango Ice",
+  "brand": "Gulf Orchid",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mango",
+   "Ginger",
+   "Lemon",
+   "Rhubarb"
+  ],
+  "heart": [
+   "Jasmine",
+   "Pink Pepper",
+   "Violet",
+   "Praline"
+  ],
+  "base": [
+   "Cedarwood",
+   "Ambergris",
+   "Tonka Bean",
+   "Moss"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "6–7 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Ministry of Gourmand Mango Bliss",
+  "brand": "Paris Corner",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mango",
+   "Ginger",
+   "Lemon",
+   "Red Berries"
+  ],
+  "heart": [
+   "Jasmine",
+   "Coumarin",
+   "Cedarwood"
+  ],
+  "base": [
+   "Oud",
+   "Incense",
+   "Amber",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong / All-Day (3 hrs)",
+  "longevity": "10–12 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Afternoon Splash",
+  "brand": "Alexandria",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "10 / 30 / 55 / 60 / 100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Sicilian Mandarin",
+   "Calabrian Bergamot",
+   "Sweet Orange"
+  ],
+  "heart": [
+   "Nigerian Ginger",
+   "Neroli"
+  ],
+  "base": [
+   "Ambergris",
+   "Clean Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "6–7.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  },
+  "factsSource": {
+   "name": "Alexandria Fragrances official store",
+   "url": "https://www.alexandriafragrances.com/products/afternoon-splash"
+  }
+ },
+ {
+  "name": "Fellujah Intense",
+  "brand": "Junaid Perfumes",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mandarin Orange",
+   "Grapefruit",
+   "Citrus Rind"
+  ],
+  "heart": [
+   "Ginger",
+   "Aquatic Notes"
+  ],
+  "base": [
+   "Ambroxan",
+   "Ambergris",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Soaked Sun Exclusif",
+  "brand": "Grandeur",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mandarin Orange",
+   "Bergamot",
+   "Apple"
+  ],
+  "heart": [
+   "Ginger",
+   "Sage",
+   "Geranium",
+   "Juniper"
+  ],
+  "base": [
+   "Amberwood",
+   "Tonka Bean",
+   "Cedar",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "5–6 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Mojit",
+  "brand": "Al Absar",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Citron",
+   "Grapefruit",
+   "Orange"
+  ],
+  "heart": [
+   "Blackcurrant",
+   "Mint",
+   "Herbal Notes",
+   "Basil"
+  ],
+  "base": [
+   "Ambrette",
+   "Fig",
+   "Clean Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–7.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Jour",
+  "brand": "Naseem",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Aqua Parfum",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Lemon",
+   "Grapefruit",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Aquatic Notes",
+   "Apricot",
+   "Mint"
+  ],
+  "base": [
+   "Fig",
+   "Ambrette",
+   "White Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light (45 min–1 hr)",
+  "longevity": "3–4 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Chilly Pacific",
+  "brand": "Montagne Parfums",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "50 ml",
+  "tier": "Not rated",
+  "top": [
+   "Orange",
+   "Citron",
+   "Lemon",
+   "Mint"
+  ],
+  "heart": [
+   "Basil",
+   "Apricot",
+   "Carrot Seeds",
+   "Rose"
+  ],
+  "base": [
+   "Fig",
+   "Ambrette"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Fiesta Luna",
+  "brand": "French Avenue",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Lemon",
+   "Lavender"
+  ],
+  "heart": [
+   "Tobacco Leaf",
+   "Honey",
+   "Cinnamon",
+   "Jasmine"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Vanilla",
+   "Cashmeran"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–7 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Mansion",
+  "brand": "Khadlaj",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Cognac",
+   "Raspberry",
+   "Nutty Notes"
+  ],
+  "heart": [
+   "Bulgarian Rose",
+   "Tonka Bean",
+   "Myrrh",
+   "Violet"
+  ],
+  "base": [
+   "Praline",
+   "Oakmoss",
+   "Caramel",
+   "Sandalwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light-Moderate (1 hr on skin)",
+  "longevity": "4.5–6 hours (on clothing)",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Sharaf Divine",
+  "brand": "Zimaya",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Raspberry",
+   "Cinnamon",
+   "Bergamot"
+  ],
+  "heart": [
+   "Caramel",
+   "Apple",
+   "Rose"
+  ],
+  "base": [
+   "Cognac",
+   "Tonka Bean",
+   "Oakmoss",
+   "Vanilla",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong / Loud (4 hrs on skin)",
+  "longevity": "9–11 hours (on clothing)",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Vintage Tobacco",
+  "brand": "Ibraheem Al Qurashi",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Cognac",
+   "Raspberry",
+   "Oak"
+  ],
+  "heart": [
+   "Tonka Bean",
+   "Caramel",
+   "Amber"
+  ],
+  "base": [
+   "Oakmoss",
+   "Praline",
+   "Oud",
+   "Vanilla",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs on skin)",
+  "longevity": "5–7.5 hours (on clothing)",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Intense Noir",
+  "brand": "Sapil",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Lemon",
+   "Birch",
+   "Bergamot",
+   "Ginger",
+   "Lavender"
+  ],
+  "heart": [
+   "Patchouli",
+   "Black Pepper",
+   "Leather",
+   "Cardamom"
+  ],
+  "base": [
+   "Amber",
+   "Musk",
+   "Moss",
+   "Vetiver"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "longevity": "5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Kaaf Noir",
+  "brand": "Ahmed Al Maghribi",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Blood Orange",
+   "Sicilian Lemon",
+   "Cardamom",
+   "Juniper Berries"
+  ],
+  "heart": [
+   "Lavender",
+   "Clary Sage",
+   "Geranium",
+   "Hedione",
+   "Iso E Super"
+  ],
+  "base": [
+   "Ambroxan",
+   "Cedarwood",
+   "White Musk",
+   "Patchouli",
+   "Vetiver"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8 hours",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
