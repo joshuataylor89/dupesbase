@@ -211,7 +211,7 @@ ${ld}
 </head>
 <body>
 <header class="site"><div class="wrap">
-  <a class="logo" href="/" aria-label="${esc(cfg.siteName)} home"><img class="logo-ico" src="/favicon.svg?v=9" alt="" width="34" height="34"><span class="logo-t">DUPES<span>BASE</span></span></a>
+  <a class="logo" href="/" aria-label="${esc(cfg.siteName)} home"><img class="logo-ico" src="/logo-icon.svg?v=1" alt="" width="52" height="52"><span class="logo-t">DUPES<span>BASE</span></span></a>
   <nav aria-label="Main">${NAV.map(([h, t]) => `<a href="${h}"${(h === '/' ? url === '/' : url.startsWith(h)) ? ' class="active" aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
 </div></header>
 <main class="wrap${wide ? ' wide' : ''}">
@@ -418,6 +418,8 @@ const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = 
     const tag = rank === 1 ? 'WINNER' : rank <= 3 ? 'PODIUM' : rank === N ? 'FIRST OUT' : '';
     return `<section class="dv-panel aotc-card" id="rank-${rank}"><div class="aotc-rank">#${rank}${tag ? `<small>${tag}</small>` : ''}</div><div class="aotc-img">${pic(f)}</div><div class="aotc-main"><h2><a href="/fragrance/${f.slug}/">${esc(f.full)}</a></h2><div class="aotc-bar"><span style="width:${p.main}%"></span></div><p class="aotc-pct"><b>${p.main}%</b> closeness to ${esc(o.name)}</p><p>${notesLine}${sharedLine} ${f.tier && f.tier !== 'Not rated' ? `Price tier: ${esc(f.tier)}.` : ''}</p>${perf[f.full] ? `<div class="aotc-perf"><span><small>Projection</small>${esc(perf[f.full][0])}</span><span><small>Longevity (how long it lasts)</small>${esc(perf[f.full][1])}</span></div>` : ''}<p class="aotc-links"><a href="/fragrance/${f.slug}/">Full notes</a> · <a href="/compare/${pairSlug(o, f)}/">Compare with ${esc(o.name)}</a></p></div></section>`;
   };
+  list.forEach(({ p, f }, i) => { (f.aotc = f.aotc || []).push({ rank: i + 1, N, slug, title, orig: o, pct: p.main }); });
+  (o.aotcOrig = o.aotcOrig || []).push({ N, slug, title });
   const cards = list.map(entry).reverse().join('\n');
   const desc = `Attack of the Clones: the top ${N} ${o.full} dupes ranked from worst to best, from #${N} down to the #1 closest clone, with closeness percentages and links.`;
   const body = `<article class="aotc">
@@ -1099,12 +1101,45 @@ const fragTitle = (f) => {
   if (f.role === 'original' && n) return withSite(`${f.full} Dupes: ${n} Cheaper Alternative${n === 1 ? '' : 's'}`);
   return `${f.full}: Notes, Dupes and Alternatives | ${cfg.siteName}`;
 };
+
+// ---- Fragrance page extras (rolled out page by page) ----
+const EXTRAS = new Set(['arabiyat-prestige-marwa']);
+const mlOf = (s) => { const m = String(s || '').match(/(\d+(?:\.\d+)?)\s*ml/i); return m ? parseFloat(m[1]) : null; };
+const perMl = (f) => { if (!f || !f.price) return null; const ml = mlOf(f.price.size) || mlOf(f.size); return ml ? f.price.amount / ml : null; };
+const usdMl = (v) => `$${v < 1 ? v.toFixed(2) : v.toFixed(2)}/ml`;
+const extrasBlock = (f) => {
+  if (!EXTRAS.has(f.slug)) return { html: '', faq: [] };
+  const o = (f.origs || []).length ? BY[byBest(f.origs)[0].with] : null, op = o ? byBest(f.origs)[0] : null;
+  const tiles = [];
+  if (o) tiles.push(['Closest original', `<a href="/fragrance/${o.slug}/">${esc(o.full)}</a>`, op.main != null ? `${op.main}% closeness` : 'Commonly compared']);
+  for (const a of f.aotc || []) tiles.push(['Attack of the Clones', `<a href="/${a.slug}/">Ranked #${a.rank} of ${a.N}</a>`, `${esc(a.orig.name)} Deathmatch${a.rank === 1 ? ' · Winner' : ''}`]);
+  const my = perMl(f), om = perMl(o);
+  tiles.push(['Price per ml', my ? usdMl(my) : 'Not yet', my ? `${esc(f.price.size || f.size)} bottle` : (om ? `Original: about ${usdMl(om)}` : 'Shows once we have an Amazon price')]);
+  if (f.projection || f.longevity) tiles.push(['How long it lasts', esc(f.longevity || 'Not rated yet'), `Projection: ${esc((f.projection || 'not rated').replace(/ \(.*$/, ''))}`]);
+  const fs_ = f.factsSource ? `Concentration, size, perfumer and status (in the details box) as listed by ${f.factsSource.url ? `<a href="${esc(f.factsSource.url)}" rel="noopener nofollow" target="_blank">${esc(f.factsSource.name)}</a>` : esc(f.factsSource.name)}.` : '';
+  const html = `<section class="dv-panel fx"><h2>At a glance</h2><div class="fx-grid">${tiles.map(([k, v, s]) => `<div class="fx-t"><small>${k}</small><b>${v}</b><span>${s}</span></div>`).join('')}</div>
+${fs_ ? `<p class="hh-note">${fs_}</p>` : ''}</section>`;
+  const notesTxt = f.allNotes.length ? `Its published notes include ${plainList(f.allNotes.slice(0, 6))}.` : '';
+  const acc = f.accords.length ? ` Listed accords: ${plainList(f.accords.slice(0, 4).map((x) => x.toLowerCase()))}.` : '';
+  const faq = [];
+  if (notesTxt) faq.push([`What does ${f.full} smell like?`, `${notesTxt}${acc} This comes from published note lists, not our own testing.`]);
+  if (f.longevity) faq.push([`How long does ${f.full} last?`, `About ${f.longevity} on skin, based on wear estimates supplied to DupesBase. Skin, climate and number of sprays change this.`]);
+  if (f.projection) faq.push([`How strong is ${f.full}'s projection?`, `${f.projection}, based on wear estimates supplied to DupesBase.`]);
+  for (const a of f.aotc || []) faq.push([`Where does ${f.full} rank among ${a.orig.name} clones?`, `It ranks #${a.rank} of ${a.N} in our ${a.title.replace(/^Attack of the Clones: /, '')}, at ${a.pct}% closeness.`]);
+  if (om && my) faq.push([`How much cheaper is ${f.full} than ${o.full}?`, `About ${usdMl(my)} versus ${usdMl(om)} for the original, on the prices listed on DupesBase.`]);
+  else if (om) faq.push([`How much does ${o.full} cost per ml?`, `About ${usdMl(om)} on the price listed on DupesBase. Check Amazon for the current price of ${f.full}.`]);
+  if (f.concentration || f.size) faq.push([`What size and concentration is ${f.full}?`, `${[f.concentration === 'EDP' ? 'Eau de Parfum' : f.concentration, f.size].filter(Boolean).join(', ')}.`]);
+  faq.push([`Is ${f.full} discontinued?`, f.status ? `${f.status}${f.factsSource ? `, according to ${f.factsSource.name.replace(/:.*$/, '')}` : ''}.` : 'We have no report of it being discontinued.']);
+  const faqHtml = faqBlock(faq);
+  return { html, faq, faqHtml };
+};
 const ogFile = (slug) => (fs.existsSync(path.join(root, 'static', 'og', slug + '.png')) ? `/og/${slug}.png` : null);
 for (const f of F) {
   const p = pairOf(f);
   const other = p ? BY[p.with] : null;
   const sp = ogSpec(f); OG_SPECS.push(sp);
   const qa = quickAnswer(f);
+  const fx = extrasBlock(f);
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/database/">Database</a> / <a href="${esc(houseHref(f.brand))}"${houseCount[f.brand] > 1 ? '' : ' rel="nofollow"'}>${esc(f.brand)}</a> / ${esc(f.name)}</nav>
 <div class="dv">
 <aside class="dv-side">
@@ -1112,11 +1147,12 @@ for (const f of F) {
   ${carousel(f)}
   <div class="buy-top">${buyBtn(f, 'hh-buy dv-buy')}</div>
   <a class="btn dv-cmp" href="/compare/?a=${f.slug}" rel="nofollow">Compare with another fragrance</a>
-  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
+  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ...(EXTRAS.has(f.slug) ? [['Perfumer', f.perfumer || 'Not listed'], ['Status', f.status || 'No discontinuation reported']] : []), ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
   ${similarList(f) ? `<h2 class="dv-sim">${f.role === 'original' ? 'Commonly compared alternatives' : 'Commonly compared to'}</h2>${similarList(f)}` : ''}
   <div class="buy-m">${buyBtn(f, 'hh-buy dv-buy')}</div>
 </aside>
 <div class="dv-main">
+  ${fx.html}
   ${qa ? qa.html : ''}
   ${topThree(f)}
   ${reviewBox(f)}
@@ -1125,13 +1161,14 @@ for (const f of F) {
   ${f.accords.length ? `<section class="dv-panel"><h2>Main accords (as listed)</h2><div class="hh-tags">${f.accords.map((t) => tagA('accord', t)).join('')}</div></section>` : ''}
   ${f.season.length ? `<section class="dv-panel"><h2>Season</h2><div class="hh-tags">${f.season.map((t) => tagA('season', t)).join('')}</div><p class="hh-note">Our editorial read of the published accords, not a test result.</p></section>` : ''}
   ${other ? `<section class="dv-panel"><h2>${p.asClone ? 'The original it is compared to' : 'Alternative people compare it to'}</h2><p><a href="/fragrance/${other.slug}/">${esc(other.full)}</a> ${p.main != null ? `· ${esc(mainTxt(p))}${p.rep == null && p.common.length ? ` (${esc(p.common.join(', '))})` : ''}` : ''}.</p><p class="hh-note">Pairing as described by ${p.source.url ? `<a href="${esc(p.source.url)}" rel="noopener nofollow" target="_blank">${esc(p.source.name)}</a>` : esc(p.source.name)}. ${p.rep != null ? 'The reported similarity is a community-style rating supplied to us. We have not tested either fragrance and it is not our measurement.' : 'The overlap is a rough comparison of two published note lists, not a measure of how alike they smell.'} <a href="/compare/${pairSlug(p.asClone ? other : f, p.asClone ? f : other)}/">Compare side by side</a>.</p></section>` : ''}
+  ${fx.faqHtml ? `<section class="dv-panel">${fx.faqHtml}</section>` : ''}
   <section class="dv-panel"><h2>Tags</h2><div class="hh-tags">${[tagA('brand', f.brand), f.gender && tagA('gender', f.gender), f.concentration && tagA('conc', f.concentration), tagA('tier', f.tier), tagA('role', roleLabel(f))].filter(Boolean).join('')}</div></section>
   ${disclosureBox}
 </div>
 </div>`;
   const product = { '@type': 'Product', name: f.full, brand: { '@type': 'Brand', name: f.brand }, description: `${f.full}${f.concentration ? ' ' + f.concentration : ''} for ${f.gender || 'everyone'}. Published notes: ${f.allNotes.join(', ')}.`, ...(f.img ? { image: `${cfg.domain}/img/f/${f.slug}/icon.webp` } : f.imageUrl ? { image: f.imageUrl } : {}) };
   delete product['@type']; const productLd = { ...product };
-  write(`fragrance/${f.slug}`, page({ faq: qa ? qa.faq : null, title: fragTitle(f), desc: (qa && (qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.').length <= 160 ? qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.' : qa ? qa.lead : null) || ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
+  write(`fragrance/${f.slug}`, page({ faq: qa || fx.faq.length ? [...(qa ? qa.faq : []), ...fx.faq] : null, title: fragTitle(f), desc: (qa && (qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.').length <= 160 ? qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.' : qa ? qa.lead : null) || ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
 }
 
 // ---- house pages ----

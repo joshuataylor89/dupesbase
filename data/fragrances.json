@@ -20795,9 +20795,9 @@
   "brand": "Arabiyat",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -20828,7 +20828,13 @@
    "url": "https://www.parfumo.com/Perfumes/arabiyat-prestige/marwa"
   },
   "projection": "Moderate (arms-length for 1.5–2 hrs)",
-  "longevity": "7–8.5 hours"
+  "longevity": "7–8.5 hours",
+  "status": "In production",
+  "perfumer": "",
+  "factsSource": {
+   "name": "Parfumo: Arabiyat Prestige Marwa Eau de Parfum",
+   "url": "https://www.parfumo.com/Perfumes/arabiyat-prestige/marwa-eau-de-parfum"
+  }
  },
  {
   "name": "Khamrah Qahwa",

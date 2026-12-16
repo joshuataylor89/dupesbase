@@ -454,3 +454,12 @@ nav[aria-label=Main]{background:rgba(255,255,255,.05)!important;border-color:rgb
 .aotc-perf{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 6px}
 .aotc-perf span{flex:1 1 180px;background:rgba(28,51,52,.7);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:14.5px;color:var(--text)}
 .aotc-perf small{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2);margin-bottom:2px}
+
+.fx-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:6px 0 14px}
+.fx-t{background:rgba(28,51,52,.7);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
+.fx-t small{font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+.fx-t b{font-size:17px;color:var(--text)}.fx-t b a{color:var(--accent);text-decoration:none}.fx-t b a:hover{text-decoration:underline}
+.fx-t span{font-size:13px;color:var(--muted)}
+.fx-facts{width:100%;border-collapse:collapse;font-size:14.5px}.fx-facts th{text-align:left;color:var(--muted);font-weight:500;width:38%;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)}.fx-facts td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.logo-ico{width:52px;height:52px;border-radius:0;background:none;margin:-8px -4px -8px -8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+@media(max-width:640px){.logo-ico{width:42px;height:42px;margin:-6px -2px -6px -6px}}
