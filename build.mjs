@@ -107,7 +107,7 @@ const buyBtn = (f, cls = '') => `<span class="buy">${storeLinks(f).map(([n, u]) 
 
 // ---------- Placeholder bottle art ----------
 const bottle = (f) => {
-  const s = '#0d0f1f', orig = f && f.role === 'original';
+  const s = '#253949', orig = f && f.role === 'original';
   return `<svg viewBox="0 0 120 150" role="img" aria-hidden="true"><rect x="46" y="6" width="28" height="22" rx="4" fill="${s}" stroke="currentColor" stroke-width="3"/><rect x="52" y="28" width="16" height="10" fill="currentColor"/><rect x="22" y="38" width="76" height="104" rx="${orig ? 8 : 20}" fill="currentColor"/><rect x="34" y="62" width="52" height="46" rx="4" fill="${s}"/><rect x="42" y="74" width="36" height="4" fill="currentColor" opacity=".7"/><rect x="42" y="84" width="26" height="4" fill="currentColor" opacity=".7"/></svg>`;
 };
 const pic = (f, extra = 'loading="lazy"') => (f.img ? `<img src="/img/f/${f.slug}/icon.webp" alt="${esc(f.full)} bottle" width="480" height="360" ${extra}>` : f.imageUrl ? `<img referrerpolicy="no-referrer" src="${esc(f.imageUrl)}" alt="${esc(f.full)} bottle" ${extra}>` : bottle(f));
@@ -185,7 +185,7 @@ function page({ title, desc, url, body, type = 'website', datePublished, wide = 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0d0f1f">
+<meta name="theme-color" content="#2E151B">
 ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
@@ -205,7 +205,7 @@ ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc
 <meta name="twitter:description" content="${esc(desc)}">
 <meta name="twitter:image" content="${og}">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preload" href="/fonts/playfair-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bodoni-moda-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
 ${ld}
 </head>

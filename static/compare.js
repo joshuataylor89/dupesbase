@@ -36,7 +36,7 @@ function fzM(hay, q) { var w = q ? q.split(' ') : []; for (var i = 0; i < w.leng
   function icon(d) {
     if (d.img) return '<img src="/img/f/' + d.slug + '/icon.webp" alt="' + esc(d.full) + ' bottle" width="480" height="360" loading="lazy" decoding="async">';
     if (d.imageUrl) return '<img referrerpolicy="no-referrer" src="' + esc(d.imageUrl) + '" alt="' + esc(d.full) + ' bottle" loading="lazy" decoding="async">';
-    var s = '#0d0f1f', o = d.role === 'original';
+    var s = '#253949', o = d.role === 'original';
     return '<svg viewBox="0 0 120 150" aria-hidden="true"><rect x="46" y="6" width="28" height="22" rx="4" fill="' + s + '" stroke="currentColor" stroke-width="3"/><rect x="52" y="28" width="16" height="10" fill="currentColor"/><rect x="22" y="38" width="76" height="104" rx="' + (o ? 8 : 20) + '" fill="currentColor"/><rect x="34" y="62" width="52" height="46" rx="4" fill="' + s + '"/><rect x="42" y="74" width="36" height="4" fill="currentColor" opacity=".7"/><rect x="42" y="84" width="26" height="4" fill="currentColor" opacity=".7"/></svg>';
   }
   var UP = '<svg class="ci ci-up" viewBox="0 0 24 24" role="img" aria-label="Ranks higher"><circle cx="12" cy="12" r="12" fill="#3fb950"/><path d="M6.5 14.5 12 9l5.5 5.5" fill="none" stroke="#0d1a10" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
