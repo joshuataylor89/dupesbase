@@ -10836,7 +10836,7 @@
   "year": 2021,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "90 ml",
   "tier": "Not rated",
   "top": [
    "Citruses"
@@ -12605,7 +12605,7 @@
   "year": 2025,
   "concentration": "",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Passionfruit",
@@ -12641,7 +12641,11 @@
    "url": "https://www.fragrantica.com/"
   },
   "longevity": "3–5 hours",
-  "perfSource": "FragranceX"
+  "perfSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/mysterium"
+  }
  },
  {
   "name": "City Of Stars",
@@ -16135,7 +16139,7 @@
   "brand": "Fragrance World",
   "role": "alternative",
   "year": 2024,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
@@ -16169,7 +16173,11 @@
    "name": "Fragrantica: French Avenue Arsh",
    "url": "https://www.fragrantica.com/"
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/arsh-extrait"
+  }
  },
  {
   "name": "Pour Homme",
@@ -19546,12 +19554,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Zest of Mandarin",
+   "Orange"
+  ],
+  "heart": [
+   "Cashmeran",
+   "Anise",
+   "Styrax"
+  ],
+  "base": [
+   "Vanilla",
+   "Benzoin",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet."
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
+  "source": {
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/vulcan-sable"
+  }
  },
  {
   "name": "Ganymede",
@@ -21538,7 +21561,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Tobacco leaf",
@@ -22550,7 +22573,7 @@
   "year": 2025,
   "concentration": "",
   "gender": "Women",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Buttermilk",
@@ -22583,7 +22606,11 @@
    "name": "Fragrantica: Paris Corner Dulzura",
    "url": "https://www.fragrantica.com/"
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/dulzura"
+  }
  },
  {
   "name": "La Nuit Trésor",
@@ -23391,7 +23418,7 @@
   "year": 2025,
   "concentration": "Parfum",
   "gender": "Men",
-  "size": "",
+  "size": "105 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -24096,7 +24123,7 @@
   "year": 2021,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "80 ml",
   "tier": "Not rated",
   "top": [
    "Lavender"
@@ -37540,7 +37567,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pineapple",
@@ -46905,7 +46932,7 @@
   "year": 2022,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Graperfuit",
@@ -46939,7 +46966,11 @@
   "projection": "Moderate",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/caballo-pour-homme"
+  }
  },
  {
   "name": "Craze",
@@ -54305,7 +54336,7 @@
   "year": 2025,
   "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Coconut",
@@ -54336,7 +54367,11 @@
    "url": "https://www.chaosfragrances.com/products/paris-corner-cosmic-giardino-edp"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/cosmic-giardino"
+  }
  },
  {
   "name": "Hawas Tropical",
@@ -83628,15 +83663,21 @@
   "gender": "",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cool & Refreshing"
+  ],
+  "heart": [
+   "Soft & Tropical"
+  ],
+  "base": [
+   "Earthy & Grounded"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/bungalow-tiki-man"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -84562,7 +84603,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Ginger",
@@ -85772,15 +85813,21 @@
   "gender": "",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Creamy & Sweet"
+  ],
+  "heart": [
+   "Soft & Powdery"
+  ],
+  "base": [
+   "Warm & Comforting"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/babys-favorite"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -85854,7 +85901,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "80 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -87590,15 +87637,21 @@
   "gender": "Unisex",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Boozy & Inviting"
+  ],
+  "heart": [
+   "Dark & Decadent"
+  ],
+  "base": [
+   "Sweet & Grounded"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/night-wizard"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -87614,15 +87667,21 @@
   "gender": "Unisex",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fresh & Invigorating"
+  ],
+  "heart": [
+   "Floral & Pure"
+  ],
+  "base": [
+   "Soft & Grounded"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/winter-rose"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -88520,15 +88579,21 @@
   "gender": "Unisex",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "– Bright & Refreshing"
+  ],
+  "heart": [
+   "– Green & Sophisticated"
+  ],
+  "base": [
+   "– Smooth & Grounded"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/on-the-green"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -98695,15 +98760,24 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Brightness of grapefruit",
+   "Bergamot"
+  ],
+  "heart": [
+   "Almond",
+   "Neroli"
+  ],
+  "base": [
+   "Vetiver",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/french-avenue-arsh"
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/arsh-extrait"
   },
   "factsSource": {
    "name": "FragranceNet",
@@ -98948,15 +99022,25 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Linden blossom",
+   "Jasmine sambac",
+   "Broom"
+  ],
+  "heart": [
+   "Heliotrope",
+   "Vetiver",
+   "Orange blossom"
+  ],
+  "base": [
+   "Dry woods"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/french-avenue-jasmere"
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/jasmere"
   },
   "factsSource": {
    "name": "FragranceNet",
@@ -99914,7 +99998,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Rum",
@@ -99932,6 +100016,10 @@
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/farah"
+  },
+  "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/farah"
   }
@@ -100032,7 +100120,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "-GRAPEFRUIT",
@@ -100057,6 +100145,10 @@
   "source": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/voux-zeste"
+  },
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/voux-zeste"
   }
  },
  {
@@ -100066,7 +100158,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "GINGER",
@@ -100085,6 +100177,10 @@
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/zodiac-solmaris"
+  },
+  "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/zodiac-solmaris"
   }
@@ -100141,7 +100237,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "PEAR",
@@ -100163,6 +100259,10 @@
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/azm"
+  },
+  "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/azm"
   }
@@ -100194,7 +100294,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "-WHITE CHOCOLATE"
@@ -100224,7 +100324,11 @@
   "projection": "Moderate",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/molten-caramel"
+  }
  },
  {
   "name": "Sticky Dates",
@@ -100253,7 +100357,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "-DATES",
@@ -100284,7 +100388,11 @@
    "url": "https://pariscornerperfumes.com/products/date-caramel"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/date-caramel"
+  }
  },
  {
   "name": "Perseviron",
@@ -100293,7 +100401,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "CARDAMOM",
@@ -100323,7 +100431,11 @@
    "url": "https://pariscornerperfumes.com/products/perseviron"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/perseviron"
+  }
  },
  {
   "name": "Oud Beyond The Wall",
@@ -100372,7 +100484,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "-BLACKCURRANT",
@@ -100389,6 +100501,10 @@
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/zahri-amara"
+  },
+  "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/zahri-amara"
   }
@@ -100469,7 +100585,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -108564,9 +108680,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Sparkle of bergamot",
+   "Candied orange"
+  ],
+  "heart": [
+   "Jasmine",
+   "Styrax"
+  ],
+  "base": [
+   "Vanilla",
+   "Benzoin",
+   "Patchouli"
+  ],
   "accords": [
    "Amber",
    "Vanilla"
@@ -108574,10 +108700,10 @@
   "season": [
    "Fall"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/zenith-vanilla"
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX"
@@ -108722,9 +108848,19 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Blackcurrant",
+   "Coconut",
+   "Grapefruit",
+   "Juicy"
+  ],
+  "heart": [
+   "Spearmint"
+  ],
+  "base": [
+   "Vetiver",
+   "Amber"
+  ],
   "accords": [
    "Fresh",
    "Floral"
@@ -108733,10 +108869,10 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/safari-breeze"
   },
   "factsSource": {
    "name": "FragranceNet",
@@ -109051,9 +109187,15 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Geranium"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Moss",
+   "Cedarwood",
+   "Long-lasting"
+  ],
   "accords": [
    "Aquatic",
    "Floral"
@@ -109062,10 +109204,10 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes taken from the description on Fragrance World official store.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Fragrance World official store",
+   "url": "https://shopfragranceworld.com/products/ravine-ice"
   },
   "factsSource": {
    "name": "FragranceNet",
@@ -120473,7 +120615,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Melon",
@@ -120513,7 +120655,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pink pepper",
@@ -120551,7 +120693,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -120615,7 +120757,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Calabrian bergamot",
@@ -120687,7 +120829,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "-GRAPEFRUIT",
@@ -120710,6 +120852,10 @@
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/voux-zeste"
+  },
+  "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/voux-zeste"
   }
@@ -120785,7 +120931,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -121539,19 +121685,33 @@
   "brand": "Pendora Scents",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cinnamon",
+   "Mandarin"
+  ],
+  "heart": [
+   "Cumin",
+   "Incense"
+  ],
+  "base": [
+   "Cedarwood",
+   "Tobacco",
+   "Cypress"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by Paris Corner official store.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/wayfarer-dau-de-parfum"
+  },
+  "factsSource": {
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/wayfarer-dau-de-parfum"
   }
  },
  {
