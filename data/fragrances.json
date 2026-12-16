@@ -99316,19 +99316,29 @@
   "name": "Sunrise on the Red Sand Dunes",
   "brand": "Zara",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Ginger"
+  ],
+  "heart": [
+   "Mandarin Orange",
+   "Orange Blossom",
+   "Cassis"
+  ],
+  "base": [
+   "Musk",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  },
@@ -107753,19 +107763,32 @@
   "name": "Artisan Blu",
   "brand": "Anfar London",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Calabrian Bergamot",
+   "Sicilian Orange"
+  ],
+  "heart": [
+   "Nigerian Ginger",
+   "Tunisian Neroli",
+   "Ceylon Cinnamon"
+  ],
+  "base": [
+   "Chinese Black Tea",
+   "Guaiac Wood",
+   "Olibanum",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  },
@@ -107933,19 +107956,33 @@
   "name": "Odyssee II",
   "brand": "Anfar London",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Bergamot",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Mandarin Orange",
+   "Green Tea",
+   "Ginger",
+   "Apple"
+  ],
+  "base": [
+   "Geranium",
+   "Incense",
+   "Musk",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  },
@@ -111616,19 +111653,32 @@
   "name": "Saheb Intense",
   "brand": "Ard Al Zaafaran",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Calabrian Bergamot",
+   "Sicilian Orange"
+  ],
+  "heart": [
+   "Tunisian Neroli",
+   "Nigerian Ginger",
+   "Ceylon Cinnamon"
+  ],
+  "base": [
+   "Chinese Black Tea",
+   "Ambroxan",
+   "Guaiac Wood",
+   "Olibanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  },
@@ -112616,59 +112666,103 @@
   "name": "Inception",
   "brand": "Mykonos",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Bergamot",
+   "Ginger",
+   "Orange"
+  ],
+  "heart": [
+   "Black Tea",
+   "Neroli",
+   "Cinnamon"
+  ],
+  "base": [
+   "Musk",
+   "Lorenox",
+   "Cedarwood",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  },
  {
-  "name": "The Imaginary",
+  "name": "Imaginary",
   "brand": "Montagne Parfums",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "50ml / 1.7 fl oz",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Calabrian Bergamot",
+   "Sicilian Orange"
+  ],
+  "heart": [
+   "Nigerian Ginger",
+   "Tunisian Neroli",
+   "Ceylon Cinnamon"
+  ],
+  "base": [
+   "Chinese Black Tea",
+   "Ambroxan",
+   "Olibanum",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "",
+  "notesNote": "Notes as listed on the brand's official site.",
   "source": {
-   "name": "",
-   "url": ""
-  }
+   "name": "Montagne Parfums official site",
+   "url": "https://www.montagneparfums.com/fragrance/imaginary-inspired-by-louis-vuitton-imagination"
+  },
+  "aliases": [
+   "The Imaginary"
+  ]
  },
  {
   "name": "French Tobacco",
   "brand": "Ibraheem Al Qurashi",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Blood Orange",
+   "Green Apple"
+  ],
+  "heart": [
+   "Ginger",
+   "Neroli",
+   "Cinnamon",
+   "Tobacco"
+  ],
+  "base": [
+   "Lemongrass",
+   "Frankincense",
+   "Guaiac Wood",
+   "Iris"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "",
+  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
-   "name": "",
+   "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
   }
  }
