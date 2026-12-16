@@ -112629,17 +112629,26 @@
   "year": 0,
   "concentration": "",
   "gender": "Unisex",
-  "size": "",
+  "size": "200ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Ginger"
+  ],
+  "heart": [
+   "Geranium",
+   "Ambergris"
+  ],
+  "base": [
+   "Musk",
+   "Incense"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "",
+  "notesNote": "Notes as listed on the brand's official site.",
   "source": {
-   "name": "",
-   "url": ""
+   "name": "Junaid Perfumes official store",
+   "url": "https://world.junaidperfumes.com/products/sanaya-for-him-and-her-western-perfume-200-ml"
   }
  },
  {
