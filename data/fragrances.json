@@ -4964,9 +4964,19 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet."
+  "accords": [
+   "Woody",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
+  "notesNote": "Published notes have not been added yet.",
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Kalan",
@@ -6411,8 +6421,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "flat": [
    "Black basil",
@@ -6428,7 +6444,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Wajood",
@@ -36160,7 +36178,7 @@
   "name": "The One for Men",
   "brand": "Dolce&Gabbana",
   "role": "original",
-  "year": 0,
+  "year": 2015,
   "concentration": "EDP",
   "gender": "Men",
   "size": "",
@@ -36180,14 +36198,25 @@
    "Tobacco",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Dolce & Gabbana The One for Men EDP",
    "url": "https://www.chaosfragrances.com/products/dolce-gabbana-the-one-edp"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "1 And Only",
@@ -37964,7 +37993,7 @@
   "name": "Elysium Pour Homme",
   "brand": "Roja Parfums",
   "role": "original",
-  "year": 0,
+  "year": 2017,
   "concentration": "EDP",
   "gender": "Men",
   "size": "",
@@ -38000,14 +38029,23 @@
    "Ambergris",
    "Musk"
   ],
-  "accords": [],
+  "accords": [
+   "Aromatic"
+  ],
   "season": [],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Roja Elysium Pour Homme Eau de Parfum",
    "url": "https://www.chaosfragrances.com/products/roja-elysium-edp"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "longevity": "8–10 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Nirvana",
@@ -38414,7 +38452,7 @@
   "name": "Enigma Parfum Cologne",
   "brand": "Roja Parfums",
   "role": "original",
-  "year": 0,
+  "year": 2013,
   "concentration": "Parfum",
   "gender": "Men",
   "size": "100 ml",
@@ -38441,8 +38479,13 @@
    "Pepper",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Roja Enigma Parfum Cologne",
@@ -38451,7 +38494,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/roja-parfums-enigma-pour-homme-parfum-cologne"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Midnight With The Mobster",
@@ -38928,7 +38973,7 @@
   "name": "Code",
   "brand": "Giorgio Armani",
   "role": "original",
-  "year": 0,
+  "year": 2004,
   "concentration": "EDT",
   "gender": "Men",
   "size": "75 ml",
@@ -38947,7 +38992,9 @@
    "Tonka Bean",
    "Tobacco"
   ],
-  "accords": [],
+  "accords": [
+   "Citrus"
+  ],
   "season": [
    "Spring",
    "Summer"
@@ -38964,7 +39011,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-edp-for-women"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "LR Password",
@@ -40629,7 +40677,9 @@
    "Rum",
    "Amber"
   ],
-  "accords": [],
+  "accords": [
+   "Amber"
+  ],
   "season": [
    "Fall",
    "Winter"
@@ -40643,7 +40693,10 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "longevity": "6–9 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Bottled Striking Lavender",
@@ -41276,7 +41329,7 @@
   "name": "The Scent Absolute",
   "brand": "Hugo Boss",
   "role": "original",
-  "year": 0,
+  "year": 2015,
   "concentration": "",
   "gender": "Men",
   "size": "",
@@ -41291,13 +41344,22 @@
   "base": [
    "Vetiver"
   ],
-  "accords": [],
+  "accords": [
+   "Amber"
+  ],
   "season": [],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Hugo Boss The Scent Absolute",
    "url": "https://www.chaosfragrances.com/products/hugo-boss-the-scent-absolute"
-  }
+  },
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Noir Extreme Parfum",
@@ -41330,7 +41392,10 @@
    "Guaiac Wood",
    "Cedar"
   ],
-  "accords": [],
+  "accords": [
+   "Warm Spicy",
+   "Fruity"
+  ],
   "season": [
    "Fall",
    "Winter"
@@ -41347,7 +41412,8 @@
   "longevity": "8–10 hours",
   "perfSource": "MyPerfumeShop",
   "projection": "Strong",
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Eros Parfum",
@@ -41580,7 +41646,7 @@
   "name": "K Parfum",
   "brand": "Dolce&Gabbana",
   "role": "original",
-  "year": 0,
+  "year": 2019,
   "concentration": "Parfum",
   "gender": "Men",
   "size": "",
@@ -41594,13 +41660,26 @@
   "base": [
    "Sandalwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Dolce & Gabbana K Parfum",
    "url": "https://www.chaosfragrances.com/products/dolce-gabbana-k-parfum"
-  }
+  },
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "longevity": "5–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Hamdani",
@@ -41868,8 +41947,15 @@
   "base": [
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Floral",
+   "Musky"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Cartier Declaration Parfum",
@@ -41878,7 +41964,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Z-14 Cologne",
@@ -41914,8 +42004,13 @@
    "Musk",
    "Tonka Bean"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Leather"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Halston Z-14 Cologne",
@@ -41924,7 +42019,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "4–5 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Polo Black",
@@ -42105,8 +42204,16 @@
    "Ambroxan",
    "Guaiac Wood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Arabiyat Prestige Marwa Extrait",
@@ -42117,7 +42224,9 @@
   "factsSource": {
    "name": "FragranceHub",
    "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-marwa-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "L'Homme",
@@ -42411,13 +42520,22 @@
    "Nagarmotha",
    "Haitian Vetiver"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Dolce & Gabbana K EDP",
    "url": "https://www.chaosfragrances.com/products/dolce-gabbana-k-edp"
-  }
+  },
+  "longevity": "5–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Gentleman Society",
@@ -43632,7 +43750,9 @@
    "Sandalwood",
    "Patchouli"
   ],
-  "accords": [],
+  "accords": [
+   "Woody"
+  ],
   "season": [],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
@@ -43642,7 +43762,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "accordsSource": "FragranceX"
  },
  {
   "name": "L'Eau d'Issey Pour Homme Intense",
@@ -45087,8 +45208,16 @@
    "Tonka Bean",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Vetiver Guerlain EDT",
@@ -45097,7 +45226,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/guerlain-vetiver-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sexual",
@@ -45174,7 +45305,10 @@
    "Musk",
    "Patchouli"
   ],
-  "accords": [],
+  "accords": [
+   "Aromatic",
+   "Aquatic"
+  ],
   "season": [],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
@@ -45184,7 +45318,10 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Polo Red Rush",
@@ -45964,8 +46101,14 @@
    "Sandalwood",
    "Olive Tree"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Boss Bottled Infinite EDP",
@@ -45977,7 +46120,9 @@
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Moderate"
+  "projection": "Moderate",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "King Of Seduction",
@@ -46446,7 +46591,11 @@
    "Cedar",
    "Wormwood"
   ],
-  "accords": [],
+  "accords": [
+   "Woody",
+   "Floral",
+   "Musky"
+  ],
   "season": [
    "Fall",
    "Winter"
@@ -46460,7 +46609,10 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/moschino-uomo-edt"
   },
-  "seasonSource": "Fragrance Market"
+  "seasonSource": "Fragrance Market",
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Daarej",
@@ -47317,13 +47469,24 @@
    "Incense",
    "Patchouli Prisma"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Salvatore Ferragamo Uomo Urban Feel Eau de Toilette",
    "url": "https://www.chaosfragrances.com/products/salvatore-ferragamo-uomo-urban-feel-edt"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Gentlemen Only",
@@ -47556,7 +47719,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -47571,7 +47737,8 @@
    "Jasmine",
    "Geranium",
    "Bitter almond"
-  ]
+  ],
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Danger Pour Homme",
@@ -47647,13 +47814,23 @@
    "Vetyver",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Warm Spicy"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Lamborghini Sportivo EDT",
    "url": "https://www.chaosfragrances.com/products/lamborghini-sportivo-edt"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "H24 Herbes Vives",
@@ -47877,8 +48054,14 @@
    "Labdanum",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armaf Ventana Pour Homme EDP",
@@ -47890,7 +48073,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-ventana-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "CK One Shock",
@@ -49150,7 +49335,9 @@
    "Guaiac Wood",
    "Benzoin"
   ],
-  "accords": [],
+  "accords": [
+   "Amber"
+  ],
   "season": [
    "Fall",
    "Winter"
@@ -49164,7 +49351,10 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/bvlgari-man-in-black-parfum"
   },
-  "seasonSource": "Fragrance Market"
+  "seasonSource": "Fragrance Market",
+  "longevity": "8–10 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Man",
@@ -49275,13 +49465,23 @@
    "Patchouli",
    "Sandalwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Pasha de Cartier EDT",
    "url": "https://www.chaosfragrances.com/products/pasha-de-cartier-edt"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Ed Hardy",
@@ -49825,8 +50025,14 @@
    "Ebony Wood",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Narciso Rodriguez Bleu Noir PARFUM",
@@ -49835,7 +50041,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/narciso-rodriguez-for-him-bleu-noir-parfum"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Voyage Sport",
@@ -50058,13 +50266,23 @@
    "Patchouli",
    "Musk"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Warm Spicy"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Ikon EDT",
    "url": "https://www.chaosfragrances.com/products/ikon-edt"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Aqua",
@@ -50133,8 +50351,15 @@
    "Musk",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Seductive Homme EDT",
@@ -50143,7 +50368,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/guess-seductive-homme-edt"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Jaipur",
@@ -50527,8 +50756,12 @@
   "base": [
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aromatic"
+  ],
+  "season": [
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Calvin Klein Defy EDP",
@@ -50537,7 +50770,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/calvin-klein-defy-parfum"
-  }
+  },
+  "longevity": "3–4 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Tabarome",
@@ -51162,13 +51399,22 @@
    "Sandalwood",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Penguin Original Blend EDT",
    "url": "https://www.chaosfragrances.com/products/penguin-original-blend-edt"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Kun Mukhtalifan",
@@ -51377,7 +51623,10 @@
    "Benzoin"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Spicebomb Infrared EDT",
@@ -51386,7 +51635,10 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-rolf-spicebomb-infrared-edp"
-  }
+  },
+  "longevity": "4+ hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Cold",
@@ -51984,8 +52236,14 @@
    "Vanilla",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Zino Davidoff EDT",
@@ -51994,7 +52252,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/davidoff-zino-edt"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Vetyverio",
@@ -52133,8 +52395,16 @@
    "Sandalwood",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Gisada Ambassador Men EDP",
@@ -52143,7 +52413,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Mon Guerlain",
@@ -52400,13 +52672,21 @@
    "Vetiver",
    "Virginian Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Sospiro Perfumes Opera",
    "url": "https://www.chaosfragrances.com/products/sospiro-perfumes-opera"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Decision",
@@ -55379,13 +55659,22 @@
    "Woodsy Notes",
    "Ambroxan"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Mercedes-Benz Club Black EDT",
    "url": "https://www.chaosfragrances.com/products/mercedes-benz-club-black-edt"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "The Eagle Has Landed",
@@ -60783,13 +61072,22 @@
    "Patchouli",
    "Benzoin"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Rochas Moustache EDP",
    "url": "https://www.chaosfragrances.com/products/moustache-edp"
-  }
+  },
+  "longevity": "2–4 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Tux Attar",
@@ -61608,8 +61906,14 @@
    "Musk",
    "Amberwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Lattafa Perfumes Habik For Men",
@@ -61618,7 +61922,11 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/habik-for-men-pre-order"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Fahad",
@@ -62197,8 +62505,14 @@
   "year": 2026,
   "size": "50 / 100 / 200 ml",
   "tier": "Not rated",
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Citrus",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "name": "Light Blue Pour Homme Eau de Parfum",
   "brand": "Dolce&Gabbana",
   "role": "original",
@@ -62225,7 +62539,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "year": 2024,
@@ -62592,13 +62908,25 @@
    "Tonka Bean",
    "Guaiac Wood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed on Fragrantica.",
   "source": {
    "name": "Fragrantica: Dumont Nitro Pour Homme",
    "url": "https://www.fragrantica.com/designers/Dumont.html"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Nitro Green",
@@ -64915,8 +65243,14 @@
    "Oak moss",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Citrus",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Byredo Sunday Cologne",
@@ -64925,7 +65259,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/byredo-sunday-cologne-edp"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Tobacco Mandarin",
@@ -67115,7 +67453,10 @@
    "Praline"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Parfums de Marly Meliora EDP",
@@ -67126,7 +67467,8 @@
    "url": "https://parfums-de-marly.com/products/meliora"
   },
   "longevity": "6–8 hours",
-  "perfSource": "FragranceX"
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Nisean",
@@ -69609,8 +69951,13 @@
    "Amber",
    "Vetiver"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: The One EDP",
@@ -69619,7 +69966,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/dolce-gabbana-the-one-edp-for-women"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Daisy",
@@ -70576,14 +70925,23 @@
    "Leather",
    "Woodsy Notes"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Vanilla"
+  ],
+  "season": [
+   "Spring",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: 212 Vip EDP",
    "url": "https://www.chaosfragrances.com/products/212-vip-edp"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Miracle",
@@ -71053,14 +71411,21 @@
    "Brazilian Rosewood",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Eternity EDP",
    "url": "https://www.chaosfragrances.com/products/eternity-edp-2"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Ange Ou Demon Le Secret",
@@ -71420,13 +71785,22 @@
    "Patchouli",
    "Vetiver"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Obsession EDP",
    "url": "https://www.chaosfragrances.com/products/obsession-edp"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Wild Rose",
@@ -71489,8 +71863,14 @@
    "Vanilla",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Sweet",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: The Only One EDP",
@@ -71499,7 +71879,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Dylan Turquoise",
@@ -71526,8 +71908,12 @@
    "Musk",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fresh"
+  ],
+  "season": [
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Dylan Turquoise EDT",
@@ -71536,7 +71922,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/versace-dylan-turquoise-pour-femme-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Velvet Orchid",
@@ -71607,8 +71995,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Chaos Fragrances: Roja Enigma PARFUM",
@@ -71617,7 +72010,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/roja-parfums-enigma-pour-homme-parfum"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Thank U Next",
@@ -71780,8 +72175,14 @@
    "Vanilla",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Narciso Rodriguez Narciso Ambree EDP",
@@ -71790,7 +72191,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Cool Cotton",
@@ -71861,13 +72266,21 @@
    "Amber",
    "Mahogany"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Fruity"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Curve EDT",
    "url": "https://www.chaosfragrances.com/products/curve-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Donna Born In Roma Coral Fantasy",
@@ -72098,13 +72511,20 @@
    "Sandalwood",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Weekend EDP",
    "url": "https://www.chaosfragrances.com/products/weekend-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Yes I Am",
@@ -72227,8 +72647,12 @@
    "Musk",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fruity"
+  ],
+  "season": [
+   "Summer"
+  ],
   "notesNote": "Notes as listed by JustMyLook.",
   "source": {
    "name": "JustMyLook",
@@ -72237,7 +72661,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/dolce-gabbana-q-for-her-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Irresistible",
@@ -72260,8 +72686,14 @@
    "Cedarwood Essence",
    "Blond Wood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Irresistible Givenchy EDP",
@@ -72270,7 +72702,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/givenchy-irresistible-eau-de-parfum-125ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Gorgeous!",
@@ -72805,7 +73239,9 @@
    "Tonka Bean",
    "Tobacco"
   ],
-  "accords": [],
+  "accords": [
+   "Citrus"
+  ],
   "season": [
    "Spring",
    "Summer"
@@ -72822,7 +73258,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-edp-for-women"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "L'interdit Rouge",
@@ -73393,8 +73830,14 @@
    "Patchouli",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Red EDT",
@@ -73403,7 +73846,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-beverly-hills-red-edt-for-women"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Boss Orange Woman",
@@ -73657,8 +74102,15 @@
    "Sandalwood",
    "Ambergris"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Aldehydic"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Mademoiselle Rochas EDT",
@@ -73667,7 +74119,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rochas-mademoiselle-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Donna",
@@ -74366,8 +74820,14 @@
    "Vanilla",
    "Coconut"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Passion EDT",
@@ -74376,7 +74836,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/elizabeth-taylor-passion-eau-de-toilette-74ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Portrait Of A Lady",
@@ -74512,13 +74974,20 @@
    "Woody Notes",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Boss Ma Vie EDP",
    "url": "https://www.chaosfragrances.com/products/boss-ma-vie-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Killer Queen",
@@ -74888,13 +75357,22 @@
    "Amber",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Citrus"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Escape EDP",
    "url": "https://www.chaosfragrances.com/products/escape-edp"
-  }
+  },
+  "longevity": "4–5 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Air",
@@ -75508,8 +75986,14 @@
   "base": [
    "Vanilla"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Dolce & Gabbana Devotion Intense EDP",
@@ -75518,7 +76002,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/dolce-gabbana-devotion-intense-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Diamonds & Sapphires",
@@ -76210,8 +76696,14 @@
    "Woody notes",
    "Ambroxan"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Chypre",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Si Intense EDP",
@@ -76220,7 +76712,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/giorgio-armani-si-intense-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Angel Elixir",
@@ -77437,13 +77931,23 @@
    "Sandalwood",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Fruity"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Jeanne Lanvin EDP",
    "url": "https://www.chaosfragrances.com/products/jeanne-lanvin-edp"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sweet",
@@ -77467,8 +77971,14 @@
    "Musk",
    "Cashmere Wood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Sweet",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Lolita Lempicka Sweet EDP",
@@ -77477,7 +77987,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Fresh Couture",
@@ -77994,8 +78506,13 @@
    "Amber",
    "Ambrette (Musk Mallow)"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Chic EDP",
@@ -78004,7 +78521,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-chic-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Dahlia Divin",
@@ -78080,8 +78599,13 @@
    "Patchouli",
    "Woodsy Notes"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Irresistible Rose Velvet Givenchy EDP",
@@ -78090,7 +78614,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/givenchy-irresistible-rose-velvet-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Vanderbilt",
@@ -79205,8 +79731,14 @@
    "Mahogany",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fruity",
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Versace Bright Crystal PARFUM",
@@ -79217,7 +79749,9 @@
    "url": "https://www.justmylook.com/products/versace-bright-crystal-eau-de-toilette-90ml"
   },
   "longevity": "5–6 hours",
-  "perfSource": "MyPerfumeShop"
+  "perfSource": "MyPerfumeShop",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Girl Belle",
@@ -80371,8 +80905,14 @@
    "Vanilla",
    "Caramel"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Boucheron Quatre EDP",
@@ -80381,7 +80921,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/boucheron-quatre-edt"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Yes I Am Pink First",
@@ -80448,13 +80992,19 @@
    "Musk",
    "Sandalwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: 212 EDT",
    "url": "https://www.chaosfragrances.com/products/212-edt-2"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "L'Eau",
@@ -80519,7 +81069,9 @@
    "Heliotrope",
    "Cashmeran"
   ],
-  "accords": [],
+  "accords": [
+   "Amber"
+  ],
   "season": [
    "Fall",
    "Winter"
@@ -80533,7 +81085,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/dior-poison-girl-eau-de-parfum-100ml"
   },
-  "seasonSource": "Fragrance Market"
+  "seasonSource": "Fragrance Market",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Loverdose",
@@ -80636,8 +81189,12 @@
   "base": [
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fruity"
+  ],
+  "season": [
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: D & G Light Blue Summer Vibes EDT",
@@ -80646,7 +81203,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/dolce-gabbana-light-blue-summer-vibes-edt"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Elixir",
@@ -80712,7 +81271,9 @@
    "Vanilla",
    "Tolu Balsam"
   ],
-  "accords": [],
+  "accords": [
+   "Floral"
+  ],
   "season": [],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
@@ -80722,7 +81283,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Magnetism",
@@ -80812,7 +81374,9 @@
    "Sinfonide",
    "Vegan Ambrettolide"
   ],
-  "accords": [],
+  "accords": [
+   "Floral"
+  ],
   "season": [
    "Spring",
    "Summer"
@@ -80826,7 +81390,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/givenchy-irresistible-very-floral-edp"
   },
-  "seasonSource": "JustMyLook"
+  "seasonSource": "JustMyLook",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Scandal Absolu Pour Femme",
@@ -80846,8 +81411,15 @@
   "base": [
    "Sandalwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Sweet"
+  ],
+  "season": [
+   "Spring",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Jean Paul Gaultier Scandal Absolu PARFUM",
@@ -80856,7 +81428,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/jean-paul-gaultier-scandal-absolu-parfum-for-women"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Live Luxe",
@@ -81156,13 +81730,23 @@
    "Musk",
    "Vetiver"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Citrus",
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Curve Chill EDT",
    "url": "https://www.chaosfragrances.com/products/curve-chill-edt"
-  }
+  },
+  "longevity": "3–5 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Perfect Elixir",
@@ -81401,14 +81985,21 @@
    "Sandalwood",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Prada Amber EDP",
    "url": "https://www.chaosfragrances.com/products/prada-amber-edp"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Paradiso Assoluto",
@@ -81524,8 +82115,17 @@
    "Vetiver",
    "Sandalwood"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Fruity",
+   "Sweet"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Tous Loveme Onyx PARFUM",
@@ -81534,7 +82134,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Libre L'Absolu Platine",
@@ -81972,8 +82574,13 @@
    "Musk",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armaf Miss Armaf Grandeur EDP",
@@ -81982,7 +82589,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-miss-armaf-grandeur-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Dubai Garnet",
@@ -82154,7 +82763,11 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
+  "accords": [
+   "Floral",
+   "Woody",
+   "Musky"
+  ],
   "season": [
    "Spring",
    "Summer"
@@ -82168,7 +82781,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/bvlgari-omnia-crystalline-edp"
   },
-  "seasonSource": "Fragrance Market"
+  "seasonSource": "Fragrance Market",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Good Girl Legere",
@@ -82516,8 +83130,12 @@
    "Musk",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fruity"
+  ],
+  "season": [
+   "Summer"
+  ],
   "notesNote": "Notes as listed by JustMyLook.",
   "source": {
    "name": "JustMyLook",
@@ -82526,7 +83144,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/dolce-gabbana-q-for-her-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sensuous",
@@ -82546,8 +83166,15 @@
   "base": [
    "Orris"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Sensuous EDP",
@@ -82556,7 +83183,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Bloom Eau de Toilette",
@@ -82576,8 +83205,12 @@
   "base": [
    "Rangoon Creeper"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring"
+  ],
   "notesNote": "Notes as listed by JustMyLook.",
   "source": {
    "name": "JustMyLook",
@@ -82586,7 +83219,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/gucci-bloom-eau-de-parfum-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Guilty Absolute Pour Femme",
@@ -82600,8 +83235,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -82617,7 +83257,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Samsara",
@@ -83127,13 +83769,22 @@
    "Balsam Fir",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Mambo EDP",
    "url": "https://www.chaosfragrances.com/products/mambo-edp"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Rose",
@@ -83277,8 +83928,15 @@
    "Sandalwood",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Woody",
+   "Fruity"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Moschino Gold Fresh Couture EDP",
@@ -83287,7 +83945,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Nina Extra Rouge",
@@ -84648,13 +85308,24 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Chaos Fragrances: Samsara EDT",
    "url": "https://www.chaosfragrances.com/products/samsara-edt"
-  }
+  },
+  "longevity": "6–10 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "1981",
@@ -84986,12 +85657,16 @@
    "Amber"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Cerruti 1881 EDT",
    "url": "https://www.chaosfragrances.com/products/cerruti-1881-edt"
-  }
+  },
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Candy Kiss",
@@ -85283,14 +85958,20 @@
    "Amber",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Rasasi Daarej pour Femme EDP",
    "url": "https://www.chaosfragrances.com/products/rasasi-daarej-pour-femme"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Venomous Rose",
@@ -86834,8 +87515,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aquatic",
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -86852,7 +87539,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Fire On Ice",
@@ -87756,13 +88447,23 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
    "url": ""
-  }
+  },
+  "longevity": "8–10 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Théorème Homme Rue Broca",
@@ -87776,13 +88477,21 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Berlinetta",
@@ -88810,8 +89519,15 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -88827,7 +89543,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Platinum Égoïste",
@@ -89028,8 +89746,15 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Fruity"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -89045,7 +89770,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Her Success",
@@ -89328,7 +90055,7 @@
   "name": "Santal Original",
   "brand": "Creed",
   "role": "original",
-  "year": 0,
+  "year": 2005,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -89336,13 +90063,27 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
    "url": ""
-  }
+  },
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "King Agar",
@@ -90104,7 +90845,9 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
+  "accords": [
+   "Floral"
+  ],
   "season": [
    "Spring",
    "Summer"
@@ -90125,7 +90868,10 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Shades of Blue",
@@ -90377,8 +91123,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -90395,7 +91147,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sun Java Intense",
@@ -90892,8 +91648,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -90909,7 +91671,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Bade'e Al Oud Amethyst",
@@ -92023,7 +92787,7 @@
   "name": "Baccarat Rouge 540 Extrait",
   "brand": "Maison Francis Kurkdjian",
   "role": "original",
-  "year": 0,
+  "year": 2016,
   "concentration": "Extrait",
   "gender": "",
   "size": "11 / 35 / 70 / 200 ml",
@@ -92031,7 +92795,10 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
   "season": [
    "Spring",
    "Summer",
@@ -92047,7 +92814,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/mfk-baccarat-rouge-540-extrait-de-parfum"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Qaed Al Fursan",
@@ -94259,8 +95027,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Aldehydic"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -94291,7 +95065,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Fields At Nightfall",
@@ -94614,7 +95392,7 @@
   "name": "51 Pour Femme",
   "brand": "Roja Parfums",
   "role": "original",
-  "year": 0,
+  "year": 2015,
   "concentration": "EDP",
   "gender": "",
   "size": "75 ml",
@@ -94632,7 +95410,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/roja-parfums-51-pour-femme-edp"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX"
  },
  {
   "name": "Shafaq",
@@ -94778,8 +95558,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fresh",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -94788,7 +95574,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/roja-parfums-oceania-parfum"
-  }
+  },
+  "longevity": "8–12 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Triton",
@@ -96988,14 +97778,21 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Dupe Archive brand dupe list",
    "url": "https://dupearchive.com/perfume/maison-alhambra-kismet-for-men"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Nouveau Monde",
@@ -97571,8 +98368,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Dupe Archive brand dupe list",
@@ -97581,7 +98383,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-alhambra-kismet-edp-for-women"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "the Artist No. 2",
@@ -98802,8 +99606,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Sweet"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -98822,7 +99632,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Roses Musk",
@@ -99030,8 +99842,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Chypre",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -99047,7 +99865,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Eminent Royal",
@@ -100655,8 +101475,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fresh"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -100676,7 +101501,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Tribeca",
@@ -101585,8 +102412,14 @@
    "Patchouli",
    "Labdanum"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Fresh",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Armaf official store",
@@ -101595,7 +102428,9 @@
   "factsSource": {
    "name": "Armaf official store",
    "url": "https://armaf.com/products/club-de-nuit-blue-iconic-200ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Terre d'Hermès",
@@ -102396,8 +103231,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Chypre",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -102413,7 +103254,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "7–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Odyssey Tyrant Special Edition",
@@ -102522,7 +103367,7 @@
   "name": "El Cielo Pour Homme",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -102530,8 +103375,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -102547,7 +103397,11 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Rive Gauche Pour Homme Intense",
@@ -102793,8 +103647,14 @@
    "Patchouli",
    "White Musk"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Afnan official store",
@@ -102803,7 +103663,9 @@
   "factsSource": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/modest-deux"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Supremacy Gala",
@@ -103004,7 +103866,7 @@
   "name": "Ornament Pour Homme",
   "brand": "Afnan",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -103024,8 +103886,14 @@
    "Musk",
    "Oakmoss"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Afnan official store",
@@ -103034,7 +103902,11 @@
   "factsSource": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/ornament-pour-homme"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Aether",
@@ -103934,7 +104806,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Dupe Archive brand dupe list",
@@ -103943,7 +104818,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/bdk-parfums-rouge-smoking-edp"
-  }
+  },
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Francique Silver 107.9",
@@ -107621,7 +108497,7 @@
   "name": "212 VIP Men",
   "brand": "Carolina Herrera",
   "role": "original",
-  "year": 0,
+  "year": 2011,
   "concentration": "EDT",
   "gender": "Men",
   "size": "100 ml",
@@ -107643,8 +108519,13 @@
    "Leather",
    "Woodsy Notes"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragIndex.",
   "source": {
    "name": "FragIndex",
@@ -107653,7 +108534,9 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/carolina-herrera-212-vip-men-eau-de-toilette-100ml"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "011",
@@ -108912,13 +109795,19 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Pairing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Proud of You Oud",
@@ -110196,25 +111085,47 @@
   "name": "Amyris Homme Extrait",
   "brand": "Maison Francis Kurkdjian",
   "role": "original",
-  "year": 0,
+  "year": 2012,
   "concentration": "EDT",
   "gender": "",
   "size": "35 / 70 / 200 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "top": [
+   "Rosemary",
+   "Sicilian mandarin"
+  ],
+  "heart": [
+   "Amyris",
+   "Coconut",
+   "Coffee",
+   "Iris",
+   "Milk chocolate"
+  ],
+  "base": [
+   "Agarwood",
+   "Tonka bean"
+  ],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall"
+  ],
+  "notesNote": "Notes as listed by FragranceX.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "FragranceX",
    "url": ""
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/mfk-amyris-homme-edt"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Game of Spades No Limit",
@@ -111558,8 +112469,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Woody"
+  ],
+  "season": [
+   "Winter"
+  ],
   "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -111576,13 +112492,15 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-edp"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sì Passione",
   "brand": "Giorgio Armani",
   "role": "original",
-  "year": 0,
+  "year": 2017,
   "concentration": "EDP",
   "gender": "",
   "size": "15 / 30 / 50 / 100 / 150 ml",
@@ -111590,7 +112508,10 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
+  "accords": [
+   "Floral",
+   "Fruity"
+  ],
   "season": [],
   "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
@@ -111608,7 +112529,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-si-passione-edp"
-  }
+  },
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Luna Rossa Black",
@@ -112500,13 +113422,22 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Al Noor",
@@ -112788,8 +113719,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
@@ -112798,7 +113735,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Ramad Oriental",
@@ -112958,13 +113897,23 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "8–10 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Hypnotic Amber",
@@ -113784,13 +114733,21 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Vulcan Black Friday",
@@ -115241,8 +116198,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -115257,7 +116220,9 @@
    "Pink pepper",
    "Cardamom",
    "Amber"
-  ]
+  ],
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Bade'e Al Oud Noble Blush",
@@ -115562,8 +116527,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -115579,7 +116549,9 @@
    "Apple",
    "Black currant",
    "Woody musk"
-  ]
+  ],
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Mayar Natural Intense",
@@ -116280,31 +117252,48 @@
   "name": "Amyris Femme",
   "brand": "Maison Francis Kurkdjian",
   "role": "original",
-  "year": 0,
+  "year": 2012,
   "concentration": "EDP",
   "gender": "",
   "size": "35 / 70 / 200 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
+  "top": [
+   "Rosemary",
+   "Sicilian mandarin"
+  ],
+  "heart": [
+   "Amyris",
+   "Coconut",
+   "Coffee",
+   "Iris",
+   "Milk chocolate"
+  ],
+  "base": [
+   "Agarwood",
+   "Tonka bean"
+  ],
+  "accords": [
+   "Woody"
+  ],
   "season": [
    "Spring",
    "Summer",
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceX.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "FragranceX",
    "url": ""
   },
   "seasonSource": "MyPerfumeShop",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/mfk-amyris-femme-edp"
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Woody Freesia",
@@ -118063,7 +119052,7 @@
   "name": "Sì",
   "brand": "Giorgio Armani",
   "role": "original",
-  "year": 0,
+  "year": 2013,
   "concentration": "Parfum",
   "gender": "",
   "size": "15 / 50 / 100 ml",
@@ -118077,8 +119066,13 @@
    "Patchouli",
    "Ambroxan"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes taken from the description on MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -118087,7 +119081,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-si-parfum-for-women"
-  }
+  },
+  "longevity": "6+ hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Red Temptation Summer",
@@ -121324,8 +122322,14 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aquatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
@@ -121334,7 +122338,11 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-alhambra-glacier-edp-for-men"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Gold",
@@ -123720,7 +124728,7 @@
   "name": "Light Blue Pour Homme",
   "brand": "Dolce&Gabbana",
   "role": "original",
-  "year": 0,
+  "year": 2007,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -123728,13 +124736,25 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Citrus",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
    "url": ""
-  }
+  },
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Immense",
@@ -125096,8 +126116,13 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -125120,7 +126145,9 @@
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Moderate"
+  "projection": "Moderate",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Asteroid",
@@ -126324,13 +127351,23 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Designer alternative pairing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Ejaazi",
@@ -128590,13 +129627,21 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Rue Broca Théorème Matrix",
@@ -128879,8 +129924,15 @@
    "Cedarwood",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Afnan official store",
@@ -128889,7 +129941,9 @@
   "factsSource": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/portrait-abstract"
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Violet Bouquet",
@@ -128961,14 +130015,24 @@
    "Musk",
    "Oakmoss"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/ornament-pour-homme"
   },
-  "perfumer": ""
+  "perfumer": "",
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Shaghaf Oud Aswad",
@@ -129211,13 +130275,22 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "8–12 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Casablanca",
@@ -129759,7 +130832,9 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
+  "accords": [
+   "Floral"
+  ],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
@@ -129769,7 +130844,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Amber Oud Gold 999.9 Dubai Edition",
@@ -130395,13 +131471,25 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Smoky Wood",
@@ -130455,13 +131543,23 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Fall"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Artisan Blu",
@@ -130488,13 +131586,23 @@
    "Olibanum",
    "Ambroxan"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Aquatic",
+   "Aromatic"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "4–6 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Eros EDP",
@@ -130691,13 +131799,23 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber",
+   "Woody"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Odyssee II",
@@ -130725,13 +131843,23 @@
    "Musk",
    "Moss"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Woody",
+   "Amber"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
   "source": {
    "name": "Fragrantica listing supplied to DupesBase",
    "url": ""
-  }
+  },
+  "longevity": "8–10 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Sharaf The Club",
@@ -134600,8 +135728,14 @@
    "Musk",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Amber"
+  ],
+  "season": [
+   "Summer",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Armaf official store",
@@ -134610,7 +135744,11 @@
   "factsSource": {
    "name": "Armaf official store",
    "url": "https://armaf.com/products/magnificent-pour-homme"
-  }
+  },
+  "longevity": "6–8 hours",
+  "perfSource": "FragranceX",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Dark Cherry & Amber",
@@ -137078,13 +138216,20 @@
   "top": [],
   "heart": [],
   "base": [],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral",
+   "Musky"
+  ],
+  "season": [
+   "Fall"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Exotic Oud",
@@ -137591,8 +138736,15 @@
    "Leather",
    "Patchouli"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Floral"
+  ],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Boozyshop.",
   "source": {
    "name": "Boozyshop",
@@ -137601,7 +138753,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Imperium",
