@@ -33185,9 +33185,9 @@
     "name": "Hectic",
     "brand": "Bujairami",
     "role": "alternative",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
+    "year": 2024,
+    "concentration": "Extrait",
+    "gender": "Unisex",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -33287,9 +33287,9 @@
     "name": "Gas",
     "brand": "Bujairami",
     "role": "alternative",
-    "year": 0,
-    "concentration": "",
-    "gender": "",
+    "year": 2025,
+    "concentration": "Extrait",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -50681,7 +50681,7 @@
     "role": "alternative",
     "year": 2023,
     "concentration": "EDP",
-    "gender": "",
+    "gender": "Men",
     "size": "",
     "tier": "Not rated",
     "top": [
@@ -54306,5 +54306,761 @@
     "aliases": [
       "Embratur Elixir"
     ]
+  },
+  {
+    "name": "Nitro Red",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Apple",
+      "Lavender",
+      "Bergamot"
+    ],
+    "heart": [
+      "Watermelon",
+      "Cedar",
+      "Calamus"
+    ],
+    "base": [
+      "Amber",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Red",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Elixir",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "Extrait",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Apple",
+      "Cardamom",
+      "Orange"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Praline",
+      "Geranium",
+      "Mint"
+    ],
+    "base": [
+      "Tonka",
+      "Ambergris",
+      "Amber",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Elixir",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro White",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Juniper Berries",
+      "Iris",
+      "Cypress"
+    ],
+    "heart": [
+      "Myrrh",
+      "Patchouli"
+    ],
+    "base": [
+      "Honey",
+      "Vanilla",
+      "Amber",
+      "Musk",
+      "Leather"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro White",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Red Intensely",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Melon",
+      "Peach",
+      "Apple",
+      "Bergamot"
+    ],
+    "heart": [
+      "Amber",
+      "Sea Salt",
+      "Cedarwood",
+      "Lily of the Valley"
+    ],
+    "base": [
+      "Amber",
+      "Sandalwood",
+      "Patchouli",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Red Intensely",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Gold",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "Extrait",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Apple",
+      "Pink Pepper",
+      "Grapefruit",
+      "Pineapple",
+      "Black Pepper",
+      "Tangerine"
+    ],
+    "heart": [
+      "Salt",
+      "Marine notes",
+      "Cedarwood",
+      "Vetiver",
+      "Cognac"
+    ],
+    "base": [
+      "Amberwood",
+      "Sandalwood",
+      "Musk",
+      "Toffee",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Gold",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Platinum",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackcurrant",
+      "Orange",
+      "Apple",
+      "Bergamot",
+      "Cardamom",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Vanilla",
+      "Sugar",
+      "Amber",
+      "Dry Wood",
+      "Saffron",
+      "Lily of the Valley"
+    ],
+    "base": [
+      "Vanilla",
+      "Cedarwood",
+      "Amber",
+      "Guaiac Wood",
+      "Musk",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Platinum",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Blue",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange Blossom",
+      "Cinnamon",
+      "Lemon",
+      "Sage",
+      "Basil"
+    ],
+    "heart": [
+      "Praline",
+      "Tolu Balsam",
+      "Woody Notes",
+      "Black Cardamom"
+    ],
+    "base": [
+      "Sweet Notes",
+      "Patchouli",
+      "Brazilian Rosewood",
+      "Black Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Blue",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Pour Homme",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mandarin Orange",
+      "Cardamom",
+      "Grapefruit",
+      "Bergamot",
+      "Nutmeg",
+      "Lemon"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Jasmine",
+      "Cedar"
+    ],
+    "base": [
+      "Musk",
+      "Cedar",
+      "Sandalwood",
+      "Tonka Bean",
+      "Guaiac Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Pour Homme",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Green",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Vanilla",
+      "Saffron",
+      "Jasmine"
+    ],
+    "heart": [
+      "Lavender",
+      "Light Amber",
+      "Green Leaves",
+      "Amberwood",
+      "Cedar",
+      "Ambergris"
+    ],
+    "base": [
+      "Earthy Notes",
+      "Cedar",
+      "Fir Resin",
+      "Violet"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Green",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro White Intensely",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cardamom",
+      "Pineapple",
+      "Saffron",
+      "Rum",
+      "Apple"
+    ],
+    "heart": [
+      "Caramel",
+      "Nutmeg",
+      "Cashmere Wood",
+      "Cloves",
+      "Guaiac Wood"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber",
+      "Sandalwood",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro White Intensely",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Black",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pineapple",
+      "Bergamot",
+      "Black Currant",
+      "Apple"
+    ],
+    "heart": [
+      "Birch",
+      "Pepper",
+      "Patchouli",
+      "Lavender",
+      "Jasmine",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Amber",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Black",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Nitro Fire",
+    "brand": "Dumont",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Elemi",
+      "Cardamom",
+      "Banana",
+      "Nutmeg",
+      "Bergamot",
+      "Lavender",
+      "Lemon",
+      "Apple"
+    ],
+    "heart": [
+      "Calamus",
+      "Cedar",
+      "Lily of the Valley",
+      "Violet",
+      "Patchouli",
+      "Melon"
+    ],
+    "base": [
+      "Amber",
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Dumont Nitro Fire",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "name": "Bal d'Afrique",
+    "brand": "Byredo",
+    "role": "original",
+    "year": 2009,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "African Marigold",
+      "Buchu"
+    ],
+    "heart": [
+      "Violet",
+      "Cyclamen"
+    ],
+    "base": [
+      "Vetiver",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Byredo Bal d'Afrique",
+      "url": "https://www.fragrantica.com/designers/Byredo.html"
+    }
+  },
+  {
+    "name": "Bal d'Afrique Absolu",
+    "brand": "Byredo",
+    "role": "original",
+    "year": 2025,
+    "concentration": "Parfum",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackcurrant",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Praline",
+      "Musk",
+      "Violet"
+    ],
+    "base": [
+      "Black Amber",
+      "Cedarwood",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Byredo Bal d'Afrique Absolu",
+      "url": "https://www.fragrantica.com/designers/Byredo.html"
+    }
+  },
+  {
+    "name": "Belgravia",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Blackcurrant",
+      "Lemon"
+    ],
+    "heart": [
+      "Caramel",
+      "Lily of the Valley",
+      "Sandalwood",
+      "Freesia"
+    ],
+    "base": [
+      "Musk",
+      "Cedarwood",
+      "Vetiver",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Maison Asrar Belgravia",
+      "url": "https://www.fragrantica.com/designers/Maison-Asrar.html"
+    }
+  },
+  {
+    "name": "Too Damn Good",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackcurrant",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Musk",
+      "Praline",
+      "Violet"
+    ],
+    "base": [
+      "Black Amber",
+      "Vetiver",
+      "Cedarwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Too Damn Good",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Too-Damn-Good-135313.html"
+    }
+  },
+  {
+    "name": "Darkwood",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "Extrait",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Cardamom",
+      "Mandarin"
+    ],
+    "heart": [
+      "Davana",
+      "Fir",
+      "Jasmine",
+      "Leather",
+      "Mahonial"
+    ],
+    "base": [
+      "Benzoin",
+      "Patchouli",
+      "Tonka Bean",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Darkwood",
+      "url": "https://www.fragrantica.com/designers/Bujairami.html"
+    }
+  },
+  {
+    "name": "Dead Serious",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sapodilla",
+      "Ambrette"
+    ],
+    "heart": [
+      "Magnolia",
+      "Violet",
+      "Sandalwood"
+    ],
+    "base": [
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Dead Serious",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Dead-Serious-137664.html"
+    }
+  },
+  {
+    "name": "Drip",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "Extrait",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Fragrantica lists these notes without top, heart and base layers, so they are shown as one list.",
+    "source": {
+      "name": "Fragrantica: Bujairami Drip",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Drip-123002.html"
+    },
+    "flat": [
+      "Mandarin",
+      "Orange",
+      "Bergamot"
+    ]
+  },
+  {
+    "name": "Delulu",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Ginger",
+      "Grapefruit",
+      "Bergamot"
+    ],
+    "heart": [
+      "Akigalawood",
+      "Lychee",
+      "Cedarwood"
+    ],
+    "base": [
+      "Amber",
+      "Patchouli",
+      "Tonka Bean",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Delulu",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Delulu-145820.html"
+    }
+  },
+  {
+    "name": "Endless Road",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Clary Sage",
+      "Juniper",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Sandalwood",
+      "Frankincense",
+      "White Tea",
+      "Cardamom"
+    ],
+    "base": [
+      "Cedarwood",
+      "Ambergris",
+      "Patchouli",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Endless Road",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Endless-Road-140042.html"
+    }
+  },
+  {
+    "name": "Executor",
+    "brand": "Bujairami",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Bergamot"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Jasmine Sambac"
+    ],
+    "base": [
+      "Sandalwood",
+      "Amberwood",
+      "Musk",
+      "Vanilla",
+      "Ambrofix"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed on Fragrantica.",
+    "source": {
+      "name": "Fragrantica: Bujairami Executor",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Executor-123005.html"
+    }
   }
 ]

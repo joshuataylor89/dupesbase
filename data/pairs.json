@@ -5427,5 +5427,41 @@
       "name": "Retailers describe it as inspired by The Most Wanted EDP Intense (not our testing)",
       "url": "https://perfumegyaan.com/?p=80811"
     }
+  },
+  {
+    "original": "Paco Rabanne Invictus",
+    "clone": "Dumont Nitro Red",
+    "pct": null,
+    "source": {
+      "name": "Fragrantica community \"reminds me of\" votes (205 yes, 54 no; not our testing)",
+      "url": "https://www.fragrantica.com/designers/Dumont.html"
+    }
+  },
+  {
+    "original": "Byredo Bal d'Afrique Absolu",
+    "clone": "Maison Asrar Belgravia",
+    "pct": null,
+    "source": {
+      "name": "Fragrantica community \"reminds me of\" votes (307 yes, 21 no; not our testing)",
+      "url": "https://www.fragrantica.com/designers/Byredo.html"
+    }
+  },
+  {
+    "original": "Byredo Bal d'Afrique Absolu",
+    "clone": "Bujairami Too Damn Good",
+    "pct": null,
+    "source": {
+      "name": "Fragrantica community \"reminds me of\" votes (148 yes, 18 no; not our testing)",
+      "url": "https://www.fragrantica.com/designers/Byredo.html"
+    }
+  },
+  {
+    "original": "Bvlgari Le Gemme Tygar",
+    "clone": "Bujairami Delulu",
+    "pct": null,
+    "source": {
+      "name": "Fragrantica community \"reminds me of\" votes (5 yes, 0 no; not our testing)",
+      "url": "https://www.fragrantica.com/perfume/Bujairami/Delulu-145820.html"
+    }
   }
 ]
