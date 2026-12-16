@@ -79663,15 +79663,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cherry",
+   "Almond",
+   "Cinnamon"
+  ],
+  "heart": [
+   "Cloves",
+   "Rose",
+   "Jasmine",
+   "Plum"
+  ],
+  "base": [
+   "Peru Balsam",
+   "Tonka Bean",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/ambery-cherry"
   }
  },
  {
@@ -80578,15 +80591,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Raspberry",
+   "Pear"
+  ],
+  "heart": [
+   "Jasmine",
+   "Orange Blossom",
+   "Brown Sugar"
+  ],
+  "base": [
+   "Patchouli",
+   "Amber",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/fruity-brown-sugar"
   }
  },
  {
@@ -96759,15 +96784,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Freesia",
+   "Blackcurrant",
+   "Strawberry"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine",
+   "Peach"
+  ],
+  "base": [
+   "Patchouli",
+   "Vanilla",
+   "Blond Woods",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-freesia"
   }
  },
  {
@@ -96779,15 +96817,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Tobacco",
+   "Ginger",
+   "Apricot"
+  ],
+  "heart": [
+   "Honey",
+   "Vanilla",
+   "Cocoa"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Dry Fruits",
+   "Blond Woods"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/powdery-tobacco"
   }
  },
  {
@@ -97514,15 +97564,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Fig",
+   "Black Tea"
+  ],
+  "heart": [
+   "Bay Leaf",
+   "Tobacco",
+   "Jasmine",
+   "Vetiver"
+  ],
+  "base": [
+   "Cedarwood",
+   "Musk",
+   "Hay",
+   "Peach",
+   "Incense"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/citrus-tea"
   }
  },
  {
@@ -97774,15 +97839,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Green leaves",
+   "Orange",
+   "Honeysuckle"
+  ],
+  "heart": [
+   "Jasmine Sambac",
+   "Tuberose"
+  ],
+  "base": [
+   "Orris",
+   "Sandalwood",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/floral-honeysuckle"
   }
  },
  {
@@ -98614,15 +98690,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cetalox",
+   "Iso E Super"
+  ],
+  "heart": [
+   "Cetalox",
+   "Iso E Super"
+  ],
+  "base": [
+   "Habanolide",
+   "Musks"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/musky-musk"
   }
  },
  {
@@ -98714,15 +98799,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pink Pepper",
+   "Lemon",
+   "Aquatic Accord"
+  ],
+  "heart": [
+   "Ylang Ylang",
+   "Heliotrope Flower",
+   "Coconut"
+  ],
+  "base": [
+   "Musks",
+   "Cedarwood",
+   "Benzoin",
+   "Tonka bean"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/aquatic-coconut"
   }
  },
  {
@@ -98774,15 +98873,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cinnamon",
+   "Pink Pepper",
+   "Mandarin"
+  ],
+  "heart": [
+   "Ylang Ylang",
+   "Orchid",
+   "Plum"
+  ],
+  "base": [
+   "Sandalwood",
+   "Vanilla",
+   "Incense",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/spicy-orchid"
   }
  },
  {
@@ -98814,15 +98926,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Blackcurrant",
+   "Green Leaves"
+  ],
+  "heart": [
+   "Honey",
+   "Nectarine"
+  ],
+  "base": [
+   "Peach",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/fruity-honey"
   }
  },
  {
@@ -98894,15 +99015,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Orange Blossom",
+   "Cloves"
+  ],
+  "heart": [
+   "Chestnut",
+   "Gaïac Wood",
+   "Cade Wood"
+  ],
+  "base": [
+   "Vanilla",
+   "Peru Balm",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-chestnut"
   }
  },
  {
@@ -99630,15 +99763,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Pink Pepper",
+   "Neroli"
+  ],
+  "heart": [
+   "Rum",
+   "Dry fruits",
+   "Blond Woods"
+  ],
+  "base": [
+   "Styrax",
+   "Tobacco Leaves",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-tobacco"
   }
  },
  {
@@ -100340,15 +100485,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Peppermint",
+   "Lemon",
+   "Ginger"
+  ],
+  "heart": [
+   "Vetiver",
+   "Pink Pepper",
+   "Nutmeg"
+  ],
+  "base": [
+   "Sandalwood",
+   "Incense",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/citrus-ginger"
   }
  },
  {
@@ -100533,15 +100690,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Pear",
+   "Pink Pepper",
+   "Liquorice"
+  ],
+  "heart": [
+   "Cedarwood",
+   "Patchouli",
+   "Vanilla",
+   "Coffee"
+  ],
+  "base": [
+   "Cedarwood",
+   "Patchouli",
+   "Vanilla",
+   "Coffee"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/ambery-vanilla"
   }
  },
  {
@@ -100553,15 +100725,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fig Tree",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Marine notes",
+   "Ambrette"
+  ],
+  "base": [
+   "Clary Sage",
+   "Amberwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-sage"
   }
  },
  {
@@ -100633,15 +100814,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Cardamom",
+   "Orange Blossom"
+  ],
+  "heart": [
+   "Jasmine Sambac",
+   "Cedarwood"
+  ],
+  "base": [
+   "Heliotrope Flower",
+   "Amber",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/ambery-cedarwood"
   }
  },
  {
@@ -100653,15 +100845,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Almond",
+   "Peach"
+  ],
+  "heart": [
+   "Orris",
+   "Orange Blossom",
+   "Tuberose"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Vanilla",
+   "Cocoa"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/fruity-almond"
   }
  },
  {
@@ -100673,15 +100876,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Lemon",
+   "Bucchu"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Marigold",
+   "Violet"
+  ],
+  "base": [
+   "Vetiver",
+   "Amber",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/ambery-vetiver"
   }
  },
  {
@@ -100693,15 +100908,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Neroli",
+   "Blackcurrant",
+   "Strawberry"
+  ],
+  "heart": [
+   "Jasmine",
+   "Tuberose",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Vanilla",
+   "Musks",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/fruity-neroli"
   }
  },
  {
@@ -100713,15 +100941,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Jasmine",
+   "Davana Ess",
+   "Rum",
+   "Vetiver"
+  ],
+  "heart": [
+   "Jasmine",
+   "Davana Ess",
+   "Rum",
+   "Vetiver"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/ambery-peach"
   }
  },
  {
@@ -100733,15 +100971,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Neroli",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Jasmine",
+   "Lavender",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/floral-lavender"
   }
  },
  {
@@ -100753,15 +101003,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pepper",
+   "Star Anise"
+  ],
+  "heart": [
+   "Lavender",
+   "Nutmeg",
+   "Geranium"
+  ],
+  "base": [
+   "Patchouli",
+   "Amberwood",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/aromatic-star-anise"
   }
  },
  {
@@ -100773,15 +101035,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Peony",
+   "Lychee",
+   "Lily"
+  ],
+  "heart": [
+   "Rose",
+   "Magnolia",
+   "Freesia"
+  ],
+  "base": [
+   "Musk",
+   "Cedarwood",
+   "Honey"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/floral-peony"
   }
  },
  {
@@ -100793,15 +101067,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange Blossom",
+   "Blackcurrant",
+   "Hazelnut"
+  ],
+  "heart": [
+   "Orris",
+   "Jasmine Sambac",
+   "Patchouli"
+  ],
+  "base": [
+   "Praline",
+   "Vanilla",
+   "Tonka Bean"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/gourmand-orange-blossom"
   }
  },
  {
@@ -100813,15 +101099,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Lime",
+   "Watermelon"
+  ],
+  "heart": [
+   "Marine notes",
+   "Jasmine",
+   "Rosemary"
+  ],
+  "base": [
+   "Cedarwood",
+   "Oakmoss",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/aquatic-lime"
   }
  },
  {
@@ -100853,15 +101151,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Bergamot",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Rose",
+   "Apricot",
+   "Peony"
+  ],
+  "base": [
+   "Musks",
+   "Peach",
+   "Raspberry"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/citrus-peony"
   }
  },
  {
@@ -100873,15 +101183,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Raspberry",
+   "Neroli",
+   "Lemon"
+  ],
+  "heart": [
+   "Jasmine",
+   "Orange Blossom",
+   "Gardenia"
+  ],
+  "base": [
+   "Patchouli",
+   "Amber",
+   "Honey"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-raspberry"
   }
  },
  {
@@ -100913,15 +101235,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Peony",
+   "Red Apple",
+   "Berries"
+  ],
+  "heart": [
+   "Rose",
+   "Carnation",
+   "Jasmine"
+  ],
+  "base": [
+   "Suede Accord",
+   "Musks"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/floral-berries"
   }
  },
  {
@@ -100953,15 +101286,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Hyacinth",
+   "Lemon",
+   "Pineapple"
+  ],
+  "heart": [
+   "Jasmine",
+   "Pink Pepper",
+   "Patchouli"
+  ],
+  "base": [
+   "Vanilla",
+   "Vetiver",
+   "Orris"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/woody-hyacinth"
   }
  },
  {
@@ -101013,15 +101358,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Pear",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Hyacinth",
+   "Jasmine",
+   "Lilac"
+  ],
+  "base": [
+   "Orris",
+   "Musks",
+   "Amber Woods"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/floral-grapefruit"
   }
  },
  {
@@ -101033,15 +101390,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Berries",
+   "Passion Fruit"
+  ],
+  "heart": [
+   "Patchouli",
+   "Honey",
+   "Plum﻿"
+  ],
+  "base": [
+   "Caramel",
+   "Vanilla",
+   "Cocoa﻿"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/gourmand-patchouli"
   }
  },
  {
@@ -101073,15 +101442,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Green leaves",
+   "Sweet Pea"
+  ],
+  "heart": [
+   "Jasmine",
+   "Ylang Ylang",
+   "Champaca",
+   "Peach"
+  ],
+  "base": [
+   "Sandalwood",
+   "Plum",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/fruity-jasmine"
   }
  },
  {
@@ -101113,15 +101495,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Mimosa"
+  ],
+  "heart": [
+   "Heliotrope flower",
+   "Rose"
+  ],
+  "base": [
+   "Tonka bean",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/spicy-mimosa"
   }
  },
  {
@@ -101193,15 +101584,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mint",
+   "Blackcurrant",
+   "Lemon",
+   "Aquatic accord"
+  ],
+  "heart": [
+   "Peony",
+   "Jasmine",
+   "Pink Pepper"
+  ],
+  "base": [
+   "Cedarwood",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/aquatic-peony"
   }
  },
  {
@@ -101253,15 +101656,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Pistachio",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ylang Ylang",
+   "Tuberose",
+   "Jasmine"
+  ],
+  "base": [
+   "Cedarwoood",
+   "Amber",
+   "Benzoin",
+   "Coconut"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/powdery-coconut"
   }
  },
  {
@@ -101273,15 +101689,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Watermelon",
+   "Cardamon"
+  ],
+  "heart": [
+   "Basil",
+   "Clary Sage",
+   "Orris",
+   "Verbena"
+  ],
+  "base": [
+   "Musk",
+   "Vetiver",
+   "Patchouli",
+   "Amberwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Dossier official store",
+   "url": "https://dossier.co/products/aromatic-watermelon"
   }
  },
  {
