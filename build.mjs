@@ -1255,5 +1255,5 @@ fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="U
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n# Filtered and pre-filled tool views are the same page as /database/ and /compare/\nDisallow: /database/?\nDisallow: /compare/?\nSitemap: ${cfg.domain}/sitemap.xml\n`);
 const longCache = ['/style.css', '/compare.js', '/dupes.js', '/data.js', '/fonts/*'].map((u) => `${u}\n  Cache-Control: public, max-age=31536000, immutable\n`).join('');
 const imgCache = ['/img/*', '/og/*', '/og-image.png', '/favicon.svg', '/apple-touch-icon.png'].map((u) => `${u}\n  Cache-Control: public, max-age=604800\n`).join('');
-fs.writeFileSync(path.join(out, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n${longCache}${imgCache}/x-list.txt\n  Access-Control-Allow-Origin: *\n`);
+fs.writeFileSync(path.join(out, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n${longCache}${imgCache}`);
 console.log(`Built ${urls.length} pages into ${out} (affiliate tag: ${cfg.amazonTag})`);

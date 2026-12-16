@@ -2615,7 +2615,10 @@
    "Smoky",
    "Lavender"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Zimaya Night Shadow",
@@ -2624,7 +2627,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/zimaya-night-shadow-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Regent Leather",
@@ -9879,7 +9883,10 @@
    "Powdery",
    "Sweet"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: French Avenue Amber Empire",
@@ -9888,7 +9895,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-amber-empire-extrait-de-parfum-for-men"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Back To Black",
@@ -11695,7 +11703,12 @@
    "Green",
    "Citrus"
   ],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Zimaya Hawwa Red",
@@ -11707,7 +11720,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/zimaya-hawwa-red-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Aventus Absolu",
@@ -13366,7 +13380,10 @@
    "Amber",
    "Fruity"
   ],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: French Avenue Pinnace",
@@ -13378,7 +13395,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-pinnace-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Hacivat",
@@ -16025,7 +16043,7 @@
   "year": 2023,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "85 ml",
   "tier": "Not rated",
   "top": [
    "Black Pepper",
@@ -18874,7 +18892,10 @@
    "Violet",
    "Citrus"
   ],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Kayali Fragrances Eden Sparkling Lychee 39 Eau de Parfum",
@@ -18883,7 +18904,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/kayali-eden-sparkling-lychee-39-edp-for-women"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Khair Fusion",
@@ -19673,9 +19695,9 @@
   "brand": "Swiss Arabian",
   "role": "alternative",
   "year": 2016,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "75 ml",
   "tier": "Not rated",
   "top": [
    "Saffron"
@@ -19712,7 +19734,11 @@
   },
   "longevity": "8+ hours",
   "perfSource": "FragranceX",
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/swiss-arabian-shaghaf-oud-unisex-eau-de-parfum-75ml"
+  }
  },
  {
   "name": "Velvet Tonka",
@@ -21159,7 +21185,10 @@
    "Alcohol",
    "Warm Spicy"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: French Avenue Royal Blend Sequoia",
@@ -21168,7 +21197,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-royal-blend-sequoia-extrait-de-parfum"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Bottled Absolu",
@@ -21315,7 +21345,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Ginger",
@@ -22543,7 +22573,12 @@
    "Green",
    "Floral"
   ],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: French Avenue Essence de Blanc",
@@ -22555,7 +22590,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/french-avenue-essence-de-blanc-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "#Imagine",
@@ -23414,7 +23450,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
   "tier": "Not rated",
@@ -24042,9 +24078,9 @@
   "brand": "Armaf",
   "role": "alternative",
   "year": 2026,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pineapple",
@@ -24088,7 +24124,11 @@
    "title": "The Dark Flanker",
    "text": "Armaf describes it as a darker, richer take on Club de Nuit Intense, launched July 2026, with pineapple over oakmoss, plum, amber and tonka. Rated 4.27 out of 5 on Fragrantica across 457 votes."
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/armaf-club-de-nuit-intense-overdose-extrait-de-parfum-100ml"
+  }
  },
  {
   "name": "Club de Nuit Intenso Fuego",
@@ -25152,9 +25192,9 @@
   "brand": "Velixir",
   "role": "alternative",
   "year": 2026,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Mandarin",
@@ -25181,6 +25221,10 @@
   "source": {
    "name": "Fragrantica: Velixir Persephone",
    "url": "https://www.fragrantica.com/"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-persephone-eau-de-parfum-100ml"
   }
  },
  {
@@ -27100,7 +27144,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 2026,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
   "tier": "Not rated",
@@ -28103,8 +28147,17 @@
    "Gourmand"
   ],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "factsSource": {
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/dior-miss-dior-parfum"
+  },
+  "flat": [
+   "Mandarin",
+   "Jasmine",
+   "Amber wood"
+  ],
+  "source": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/dior-miss-dior-parfum"
   }
@@ -28732,12 +28785,16 @@
   "accords": [
    "Fresh"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed in a line-up of the Armaf Odyssey range supplied to Dupes Base.",
   "source": {
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Odyssey Aoud",
@@ -31925,7 +31982,10 @@
    "Powdery",
    "Rose"
   ],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Viktor&Rolf Flowerbomb Pretty Peony",
@@ -31936,7 +31996,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-and-rolf-flowerbomb-pretty-peony-edp-for-women"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Stronger With You Spices",
@@ -34607,9 +34668,9 @@
   "brand": "Afnan",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Nutmeg",
@@ -34639,6 +34700,10 @@
   "source": {
    "name": "Chaos Fragrances: Afnan Perfumes 9pm Elixir",
    "url": "https://www.chaosfragrances.com/products/9pm-elixir"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/afnan-9pm-elixir-extrait-de-parfum-100ml"
   }
  },
  {
@@ -34762,9 +34827,9 @@
   "brand": "Velixir",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Citrus",
@@ -34786,6 +34851,10 @@
   "source": {
    "name": "Chaos Fragrances: Velixir Ares",
    "url": "https://www.chaosfragrances.com/products/velixir-ares"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-ares-eau-de-parfum-100ml"
   }
  },
  {
@@ -34943,7 +35012,10 @@
    "Tonka bean"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armani Code EDP (2024)",
@@ -34955,7 +35027,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-edp-for-women"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Harmony Code Intense",
@@ -35178,7 +35251,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Calabrian Bergamot",
@@ -35201,6 +35274,10 @@
   "source": {
    "name": "Chaos Fragrances: Afnan Modest Une EDP",
    "url": "https://www.chaosfragrances.com/products/afnan-modest-une-edp"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/afnan-modest-pour-homme-une-eau-de-parfum-100ml"
   }
  },
  {
@@ -35899,7 +35976,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -36011,9 +36088,9 @@
   "brand": "Velixir",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Blood Orange",
@@ -36035,6 +36112,10 @@
   "source": {
    "name": "Chaos Fragrances: Velixir Asteria",
    "url": "https://www.chaosfragrances.com/products/velixir-asteria"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-asteria-eau-de-parfum-100ml"
   }
  },
  {
@@ -36042,7 +36123,7 @@
   "brand": "Khadlaj",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -36260,9 +36341,9 @@
   "brand": "Zimaya",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Citron",
@@ -36286,7 +36367,11 @@
    "url": "https://www.chaosfragrances.com/products/mazaaj-infused-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6.5–8 hours"
+  "longevity": "6.5–8 hours",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/zimaya-mazaaj-infused-100ml-edp"
+  }
  },
  {
   "name": "Reality",
@@ -38079,7 +38164,10 @@
    "Tobacco"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armani Code EDT",
@@ -38091,7 +38179,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-edp-for-women"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "LR Password",
@@ -39530,9 +39619,9 @@
   "brand": "Afnan",
   "role": "alternative",
   "year": 2022,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Mint",
@@ -39567,7 +39656,11 @@
    "name": "Parfumo: 9am Dive by Afnan Perfumes",
    "url": ""
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/afnan-9am-dive-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "Chroma",
@@ -39968,7 +40061,12 @@
    "Sandalwood"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Tumi 19 Degree",
@@ -39977,7 +40075,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "L'Homme Ideal Parfum",
@@ -40444,7 +40543,10 @@
    "Cedar"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Tom Ford Noir Extreme Parfum",
@@ -40456,7 +40558,8 @@
   },
   "longevity": "8–10 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Strong"
+  "projection": "Strong",
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Eros Parfum",
@@ -40788,7 +40891,10 @@
    "Musk"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Montblanc Extreme Leather",
@@ -40799,7 +40905,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/mont-blanc-extreme-leather-edp-for-men"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "La Nuit de L'Homme EDP (2026)",
@@ -41193,7 +41300,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Ginger",
@@ -41218,7 +41325,11 @@
    "url": "https://www.chaosfragrances.com/products/marwa-extrait-extrait-de-parfum"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "9–10.5 hours"
+  "longevity": "9–10.5 hours",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-marwa-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "L'Homme",
@@ -43496,7 +43607,10 @@
    "Vetyver"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: La Nuit de L'homme Yves Saint Laurent Le Parfum EDP",
@@ -43505,7 +43619,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-la-nuit-de-lhomme-le-parfum"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Brit",
@@ -54250,7 +54365,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Orange Blossom",
@@ -54274,6 +54389,10 @@
   "source": {
    "name": "Chaos Fragrances: Bujairami Legacy",
    "url": "https://www.chaosfragrances.com/products/bujairami-legacy-extrait"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/bujairami-legacy-extrait-de-parfum-100ml"
   }
  },
  {
@@ -55836,7 +55955,12 @@
    "Vanilla"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Zimaya Al Barari Shore",
@@ -55845,7 +55969,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Spicebomb Night Vision",
@@ -56070,9 +56195,9 @@
   "brand": "Velixir",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Vanilla"
@@ -56090,6 +56215,10 @@
   "source": {
    "name": "Chaos Fragrances: Velixir Paladin",
    "url": "https://www.chaosfragrances.com/products/velixir-paladin"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-paladin-eau-de-parfum-100ml"
   }
  },
  {
@@ -56313,7 +56442,7 @@
   "year": 2015,
   "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Apple",
@@ -56349,7 +56478,11 @@
   "longevity": "4–6 hours",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "One Billion",
@@ -56870,7 +57003,12 @@
    "Ambergris"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Afnan Supremacy Collector's Edition EDP",
@@ -56879,7 +57017,8 @@
   "factsSource": {
    "name": "Afnan official store",
    "url": "https://afnan.com/products/supremacy-collectors-edition"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Nitro Intense",
@@ -57011,7 +57150,7 @@
   "year": 2025,
   "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Blackcurrant",
@@ -57039,6 +57178,10 @@
   "source": {
    "name": "Chaos Fragrances: Mykonos Inferno",
    "url": "https://www.chaosfragrances.com/products/inferno"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/mykonos-inferno-edp-100ml"
   }
  },
  {
@@ -58113,9 +58256,9 @@
   "brand": "Mykonos",
   "role": "alternative",
   "year": 2026,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -58138,6 +58281,10 @@
   "source": {
    "name": "Chaos Fragrances: Mykonos Conquer",
    "url": "https://www.chaosfragrances.com/products/conquer"
+  },
+  "factsSource": {
+   "name": "Emirates Oud",
+   "url": "https://emiratesoud.co.uk/products/conquer-mykonos"
   }
  },
  {
@@ -58641,9 +58788,9 @@
   "brand": "Mykonos",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Mandarin Orange",
@@ -58663,12 +58810,20 @@
    "Vetiver"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Mykonos California Signature",
    "url": "https://www.chaosfragrances.com/products/mykonos-california-signature"
-  }
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/mykonos-california-signature-extrait-de-parfum-100ml"
+  },
+  "seasonSource": "Emirates Oud"
  },
  {
   "name": "Aromatic King's Parfum Intense",
@@ -60454,7 +60609,10 @@
    "Benzoin"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Lattafa Teriaq Intense EDP",
@@ -60463,7 +60621,8 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/teriaq-intense"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "The Lion's Club Majestueux",
@@ -60492,7 +60651,10 @@
    "Cedar"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: The Lion's Club Majestueux",
@@ -60503,7 +60665,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-the-lions-club-majestueux-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Fahad Gaze",
@@ -60650,7 +60813,7 @@
   "year": 2025,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Cinnamon",
@@ -60673,6 +60836,10 @@
   "source": {
    "name": "Chaos Fragrances: Velixir Orion",
    "url": "https://www.chaosfragrances.com/products/velixir-orion"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-orion-eau-de-parfum-100ml"
   }
  },
  {
@@ -61546,7 +61713,7 @@
   "year": 2026,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -61571,6 +61738,10 @@
   "source": {
    "name": "Fragrantica: Maison Asrar Belgravia",
    "url": "https://www.fragrantica.com/designers/Maison-Asrar.html"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-belgravia-eau-de-parfum-100ml"
   }
  },
  {
@@ -61715,7 +61886,7 @@
   "year": 2026,
   "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Ginger",
@@ -62404,7 +62575,10 @@
    "Vetiver"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Byredo Desert Dawn",
@@ -62415,7 +62589,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/byredo-desert-dawn-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Elevator Music",
@@ -65260,7 +65435,10 @@
    "Resin"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Parfums de Marly Byerley",
@@ -65269,7 +65447,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/parfums-de-marly-byerley-edp"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Carios",
@@ -65579,7 +65758,10 @@
    "Patchouli"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Parfums de Marly Eragon",
@@ -65588,7 +65770,8 @@
   "factsSource": {
    "name": "Parfums de Marly official store",
    "url": "https://parfums-de-marly.com/products/eragon"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Ispazon",
@@ -66365,7 +66548,7 @@
   "year": 0,
   "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pink Pepper",
@@ -66387,6 +66570,10 @@
   "source": {
    "name": "Chaos Fragrances: Velixir Panacea",
    "url": "https://www.chaosfragrances.com/products/velixir-panacea"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/velixir-panacea-extrait-de-parfum-100ml"
   }
  },
  {
@@ -67388,7 +67575,7 @@
   "year": 2026,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Black Pepper",
@@ -67406,7 +67593,12 @@
    "Tonka Bean"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Khadlaj Perfumes Onyx Silver",
@@ -67415,7 +67607,8 @@
   "factsSource": {
    "name": "Khadlaj official store",
    "url": "https://khadlaj-perfumes.com/products/khadlaj-onyx-silver-100-ml-eau-de-parfum-for-men-and-women-online-dubai-uae"
-  }
+  },
+  "seasonSource": "FragranceHub"
  },
  {
   "name": "Duchess",
@@ -71261,7 +71454,10 @@
    "Tobacco"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armani Code EDP",
@@ -71273,7 +71469,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-edp-for-women"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "L'interdit Rouge",
@@ -83662,18 +83859,32 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/zimaya-mazaaj-rhythm-edp"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
   },
   "longevity": "6–8 hours",
-  "perfSource": "MyPerfumeShop"
+  "perfSource": "MyPerfumeShop",
+  "flat": [
+   "Bergamot",
+   "Grapefruit",
+   "Green apple",
+   "Ginger",
+   "Amber",
+   "Musk"
+  ],
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Ateeq",
@@ -83841,7 +84052,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -83858,7 +84072,8 @@
    "url": ""
   },
   "longevity": "8–10 hours",
-  "perfSource": "MyPerfumeShop"
+  "perfSource": "MyPerfumeShop",
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Lamasat Oud",
@@ -84316,15 +84531,20 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/zimaya-sharaf-blend-extrait-de-parfum"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Cognac",
+   "Cinnamon",
+   "Creamy vanilla"
+  ]
  },
  {
   "name": "Historic Sahara",
@@ -84621,10 +84841,10 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/al-haramain-amber-oud-carbon-edition-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "FragranceX",
@@ -84632,7 +84852,13 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/al-haramain-amber-oud-carbon-edition-edp"
-  }
+  },
+  "flat": [
+   "Lavender",
+   "Bergamot",
+   "Rosemary",
+   "Woody amber"
+  ]
  },
  {
   "name": "Adonis Icarus",
@@ -86653,16 +86879,23 @@
    "Aldehydic"
   ],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/chanel-no5-parfum-for-women"
   },
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceX",
    "url": ""
-  }
+  },
+  "flat": [
+   "Aldehydes",
+   "Jasmine",
+   "Rose",
+   "Vanilla",
+   "Musk"
+  ]
  },
  {
   "name": "Allusion Eau Sport Extreme",
@@ -90030,7 +90263,12 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -90039,7 +90277,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/mfk-baccarat-rouge-540-extrait-de-parfum"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Qaed Al Fursan",
@@ -90300,7 +90539,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -91153,17 +91392,23 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/tom-ford-oud-minerale-edp"
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceX",
    "url": ""
-  }
+  },
+  "flat": [
+   "Marine salt",
+   "Oud",
+   "Cypriol",
+   "Smoky resin"
+  ]
  },
  {
   "name": "Bright Peach",
@@ -94215,15 +94460,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/zimaya-musk-is-great-extrait-de-parfum"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Bergamot",
+   "Mandarin",
+   "Musk",
+   "Sandalwood"
+  ]
  },
  {
   "name": "Apollonia",
@@ -96011,15 +96262,20 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/maison-alhambra-niche-royal-rouge"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/giorgio-armani-prive-rouge-malachite-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-prive-rouge-malachite-edp"
-  }
+  },
+  "flat": [
+   "Tuberose",
+   "Ylang-ylang",
+   "Benzoin"
+  ]
  },
  {
   "name": "Niche Royal Rouge",
@@ -97058,10 +97314,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/maison-alhambra-your-touch-for-women"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/giorgio-armani-because-its-you-edp-for-women"
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
@@ -97069,7 +97325,14 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-because-its-you-edp-for-women"
-  }
+  },
+  "flat": [
+   "Raspberry",
+   "Neroli",
+   "Rose",
+   "Vanilla",
+   "Musk"
+  ]
  },
  {
   "name": "Your Touch for Women",
@@ -98143,7 +98406,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -98236,15 +98499,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-jouri"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/carolina-herrera-la-bomba-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-la-bomba-edp"
-  }
+  },
+  "flat": [
+   "Pitahaya",
+   "Red peony",
+   "Frangipani",
+   "Vanilla",
+   "Patchouli"
+  ]
  },
  {
   "name": "Jouri",
@@ -98876,7 +99146,10 @@
    "Patchouli"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Lattafa USA official store",
@@ -98885,7 +99158,8 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/liam-blue-shine"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Mazaaji",
@@ -99097,10 +99371,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-sheikh-al-shuyukh-final-edition"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/lattafa-sheikh-al-shuyukh-final-edition-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
@@ -99108,7 +99382,15 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/lattafa-sheikh-al-shuyukh-final-edition-edp"
-  }
+  },
+  "flat": [
+   "Lemongrass",
+   "Sage",
+   "Lavender",
+   "Leather",
+   "Cedar",
+   "Musk"
+  ]
  },
  {
   "name": "Polaris",
@@ -99157,7 +99439,10 @@
    "Woodsy Notes"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Lattafa USA official store",
@@ -99166,7 +99451,8 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/tamima"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Pour Homme",
@@ -99268,17 +99554,23 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-club-de-nuit-precieux-i"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/armaf-club-de-nuit-precieux-i-extrait-de-parfum"
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-club-de-nuit-precieux-i-extrait-de-parfum"
-  }
+  },
+  "flat": [
+   "Pineapple",
+   "Caramel",
+   "Bergamot",
+   "Pink pepper"
+  ]
  },
  {
   "name": "Club de Nuit Iconic Extrait de Parfum",
@@ -99287,7 +99579,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "105 ml",
   "tier": "Not rated",
   "top": [
    "Grapefruit",
@@ -99532,10 +99824,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-odyssey-aqua-edition"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/armaf-odyssey-aqua-edition-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
@@ -99543,7 +99835,13 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-odyssey-aqua-edition-edp"
-  }
+  },
+  "flat": [
+   "Orange",
+   "Grapefruit",
+   "Mint",
+   "Ambroxan"
+  ]
  },
  {
   "name": "Miss Armaf Chic",
@@ -100143,10 +100441,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-odyssey-tyrant-sspecial-edition"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/armaf-odyssey-tyrant-special-edition-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
@@ -100154,7 +100452,13 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-odyssey-tyrant-special-edition-edp"
-  }
+  },
+  "flat": [
+   "Grapefruit",
+   "Citrus",
+   "Pepper",
+   "Cedarwood"
+  ]
  },
  {
   "name": "Enclave",
@@ -100169,7 +100473,12 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Dupe Archive brand dupe list",
@@ -100178,7 +100487,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "De La Marque Brune",
@@ -101124,15 +101434,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/french-avenue-jasmere"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/marc-antoine-barrois-tilia-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/marc-antoine-barrois-tilia-edp"
-  }
+  },
+  "flat": [
+   "Linden blossom",
+   "Jasmine sambac",
+   "Broom",
+   "Heliotrope",
+   "Vetiver"
+  ]
  },
  {
   "name": "Jasmere",
@@ -101182,15 +101499,23 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/aromatix-x-french-avenue-carnal-desire"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/maison-crivelli-cuir-infrarouge-extrait-de-parfum"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-crivelli-cuir-infrarouge-extrait-de-parfum"
-  }
+  },
+  "flat": [
+   "Bergamot",
+   "Cinnamon",
+   "Raspberry",
+   "Cedarwood",
+   "Orris",
+   "Osmanthus"
+  ]
  },
  {
   "name": "Carnal Desire",
@@ -101323,16 +101648,25 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "season": [
+   "Fall",
+   "Winter"
+  ],
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/french-avenue-x-xandal"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/lorenzo-pazzaglia-van-py-rhum-extrait-de-parfum"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/lorenzo-pazzaglia-van-py-rhum-extrait-de-parfum"
-  }
+  },
+  "flat": [
+   "Rum",
+   "Vanilla",
+   "Patchouli"
+  ],
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "X Xandal",
@@ -102559,7 +102893,7 @@
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -103208,16 +103542,29 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "season": [
+   "Spring",
+   "Summer"
+  ],
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/al-haramain-l-aventure-femme"
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/al-haramain-laventure-femme-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/al-haramain-laventure-femme-edp"
-  }
+  },
+  "flat": [
+   "Elemi",
+   "Lemon",
+   "Bergamot",
+   "Jasmine",
+   "Lily-of-the-valley",
+   "Patchouli",
+   "Amber"
+  ],
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Torino24",
@@ -104872,7 +105219,12 @@
    "Musk"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragIndex.",
   "source": {
    "name": "FragIndex",
@@ -104881,7 +105233,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Splendid Vanille",
@@ -106462,7 +106815,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "20 / 100 ml",
   "tier": "Not rated",
@@ -106986,19 +107339,37 @@
   "brand": "Rasasi",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Bergamot",
+   "Lemon",
+   "& Cinnamon"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Cardamom",
+   "& Plum"
+  ],
+  "base": [
+   "Patchouli",
+   "Grey Amber",
+   "Dift Wood",
+   "& Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
   }
  },
  {
@@ -108821,15 +109192,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/goldfield-and-banks-pacific-rock-moss-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/goldfield-and-banks-pacific-rock-moss-edp"
-  }
+  },
+  "flat": [
+   "Lemon",
+   "Sage",
+   "Coastal moss",
+   "Cedar"
+  ]
  },
  {
   "name": "Bohemian Lime",
@@ -108850,10 +109227,10 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/goldfield-and-banks-bohemian-lime-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "FragranceX",
@@ -108862,7 +109239,14 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/goldfield-and-banks-bohemian-lime-edp"
-  }
+  },
+  "flat": [
+   "Finger lime",
+   "Coriander",
+   "Vetiver",
+   "Cedarwood",
+   "Sandalwood"
+  ]
  },
  {
   "name": "Her Elixir",
@@ -109075,19 +109459,38 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "🍊 Grapefruit",
+   "🌶️ Ginger",
+   "🍋 Bergamot"
+  ],
+  "heart": [
+   "🌹 Rose",
+   "🌸 Jasmine",
+   "🌱 Orris"
+  ],
+  "base": [
+   "🌾 Vetiver",
+   "🧂 Ambergris",
+   "🪵 Sandalwood",
+   "🍮 Tonka",
+   "🌟 Musk",
+   "🌿 Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-majesty-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-majesty-eau-de-parfum-100ml"
   }
  },
  {
@@ -109095,19 +109498,35 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Ginger",
+   "Pear",
+   "Bergamot"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Jasmine",
+   "Woody"
+  ],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Ambery"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/legacy-perfume-100ml-edp-royal-collection-by-maison-asrar"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/legacy-perfume-100ml-edp-royal-collection-by-maison-asrar"
   }
  },
  {
@@ -109115,19 +109534,37 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Magnolia",
+   "Jasmine",
+   "Calabrian Bergamot",
+   "Grapefruit",
+   "Ginger"
+  ],
+  "heart": [
+   "Orris Root",
+   "Herbal Notes"
+  ],
+  "base": [
+   "Cedarwood",
+   "Amber",
+   "Musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-regent-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-regent-eau-de-parfum-100ml"
   }
  },
  {
@@ -109300,19 +109737,35 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange",
+   "Green Lemon",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Basil",
+   "Coriander",
+   "White Tea Leaves"
+  ],
+  "base": [
+   "Musk",
+   "Moss",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-vision-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-vision-eau-de-parfum-100ml"
   }
  },
  {
@@ -109340,19 +109793,33 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin",
+   "Orange",
+   "Bergamot"
+  ],
+  "heart": [
+   "Grapefruit",
+   "Ginger"
+  ],
+  "base": [
+   "Lily of the Valley",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-dxb-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-dxb-eau-de-parfum-100ml"
   }
  },
  {
@@ -109369,10 +109836,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-le-parfum"
   },
   "longevity": "8–10 hours",
   "perfSource": "MyPerfumeShop",
@@ -109380,7 +109847,12 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-le-parfum"
-  }
+  },
+  "flat": [
+   "Black pepper",
+   "Orange blossom",
+   "Bourbon vanilla"
+  ]
  },
  {
   "name": "Ray",
@@ -109416,15 +109888,23 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/maison-asrar-vanilla-seduction-edp-for-women"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-asrar-vanilla-seduction-edp-for-women"
-  }
+  },
+  "flat": [
+   "Plum",
+   "Jasmine",
+   "Vanilla",
+   "Caramel",
+   "Tonka",
+   "Amber"
+  ]
  },
  {
   "name": "Khayyal",
@@ -109451,19 +109931,40 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Bergamot",
+   "Saffron",
+   "Pink Grapefruit",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Myrrh",
+   "Frankincense",
+   "Rose",
+   "Atlas Cedar",
+   "Lily of the Valley"
+  ],
+  "base": [
+   "Patchouli",
+   "Vanilla",
+   "Moss",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-ameer-eau-de-parfum-100ml"
+  },
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-ameer-eau-de-parfum-100ml"
   }
  },
  {
@@ -109594,19 +110095,31 @@
   "brand": "Maison Asrar",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Aromatic",
+   "Citrus",
+   "Spicy"
+  ],
+  "heart": [
+   "Floral",
+   "Powdery",
+   "Woody"
+  ],
+  "base": [
+   "Moss",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/maison-asrar-librae-edp-100ml"
   },
   "factsSource": {
    "name": "Maison Asrar official store",
@@ -109697,13 +110210,28 @@
   "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Saffron",
+   "Nutmeg"
+  ],
+  "heart": [
+   "Iris",
+   "Vetiver",
+   "Ciste",
+   "Labdanum",
+   "Fig Fruit"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka",
+   "Patchouli",
+   "Leather"
+  ],
   "accords": [
    "Amber"
   ],
@@ -109711,13 +110239,17 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-al-noor-eau-de-parfum-100ml"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-al-noor-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "Aristo",
@@ -109910,13 +110442,42 @@
   "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Frankincense",
+   "Elemi",
+   "Cardamom",
+   "Lemon",
+   "Sichuan Pepper",
+   "Bergamot"
+  ],
+  "heart": [
+   "Patchouli",
+   "Anise",
+   "Coriander",
+   "Cumin",
+   "Orange Blossom",
+   "Saffron",
+   "Geranium",
+   "Wormwood",
+   "Rose"
+  ],
+  "base": [
+   "Frankincense",
+   "Vanilla",
+   "Benzoin",
+   "Amber",
+   "Oud",
+   "Opoponax",
+   "Birch",
+   "Ambergris",
+   "Maltol",
+   "Labdanum",
+   "Musk"
+  ],
   "accords": [
    "Amber"
   ],
@@ -109924,50 +110485,82 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-ramad-oriental-eau-de-parfum-100ml"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-ramad-oriental-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "Safa",
   "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red berries",
+   "Litchi",
+   "Hazelnut"
+  ],
+  "heart": [
+   "Cypriol",
+   "Magnolia",
+   "Rose"
+  ],
+  "base": [
+   "Ambergris",
+   "Vanilla",
+   "Gourmand notes"
+  ],
   "accords": [
    "Amber",
    "Floral"
   ],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-safa-eau-de-parfum-100ml"
   },
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestige-safa-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "Uhud",
   "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Fruits",
+   "Rose",
+   "Caramel"
+  ],
+  "heart": [
+   "Tonka",
+   "Honey",
+   "Raspberry"
+  ],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Ambery"
+  ],
   "accords": [
    "Woody",
    "Amber"
@@ -109976,15 +110569,19 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by FragranceHub.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestge-uhud-eau-de-parfum-100ml"
   },
   "longevity": "6–8 hours",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/arabiyat-prestge-uhud-eau-de-parfum-100ml"
+  }
  },
  {
   "name": "Hypnotic Oud",
@@ -110917,16 +111514,27 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "season": [
+   "Fall",
+   "Winter"
+  ],
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/french-avenue-zenith-tobacco-edp"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Mandarin",
+   "Chocolate",
+   "Patchouli",
+   "Honey",
+   "Caramel vanilla"
+  ],
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Vanilla Diorama",
@@ -110942,17 +111550,24 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/dior-vanilla-diorama-edp"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
   },
   "longevity": "6–8 hours",
-  "perfSource": "MyPerfumeShop"
+  "perfSource": "MyPerfumeShop",
+  "flat": [
+   "Orange",
+   "Rum",
+   "Cacao",
+   "Bourbon vanilla",
+   "Patchouli"
+  ]
  },
  {
   "name": "Zenith Vanilla",
@@ -111197,7 +111812,12 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -111217,7 +111837,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Lust in Paradise",
@@ -111466,17 +112087,23 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/french-avenue-obsidian-extrait-parfum"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "flat": [
+   "Grapefruit",
+   "Bergamot",
+   "Aldehydes",
+   "Warm spice"
+  ]
  },
  {
   "name": "Ravine Ice",
@@ -111590,15 +112217,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rayhaan-tiger-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rayhaan-tiger-edp"
-  }
+  },
+  "flat": [
+   "Spice",
+   "Florals",
+   "Patchouli",
+   "Frankincense",
+   "Amber"
+  ]
  },
  {
   "name": "Italia",
@@ -111614,15 +112248,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rayhaan-italia-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rayhaan-italia-edp"
-  }
+  },
+  "flat": [
+   "Bergamot",
+   "Lemon",
+   "Lavender",
+   "Honey",
+   "White florals"
+  ]
  },
  {
   "name": "Bleu de Chanel L'Exclusif",
@@ -111638,15 +112279,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/chanel-bleu-de-chanel-lexclusif-parfum-for-men"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/chanel-bleu-de-chanel-lexclusif-parfum-for-men"
-  }
+  },
+  "flat": [
+   "Cistus labdanum",
+   "Amber",
+   "Leather",
+   "Woody resins"
+  ]
  },
  {
   "name": "Nocturno Elixir",
@@ -111834,17 +112481,24 @@
   "season": [
    "Summer"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/lorenzo-pazzaglia-summer-hammer-extrait-de-parfum"
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/lorenzo-pazzaglia-summer-hammer-extrait-de-parfum"
-  }
+  },
+  "flat": [
+   "Mango",
+   "Pineapple",
+   "Coconut",
+   "White rum",
+   "Bergamot"
+  ]
  },
  {
   "name": "Tropical Vibe",
@@ -111859,7 +112513,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -111878,7 +112535,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Nava Sol",
@@ -111894,15 +112552,20 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rayhaan-nava-sol-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rayhaan-nava-sol-edp"
-  }
+  },
+  "flat": [
+   "Sapodilla",
+   "Ambrette",
+   "Magnolia"
+  ]
  },
  {
   "name": "Back to Black",
@@ -111984,15 +112647,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rayhaan-azul-edp"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Lemon",
+   "Bergamot",
+   "Grapefruit blossom",
+   "Sandalwood",
+   "Calone"
+  ]
  },
  {
   "name": "Cordova",
@@ -112119,15 +112789,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/lattafa-fakhar-gold-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/lattafa-fakhar-gold-edp"
-  }
+  },
+  "flat": [
+   "Grapefruit",
+   "Pink pepper",
+   "Cardamom",
+   "Amber"
+  ]
  },
  {
   "name": "Bade'e Al Oud Noble Blush",
@@ -112391,15 +113067,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rave-now-pink-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rave-now-pink-edp"
-  }
+  },
+  "flat": [
+   "Pineapple",
+   "Bergamot",
+   "Apple",
+   "Black currant",
+   "Woody musk"
+  ]
  },
  {
   "name": "Rave Now Women",
@@ -112415,15 +113098,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/rave-now-pink-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/rave-now-pink-edp"
-  }
+  },
+  "flat": [
+   "Pineapple",
+   "Bergamot",
+   "Apple",
+   "Black currant",
+   "Woody musk"
+  ]
  },
  {
   "name": "Mayar Natural Intense",
@@ -112709,10 +113399,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/lattafa-rouat-al-musk-edp"
   },
   "factsSource": {
    "name": "FragranceNet",
@@ -112720,7 +113410,14 @@
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Moderate"
+  "projection": "Moderate",
+  "flat": [
+   "Orange blossom",
+   "Mandarin",
+   "Leather",
+   "Musk",
+   "Amber"
+  ]
  },
  {
   "name": "Ser Al Khulood",
@@ -114166,7 +114863,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -114182,7 +114882,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Fig",
@@ -116386,7 +117087,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "105 ml",
   "tier": "Not rated",
   "top": [
    "Grapefruit",
@@ -117395,7 +118096,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -117411,7 +118115,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Royal Aoud",
@@ -122152,7 +122857,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -122174,7 +122882,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "South of Fifth",
@@ -124377,7 +125086,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -124399,7 +125111,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "O'clock",
@@ -124754,15 +125467,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/ahmed-al-maghribi-bin-shaikh-edp"
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/ahmed-al-maghribi-bin-shaikh-edp"
-  }
+  },
+  "flat": [
+   "Saffron",
+   "Rose",
+   "Jasmine",
+   "Agarwood",
+   "Amber"
+  ]
  },
  {
   "name": "Niswah",
@@ -126511,17 +127231,24 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/al-haramain-laventure-rose-edp"
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/al-haramain-laventure-rose-edp"
-  }
+  },
+  "flat": [
+   "Rose",
+   "Red berries",
+   "Jasmine",
+   "Amber",
+   "Musk"
+  ]
  },
  {
   "name": "L'Aventure Gold",
@@ -126614,7 +127341,12 @@
    "Sandalwood"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes taken from the description on MyPerfumeShop.",
   "source": {
    "name": "MyPerfumeShop",
@@ -126625,7 +127357,8 @@
    "url": ""
   },
   "longevity": "6–8 hours",
-  "perfSource": "MyPerfumeShop"
+  "perfSource": "MyPerfumeShop",
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Manege Blanche",
@@ -126863,15 +127596,23 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/al-haramain-laventure-iris-extrait-de-parfum"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Lemon",
+   "Bergamot",
+   "Cardamom",
+   "Iris",
+   "Lavender",
+   "Patchouli"
+  ]
  },
  {
   "name": "Sheikh",
@@ -127480,15 +128221,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by MyPerfumeShop.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/zimaya-fatima-velvet-love-extrait-de-parfum"
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "flat": [
+   "Passionfruit",
+   "Aquatic notes",
+   "Rose",
+   "Sandalwood"
+  ]
  },
  {
   "name": "Grandeur",
@@ -127788,7 +128535,10 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
    "name": "FragranceNet",
@@ -127804,7 +128554,8 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "Molecule 02",
@@ -129785,7 +130536,10 @@
    "Refinement"
   ],
   "accords": [],
-  "season": [],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Khadlaj official store",
@@ -129794,7 +130548,8 @@
   "factsSource": {
    "name": "Khadlaj official store",
    "url": "https://khadlaj-perfumes.com/products/khadlaj-fursan-white-100-ml-edp-spray-perfume-for-women-best-price-in-dubai-uae"
-  }
+  },
+  "seasonSource": "MyPerfumeShop"
  },
  {
   "name": "La Fede Intoxicate",
@@ -133977,9 +134732,9 @@
   "brand": "Mykonos",
   "role": "alternative",
   "year": 2025,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Lemon",
@@ -134006,7 +134761,11 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8.5–10 hours"
+  "longevity": "8.5–10 hours",
+  "factsSource": {
+   "name": "FragranceHub",
+   "url": "https://www.fragrancehub.co.uk/products/mykonos-inception-extrait-de-parfum-50ml-copy"
+  }
  },
  {
   "name": "Imaginary",
