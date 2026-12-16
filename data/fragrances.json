@@ -67013,5 +67013,6387 @@
       "name": "Chaos Fragrances: Armaf Tag Her Donna Colorata EDP",
       "url": "https://www.chaosfragrances.com/products/armaf-tag-her-donna-colorata-edp"
     }
+  },
+  {
+    "name": "Jeanne",
+    "brand": "Lanvin",
+    "role": "original",
+    "year": 2008,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackberry",
+      "Pear",
+      "Lemon"
+    ],
+    "heart": [
+      "Raspberry",
+      "Peony",
+      "Rose",
+      "Freesia"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Jeanne Lanvin EDP",
+      "url": "https://www.chaosfragrances.com/products/jeanne-lanvin-edp"
+    }
+  },
+  {
+    "name": "Sweet",
+    "brand": "Lolita Lempicka",
+    "role": "original",
+    "year": 2014,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sour Cherry",
+      "Sugar"
+    ],
+    "heart": [
+      "Cacao",
+      "Iris",
+      "Angelica"
+    ],
+    "base": [
+      "Musk",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lolita Lempicka Sweet EDP",
+      "url": "https://www.chaosfragrances.com/products/lolita-lempicka-sweet-edp"
+    }
+  },
+  {
+    "name": "Fresh Couture",
+    "brand": "Moschino",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Ylang-Ylang"
+    ],
+    "heart": [
+      "Peony",
+      "Raspberry",
+      "Osmanthus"
+    ],
+    "base": [
+      "Ambroxan",
+      "Woodsy Notes",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Moschino Fresh Couture EDT",
+      "url": "https://www.chaosfragrances.com/products/moschino-fresh-couture-edt"
+    }
+  },
+  {
+    "name": "Gold Rush",
+    "brand": "Paris Hilton",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Nectarine",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heart": [
+      "Orchid",
+      "Violet",
+      "Rose Petals"
+    ],
+    "base": [
+      "Praline",
+      "Vanilla",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Paris Hilton Gold Rush EDP",
+      "url": "https://www.chaosfragrances.com/products/paris-hilton-gold-rush-edp"
+    }
+  },
+  {
+    "name": "La Femme Intense",
+    "brand": "Prada",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Ylang-Ylang",
+      "Frangipani"
+    ],
+    "heart": [
+      "Tuberose",
+      "Jasmine Sambac",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Patchouli",
+      "Vanila",
+      "Iris",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Prada La Femme Intense EDP",
+      "url": "https://www.chaosfragrances.com/products/prada-la-femme-intense-edp"
+    }
+  },
+  {
+    "name": "Paradiso",
+    "brand": "Roberto Cavalli",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Citruses",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heart": [
+      "Jasmine"
+    ],
+    "base": [
+      "Cypress",
+      "Pine Tree",
+      "Laurels"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Roberto Cavalli Paradiso EDP",
+      "url": "https://www.chaosfragrances.com/products/roberto-cavalli-paradiso-edp"
+    }
+  },
+  {
+    "name": "Laguna",
+    "brand": "Salvador Dali",
+    "role": "original",
+    "year": 1991,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Mandarin Orange",
+      "Lime",
+      "Lemon Verbena",
+      "Lemon"
+    ],
+    "heart": [
+      "Cedar",
+      "Sandalwood",
+      "Jasmine",
+      "Cyclamen"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Vanilla",
+      "Coumarin",
+      "Sage",
+      "Musk",
+      "Labdanum"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Laguna EDT",
+      "url": "https://www.chaosfragrances.com/products/laguna-edt-2"
+    }
+  },
+  {
+    "name": "Born Lovely",
+    "brand": "Sarah Jessica Parker",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Peony",
+      "Cassis",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Freesia",
+      "Orange Blossom",
+      "Honeysuckle"
+    ],
+    "base": [
+      "Cedar",
+      "Patchouli",
+      "Caramel"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Born Lovely Sarah Jessica Parker EDP",
+      "url": "https://www.chaosfragrances.com/products/born-lovely-sarah-jessica-parker-edp"
+    }
+  },
+  {
+    "name": "Casamorati Dama Bianca",
+    "brand": "Xerjoff",
+    "role": "original",
+    "year": 2012,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Kumquat",
+      "Lime"
+    ],
+    "heart": [
+      "Violet",
+      "Italian Iris",
+      "Lilac",
+      "Egyptian Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Vanilla",
+      "Malt",
+      "White Musk",
+      "Ambrette (Musk Mallow)",
+      "Sandalwood",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Xerjoff Casamorati Dama Bianca EDP",
+      "url": "https://www.chaosfragrances.com/products/xerjoff-casamorati-dama-bianca-edp"
+    }
+  },
+  {
+    "name": "Casamorati Italica",
+    "brand": "Xerjoff",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Almond",
+      "Milk",
+      "Saffron"
+    ],
+    "heart": [
+      "Toffee",
+      "Bourbon Vanilla"
+    ],
+    "base": [
+      "Sandalwood",
+      "White Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Xerjoff Casamorati Italica EDP",
+      "url": "https://www.chaosfragrances.com/products/xerjoff-casamorati-italica-edp"
+    }
+  },
+  {
+    "name": "Cheap & Chic",
+    "brand": "Moschino",
+    "role": "original",
+    "year": 1995,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Yuzu",
+      "Bergamot",
+      "Petitgrain",
+      "Brazilian Rosewood"
+    ],
+    "heart": [
+      "Cyclamen",
+      "Water Lily",
+      "Rose",
+      "Violet",
+      "Peony",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Iris",
+      "Vetiver",
+      "Ambergris",
+      "Orchid",
+      "Sandalwood",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Cheap & Chic EDT",
+      "url": "https://www.chaosfragrances.com/products/cheap-chic-edt"
+    }
+  },
+  {
+    "name": "Wish",
+    "brand": "Chopard",
+    "role": "original",
+    "year": 1997,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Neroli",
+      "Osmanthus",
+      "Peach"
+    ],
+    "heart": [
+      "Freesia",
+      "Osmanthus",
+      "Peach",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Wish EDP",
+      "url": "https://www.chaosfragrances.com/products/wish-edp"
+    }
+  },
+  {
+    "name": "212 Heroes for Her",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "base": [
+      "Cedar",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: 212 Heroes EDP",
+      "url": "https://www.chaosfragrances.com/products/212-heroes-edp"
+    }
+  },
+  {
+    "name": "Very Good Girl Elixir",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Black Cherry",
+      "Bitter Almond"
+    ],
+    "heart": [
+      "Rose",
+      "Tuberose"
+    ],
+    "base": [
+      "Vanilla",
+      "Cocoa"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ch Very Good Girl Elixir EDP",
+      "url": "https://www.chaosfragrances.com/products/ch-very-good-girl-elixir-edp"
+    }
+  },
+  {
+    "name": "Chic for Women",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2004,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bulgarian Rose",
+      "Red Berries",
+      "Red Freesia"
+    ],
+    "heart": [
+      "Jasmine",
+      "Orange Blossom",
+      "Pimento",
+      "Indian Tuberose"
+    ],
+    "base": [
+      "Bourbon Vanilla",
+      "Sandalwood",
+      "Amber",
+      "Ambrette (Musk Mallow)"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Chic EDP",
+      "url": "https://www.chaosfragrances.com/products/chic-edp"
+    }
+  },
+  {
+    "name": "Dahlia Divin",
+    "brand": "Givenchy",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mirabelle",
+      "Citruses",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Jasmine Sambac",
+      "Peach",
+      "Orange Blossom",
+      "Rose",
+      "Black Currant",
+      "Apple",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Patchouli",
+      "Sandalwood",
+      "Vetiver",
+      "Vanilla",
+      "White Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Givenchy Dahlia Divin EDP",
+      "url": "https://www.chaosfragrances.com/products/givenchy-dahlia-divin-edp"
+    }
+  },
+  {
+    "name": "Irresistible Rose Velvet",
+    "brand": "Givenchy",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Black Currant"
+    ],
+    "heart": [
+      "Rose Water",
+      "Rose",
+      "Iris"
+    ],
+    "base": [
+      "Patchouli",
+      "Woodsy Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Irresistible Rose Velvet Givenchy EDP",
+      "url": "https://www.chaosfragrances.com/products/irresistible-rose-velvet-givenchy-edp"
+    }
+  },
+  {
+    "name": "Vanderbilt",
+    "brand": "Gloria Vanderbilt",
+    "role": "original",
+    "year": 1982,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Aldehydes",
+      "Orange Blossom",
+      "Pineapple",
+      "Lavender",
+      "Bergamot",
+      "Green Notes"
+    ],
+    "heart": [
+      "Carnation",
+      "Tuberose",
+      "Ylang-Ylang",
+      "Orris Root",
+      "Jasmine",
+      "Rose"
+    ],
+    "base": [
+      "Vanilla",
+      "Sandalwood",
+      "Cinnamon",
+      "Opoponax",
+      "Musk",
+      "Civet",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Vanderbilt EDT",
+      "url": "https://www.chaosfragrances.com/products/vanderbilt-edt"
+    }
+  },
+  {
+    "name": "Live",
+    "brand": "Jennifer Lopez",
+    "role": "original",
+    "year": 2005,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pineapple",
+      "Sicilian Lemon",
+      "Italian Orange"
+    ],
+    "heart": [
+      "Red Currant Blossom",
+      "Peony",
+      "Violet"
+    ],
+    "base": [
+      "Caramel",
+      "Sandalwood",
+      "Vanilla",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Live Jennifer Lopez EDP",
+      "url": "https://www.chaosfragrances.com/products/live-jennifer-lopez-edp"
+    }
+  },
+  {
+    "name": "Lipstick Fever",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Violet"
+    ],
+    "heart": [
+      "Iris",
+      "Patchouli"
+    ],
+    "base": [
+      "Cedar",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lipstick Fever EDP",
+      "url": "https://www.chaosfragrances.com/products/lipstick-fever-edp"
+    }
+  },
+  {
+    "name": "Musc Invisible",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Jasmine"
+    ],
+    "heart": [
+      "Cotton Flower"
+    ],
+    "base": [
+      "White Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Musc Invisible EDP",
+      "url": "https://www.chaosfragrances.com/products/musc-invisible-edp"
+    }
+  },
+  {
+    "name": "Hypnose",
+    "brand": "Lancôme",
+    "role": "original",
+    "year": 2005,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Passion Flower"
+    ],
+    "heart": [
+      "Jasmine",
+      "Gardenia"
+    ],
+    "base": [
+      "Vanille",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Hypnose EDP",
+      "url": "https://www.chaosfragrances.com/products/hypnose-edp"
+    }
+  },
+  {
+    "name": "Tresor Midnight Rose",
+    "brand": "Lancôme",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Rose"
+    ],
+    "heart": [
+      "Cassis",
+      "Pink Pepper",
+      "Peony",
+      "Jasmine"
+    ],
+    "base": [
+      "Vanille",
+      "Musk",
+      "Virginia Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tresor Midnight Rose EDP",
+      "url": "https://www.chaosfragrances.com/products/tresor-midnight-rose-edp"
+    }
+  },
+  {
+    "name": "Musc Nude",
+    "brand": "Narciso Rodriguez",
+    "role": "original",
+    "year": 2014,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Jasmine",
+      "Osmanthus"
+    ],
+    "heart": [
+      "Amber",
+      "Musk",
+      "Osmanthus"
+    ],
+    "base": [
+      "Vanilla",
+      "Vetiver",
+      "Woodsy notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Narciso Rodriguez Musc Nude EDP",
+      "url": "https://www.chaosfragrances.com/products/narciso-rodriguez-musc-nude-edp"
+    }
+  },
+  {
+    "name": "Onika",
+    "brand": "Nicki Minaj",
+    "role": "original",
+    "year": 2014,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Carambola (Star Fruit)",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Orchid",
+      "Water Lily",
+      "Osmanthus"
+    ],
+    "base": [
+      "Sugar Cane",
+      "White Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Nicki Minaj Onika EDP",
+      "url": "https://www.chaosfragrances.com/products/nicki-minaj-onika-edp"
+    }
+  },
+  {
+    "name": "Just Me",
+    "brand": "Paris Hilton",
+    "role": "original",
+    "year": 2005,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pink Pepper",
+      "Raspberry",
+      "Violet",
+      "Bergamot"
+    ],
+    "heart": [
+      "White Rose",
+      "Freesia",
+      "Iris",
+      "Lily-of-the-Valley",
+      "Ylang-Ylang"
+    ],
+    "base": [
+      "Woodsy Notes",
+      "Sandalwood",
+      "Musk",
+      "Tahitian Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Just Me Paris Hilton EDP",
+      "url": "https://www.chaosfragrances.com/products/just-me-paris-hilton-edp"
+    }
+  },
+  {
+    "name": "Tea Rose",
+    "brand": "Perfumers Workshop",
+    "role": "original",
+    "year": 1977,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Lotus",
+      "Rose"
+    ],
+    "heart": [
+      "Lily",
+      "Rose",
+      "Tuberose"
+    ],
+    "base": [
+      "Sandalwood",
+      "Tuberose",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tea Rose EDT",
+      "url": "https://www.chaosfragrances.com/products/tea-rose-edt"
+    }
+  },
+  {
+    "name": "Reserve",
+    "brand": "Perry Ellis",
+    "role": "alternative",
+    "year": 1998,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Grapefruit",
+      "Juniper berries",
+      "Lavender"
+    ],
+    "heart": [
+      "Geranium"
+    ],
+    "base": [
+      "Oakmoss",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Perry Ellis Reserve EDP",
+      "url": "https://www.chaosfragrances.com/products/perry-ellis-reserve-edp"
+    }
+  },
+  {
+    "name": "Fire & Ice",
+    "brand": "Revlon",
+    "role": "original",
+    "year": 1994,
+    "concentration": "Cologne",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tangerine",
+      "Orange Blossom",
+      "Osmanthus"
+    ],
+    "heart": [
+      "Orchid",
+      "Tuberose",
+      "Magnolia",
+      "Narcissus"
+    ],
+    "base": [
+      "Amber",
+      "Incense",
+      "Musk",
+      "Woody Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Fire & Ice COLOGNE",
+      "url": "https://www.chaosfragrances.com/products/fire-ice-cologne"
+    }
+  },
+  {
+    "name": "Tiffany & Co. Eau de Parfum",
+    "brand": "Tiffany",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mandarin Orange",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Iris",
+      "Rose",
+      "Black Currant",
+      "Peach"
+    ],
+    "base": [
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tiffany & Co EDP",
+      "url": "https://www.chaosfragrances.com/products/tiffany-co-edp"
+    }
+  },
+  {
+    "name": "Loveme",
+    "brand": "Tous",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pink Grapefruit",
+      "Pink Litchi",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Peony",
+      "Damask Rose",
+      "Jasmine"
+    ],
+    "base": [
+      "Cedar",
+      "Moss",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tous Loveme EDP",
+      "url": "https://www.chaosfragrances.com/products/tous-loveme-edp"
+    }
+  },
+  {
+    "name": "Loveme The Silver",
+    "brand": "Tous",
+    "role": "original",
+    "year": 2022,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Peach",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Rose",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tous Loveme The Silver PARFUM",
+      "url": "https://www.chaosfragrances.com/products/tous-loveme-the-silver-parfum"
+    }
+  },
+  {
+    "name": "Vera Wang for Women",
+    "brand": "Vera Wang",
+    "role": "original",
+    "year": 2002,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Gardenia",
+      "Mandarin orange"
+    ],
+    "heart": [
+      "Gardenia",
+      "Lily",
+      "Mandarin orange",
+      "Sandalwood"
+    ],
+    "base": [
+      "Iris",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Vera Wang EDP",
+      "url": "https://www.chaosfragrances.com/products/vera-wang-edp"
+    }
+  },
+  {
+    "name": "For Her Musc Noir",
+    "brand": "Narciso Rodriguez",
+    "role": "original",
+    "year": 2014,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Jasmine",
+      "Osmanthus"
+    ],
+    "heart": [
+      "Amber",
+      "Musk",
+      "Osmanthus"
+    ],
+    "base": [
+      "Vanilla",
+      "Vetiver",
+      "Woodsy notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: For Her Musc Noir EDP",
+      "url": "https://www.chaosfragrances.com/products/narciso-rodriguez-musc-noir-edp"
+    }
+  },
+  {
+    "name": "Astor Place",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 2009,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Violet Leaf",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Freesia",
+      "Red Poppy",
+      "Orris Root"
+    ],
+    "base": [
+      "Musk",
+      "Teak Wood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bond No. 9 Astor Place EDP",
+      "url": "https://www.chaosfragrances.com/products/bond-no-9-astor-place-edp"
+    }
+  },
+  {
+    "name": "Hidden Fantasy",
+    "brand": "Britney Spears",
+    "role": "original",
+    "year": 2008,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange",
+      "Tangerine",
+      "Lemon Verbena",
+      "Neroli"
+    ],
+    "heart": [
+      "Sweet Notes",
+      "Clove",
+      "Lily",
+      "Jasmine"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber",
+      "Woodsy Notes",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Hidden Fantasy Britney Spears EDP",
+      "url": "https://www.chaosfragrances.com/products/hidden-fantasy-britney-spears-edp"
+    }
+  },
+  {
+    "name": "Her",
+    "brand": "Burberry",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Burberry Her EDT",
+      "url": "https://www.chaosfragrances.com/products/burberry-her-edt"
+    }
+  },
+  {
+    "name": "Her London Dream",
+    "brand": "Burberry",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lemon",
+      "Ginger"
+    ],
+    "heart": [
+      "Peony",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Burberry Her London Dream EDP",
+      "url": "https://www.chaosfragrances.com/products/burberry-her-london-dream-edp"
+    }
+  },
+  {
+    "name": "212 VIP Rose Elixir",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Litchi",
+      "Cassis",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Peach Blossom",
+      "Rose",
+      "Freesia"
+    ],
+    "base": [
+      "Musk",
+      "Vanilla",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: 212 Vip Rose Elixir EDP",
+      "url": "https://www.chaosfragrances.com/products/212-vip-rose-elixir-edp"
+    }
+  },
+  {
+    "name": "Rose Tangerine",
+    "brand": "Chloé",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tangerine",
+      "Black Currant"
+    ],
+    "heart": [
+      "Rose"
+    ],
+    "base": [
+      "Cedar",
+      "White Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Chloé Rose Tangerine EDT",
+      "url": "https://www.chaosfragrances.com/products/chloe-rose-tangerine-edt"
+    }
+  },
+  {
+    "name": "Do Son",
+    "brand": "Diptyque",
+    "role": "original",
+    "year": 2005,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Diptyque Do Son EDT",
+      "url": "https://www.chaosfragrances.com/products/diptyque-do-son-edt"
+    }
+  },
+  {
+    "name": "L'imperatrice",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Kiwi",
+      "Rhuburb",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Watermelon",
+      "Cyclamen",
+      "Jasmine"
+    ],
+    "base": [
+      "Lemon Tree",
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: D & G L'imperatrice EDT",
+      "url": "https://www.chaosfragrances.com/products/d-g-l-imperatrice-edt"
+    }
+  },
+  {
+    "name": "Girl Of Now Forever",
+    "brand": "Elie Saab",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Lemon Peel"
+    ],
+    "heart": [
+      "Almond",
+      "Black Currant",
+      "Rose",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla",
+      "Patchouli",
+      "Cashmeran",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Elie Saab Girl Of Now Forever EDP",
+      "url": "https://www.chaosfragrances.com/products/elie-saab-girl-of-now-forever-edp"
+    }
+  },
+  {
+    "name": "Arden Beauty",
+    "brand": "Elizabeth Arden",
+    "role": "original",
+    "year": 2002,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Green Notes",
+      "Rice Flower",
+      "Iris",
+      "Bergamot"
+    ],
+    "heart": [
+      "Lotus",
+      "Rhubarb",
+      "Lily",
+      "Ginger",
+      "Orchid"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Arden Beauty EDP",
+      "url": "https://www.chaosfragrances.com/products/arden-beauty-edp"
+    }
+  },
+  {
+    "name": "Bright Crystal Parfum",
+    "brand": "Versace",
+    "role": "original",
+    "year": 2006,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Yuzu",
+      "Pomegranate",
+      "Ice"
+    ],
+    "heart": [
+      "Peony",
+      "Lotus",
+      "Magnolia"
+    ],
+    "base": [
+      "Musk",
+      "Mahogany",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Versace Bright Crystal PARFUM",
+      "url": "https://www.chaosfragrances.com/products/versace-bright-crystal-parfum"
+    }
+  },
+  {
+    "name": "Girl Belle",
+    "brand": "Guess",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Wild Berries",
+      "Champagne"
+    ],
+    "heart": [
+      "Violet",
+      "Peony",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Australian Sandalwood",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Guess Girl Belle EDT",
+      "url": "https://www.chaosfragrances.com/products/guess-girl-belle-edt"
+    }
+  },
+  {
+    "name": "Seductive",
+    "brand": "Guess",
+    "role": "original",
+    "year": 2010,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Bergamot",
+      "Black Currant"
+    ],
+    "heart": [
+      "Jasmine",
+      "African Orange Flower",
+      "Orris Root"
+    ],
+    "base": [
+      "Vanille",
+      "Cashmere Wood",
+      "Olibanum"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Guess Seductive EDT",
+      "url": "https://www.chaosfragrances.com/products/guess-seductive-edt"
+    }
+  },
+  {
+    "name": "Caleche",
+    "brand": "Hermes",
+    "role": "original",
+    "year": 1961,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Narcissus",
+      "Lily-of-the-Valley"
+    ],
+    "heart": [
+      "Rose",
+      "Mimosa",
+      "Tuberose"
+    ],
+    "base": [
+      "Leather",
+      "Iris"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Caleche EDT",
+      "url": "https://www.chaosfragrances.com/products/caleche-edt"
+    }
+  },
+  {
+    "name": "Bal A Versailles",
+    "brand": "Jean Desprez",
+    "role": "original",
+    "year": 1962,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Rose",
+      "Bulgarian Rose",
+      "Jasmine",
+      "Orange Blossom",
+      "Rosemary",
+      "Neroli",
+      "Mandarin Orange",
+      "Bergamot",
+      "Cassia",
+      "Lemon"
+    ],
+    "heart": [
+      "Leather",
+      "Sandalwood",
+      "Ylang-Ylang",
+      "Orris Root",
+      "Patchouli",
+      "Lilac",
+      "Vetiver",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Civet",
+      "Resins",
+      "Tolu Balsam",
+      "Amber",
+      "Benzoin",
+      "Vanilla",
+      "Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bal A Versailles EDT",
+      "url": "https://www.chaosfragrances.com/products/bal-a-versailles-edt"
+    }
+  },
+  {
+    "name": "I Fancy You",
+    "brand": "Jessica Simpson",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Red Apple",
+      "Pear",
+      "Bergamot"
+    ],
+    "heart": [
+      "Hyacinth",
+      "Lily-of-the-Valley",
+      "Tuberose"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: I Fancy You EDP",
+      "url": "https://www.chaosfragrances.com/products/i-fancy-you-edp"
+    }
+  },
+  {
+    "name": "Blackberry & Bay",
+    "brand": "Jo Malone",
+    "role": "original",
+    "year": 2012,
+    "concentration": "Cologne",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bay leaf",
+      "Blackberry",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Bay leaf",
+      "Blackberry",
+      "Floral notes"
+    ],
+    "base": [
+      "Barley"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Jo Malone Blackberry & Bay COLOGNE",
+      "url": "https://www.chaosfragrances.com/products/jo-malone-blackberry-bay-cologne"
+    }
+  },
+  {
+    "name": "I Am Juicy Couture",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Passionfruit",
+      "Raspberry",
+      "Pomelo"
+    ],
+    "heart": [
+      "Gardenia",
+      "Sweet Pea",
+      "Heliotrope",
+      "Rose"
+    ],
+    "base": [
+      "Amber",
+      "Musk",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Juicy Couture I Am Juicy Couture EDP",
+      "url": "https://www.chaosfragrances.com/products/juicy-couture-i-am-juicy-couture-edp"
+    }
+  },
+  {
+    "name": "Juliette",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sour Cherry",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Jasmine"
+    ],
+    "base": [
+      "Cashmeran",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Juliette EDP",
+      "url": "https://www.chaosfragrances.com/products/juliette-edp"
+    }
+  },
+  {
+    "name": "Mmmm",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Geranium",
+      "Neroli"
+    ],
+    "heart": [
+      "Tuberose",
+      "Iris",
+      "Jasmine Sambac",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla",
+      "Caramel",
+      "Sandalwood",
+      "Heliotrope",
+      "White Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Juliette Has A Gun Mmmm EDP",
+      "url": "https://www.chaosfragrances.com/products/juliette-has-a-gun-mmmm-edp"
+    }
+  },
+  {
+    "name": "Lust For Sun",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2023,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Coconut",
+      "Freesia",
+      "Bergamot"
+    ],
+    "heart": [
+      "Gardenia",
+      "Ylang-Ylang",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "base": [
+      "White Musk",
+      "Ambroxan",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lust For Sun EDP",
+      "url": "https://www.chaosfragrances.com/products/lust-for-sun-edp"
+    }
+  },
+  {
+    "name": "Miss Charming",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2006,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lychee",
+      "Moroccan rose",
+      "Wild berries"
+    ],
+    "heart": [
+      "Moroccan rose",
+      "Wild berries"
+    ],
+    "base": [
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Miss Charming EDP",
+      "url": "https://www.chaosfragrances.com/products/miss-charming-edp"
+    }
+  },
+  {
+    "name": "Pride Lahdath",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Rose",
+      "Lemon"
+    ],
+    "heart": [
+      "Rose",
+      "Caramel"
+    ],
+    "base": [
+      "Vanilla",
+      "Musk",
+      "Cedarwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Pride Lahdath EDP",
+      "url": "https://www.chaosfragrances.com/products/lattafa-pride-lahdath-edp"
+    }
+  },
+  {
+    "name": "Yara Candy",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Black Currant",
+      "Green Tangerine"
+    ],
+    "heart": [
+      "Strawberry Fizz Candy",
+      "Gardenia"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber",
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Yara Candy EDP",
+      "url": "https://www.chaosfragrances.com/products/lattafa-yara-candy-edp"
+    }
+  },
+  {
+    "name": "Kismet",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Woody Notes",
+      "Nutmeg"
+    ],
+    "heart": [
+      "Patchouli",
+      "Sandalwood",
+      "Cacao",
+      "Coffee"
+    ],
+    "base": [
+      "Vanilla",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Maison Alhambra Kismet EDP",
+      "url": "https://www.chaosfragrances.com/products/maison-alhambra-kismet-edp"
+    }
+  },
+  {
+    "name": "Signature",
+    "brand": "Montblanc",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Clementine"
+    ],
+    "heart": [
+      "Magnolia",
+      "Ylang-Ylang",
+      "Peony"
+    ],
+    "base": [
+      "Vanilla",
+      "White Musk",
+      "Benzoin"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mont Blanc Signature EDP",
+      "url": "https://www.chaosfragrances.com/products/signature-edp-4"
+    }
+  },
+  {
+    "name": "Minajesty",
+    "brand": "Nicki Minaj",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Red Berries",
+      "Lemon",
+      "Peach"
+    ],
+    "heart": [
+      "Frangipani",
+      "Orchid",
+      "Magnolia"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Vanila",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Nicki Minaj Minajesty EDP",
+      "url": "https://www.chaosfragrances.com/products/nicki-minaj-minajesty-edp"
+    }
+  },
+  {
+    "name": "Nina Fleur",
+    "brand": "Nina Ricci",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Italian Lemon",
+      "Granny Smith apple"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Neroli"
+    ],
+    "base": [
+      "White Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Nina Fleur EDT",
+      "url": "https://www.chaosfragrances.com/products/nina-fleur-edt"
+    }
+  },
+  {
+    "name": "Olympea Flora Intense",
+    "brand": "Paco Rabanne",
+    "role": "original",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Black Currant",
+      "Sorbet",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Rose",
+      "Peony"
+    ],
+    "base": [
+      "Vanilla",
+      "Patchouli",
+      "Cashmere Wood",
+      "Salt"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Paco Rabanne Olympea Flora Intense EDP",
+      "url": "https://www.chaosfragrances.com/products/paco-rabanne-olympea-flora-intense-edp"
+    }
+  },
+  {
+    "name": "Paradiso Azzurro",
+    "brand": "Roberto Cavalli",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lavender",
+      "Bergamot",
+      "Tangerine"
+    ],
+    "heart": [
+      "Watery Notes",
+      "Wild Jasmine",
+      "Apple",
+      "Tuberose",
+      "Peach",
+      "Rose"
+    ],
+    "base": [
+      "Cypress",
+      "Cashmere Wood",
+      "Sandalwood",
+      "Amberwood",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Roberto Cavalli Paradiso Azzurro EDP",
+      "url": "https://www.chaosfragrances.com/products/roberto-cavalli-paradiso-azzurro-edp"
+    }
+  },
+  {
+    "name": "Divine Le Parfum",
+    "brand": "Jean Paul Gaultier",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cardamom"
+    ],
+    "heart": [
+      "Lavender",
+      "Iris"
+    ],
+    "base": [
+      "Vanilla",
+      "Oriental notes",
+      "Woodsy Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Divine Le EDP",
+      "url": "https://www.chaosfragrances.com/products/divine-le-edp"
+    }
+  },
+  {
+    "name": "Q Intense",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sicilian Lemon",
+      "Jasmine",
+      "Orange"
+    ],
+    "heart": [
+      "Black Cherry",
+      "Heliotrope"
+    ],
+    "base": [
+      "Amber",
+      "Woody Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Q Intense EDP",
+      "url": "https://www.chaosfragrances.com/products/q-intense-edp"
+    }
+  },
+  {
+    "name": "Just Cavalli",
+    "brand": "Roberto Cavalli",
+    "role": "original",
+    "year": 0,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Red Currant",
+      "Apricot",
+      "Bergamot"
+    ],
+    "heart": [
+      "Peony",
+      "Mimosa",
+      "Violet Leaf"
+    ],
+    "base": [
+      "Cedar",
+      "Coconut Water",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Just Cavalli EDT",
+      "url": "https://www.chaosfragrances.com/products/just-cavalli-edt"
+    }
+  },
+  {
+    "name": "Magnolia Nobile",
+    "brand": "Acqua di Parma",
+    "role": "original",
+    "year": 2009,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Citron",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heart": [
+      "Magnolia",
+      "Jasmine",
+      "Tuberose",
+      "Rose"
+    ],
+    "base": [
+      "Vetiver",
+      "Sandalwood",
+      "Vanilla",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Acqua Di Parma Magnolia Nobile EDP",
+      "url": "https://www.chaosfragrances.com/products/magnolia-nobile-edp-2"
+    }
+  },
+  {
+    "name": "Shadow Noir",
+    "brand": "Ajmal",
+    "role": "alternative",
+    "year": 2023,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cocobolo",
+      "Lavender",
+      "Nectarine"
+    ],
+    "heart": [
+      "Patchouli",
+      "Orchid"
+    ],
+    "base": [
+      "Amber",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ajmal Shadow Noir EDP",
+      "url": "https://www.chaosfragrances.com/products/ajmal-shadow-noir-edp"
+    }
+  },
+  {
+    "name": "Wisal",
+    "brand": "Ajmal",
+    "role": "alternative",
+    "year": 2010,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Floral notes",
+      "Musk",
+      "Rose",
+      "Spices"
+    ],
+    "heart": [
+      "Floral notes",
+      "Musk",
+      "Rose",
+      "Sandalwood",
+      "Spices"
+    ],
+    "base": [
+      "Floral notes",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ajmal Wisal EDP",
+      "url": "https://www.chaosfragrances.com/products/ajmal-wisal-edp"
+    }
+  },
+  {
+    "name": "Dazzle",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Elemi",
+      "Tangerine",
+      "Orange Blossom"
+    ],
+    "heart": [
+      "Plum",
+      "Jasmine",
+      "Orris"
+    ],
+    "base": [
+      "Praline",
+      "Vanilla",
+      "Patchouli",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Al Haramain Dazzle EDP",
+      "url": "https://www.chaosfragrances.com/products/al-haramain-dazzle-edp"
+    }
+  },
+  {
+    "name": "Secret Wish",
+    "brand": "Anna Sui",
+    "role": "original",
+    "year": 2005,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Sicilian Lemon",
+      "Melon"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Lotus",
+      "Tuberose",
+      "Night blooming Cereus"
+    ],
+    "base": [
+      "Musk",
+      "Coconut",
+      "Brazilian Rosewood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Secret Wish EDT",
+      "url": "https://www.chaosfragrances.com/products/secret-wish-edt"
+    }
+  },
+  {
+    "name": "Quatre Pour Femme",
+    "brand": "Boucheron",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Tangerine",
+      "Lemon",
+      "Orange"
+    ],
+    "heart": [
+      "Jasmine",
+      "Apple",
+      "Big Strawberry",
+      "Rose",
+      "Peach"
+    ],
+    "base": [
+      "White Musk",
+      "Cashmeran",
+      "Cedar",
+      "Vanilla",
+      "Caramel"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Boucheron Quatre EDP",
+      "url": "https://www.chaosfragrances.com/products/boucheron-quatre-edp"
+    }
+  },
+  {
+    "name": "Yes I Am Pink First",
+    "brand": "Cacharel",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Pear"
+    ],
+    "heart": [
+      "Jasmine",
+      "Ginger flower",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Milk",
+      "Cardamom",
+      "Ambroxan",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Yes I Am Pink First EDP",
+      "url": "https://www.chaosfragrances.com/products/yes-i-am-pink-first-edp"
+    }
+  },
+  {
+    "name": "212 for Women",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 1999,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange Blossom",
+      "Cactus Flower",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Lily",
+      "Freesia",
+      "Gardenia",
+      "Jasmine",
+      "Lily-of-the-Valley",
+      "White Camelia",
+      "Rose",
+      "Peony"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: 212 EDT",
+      "url": "https://www.chaosfragrances.com/products/212-edt-2"
+    }
+  },
+  {
+    "name": "L'Eau",
+    "brand": "Chloé",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Rose",
+      "Grapefruit",
+      "Litchi"
+    ],
+    "heart": [
+      "Damask Rose",
+      "Magnolia"
+    ],
+    "base": [
+      "Oakmoss",
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Chloé L'eau EDT",
+      "url": "https://www.chaosfragrances.com/products/chloe-l-eau-edt"
+    }
+  },
+  {
+    "name": "Poison Girl Eau de Parfum",
+    "brand": "Dior",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Poison Girl EDP",
+      "url": "https://www.chaosfragrances.com/products/poison-girl-edp"
+    }
+  },
+  {
+    "name": "Loverdose",
+    "brand": "Diesel",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Star Anise",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Licorice",
+      "Jasmine",
+      "Gardenia"
+    ],
+    "base": [
+      "Vanille",
+      "Amber",
+      "Woodsy Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Diesel Loverdose EDP",
+      "url": "https://www.chaosfragrances.com/products/diesel-loverdose-edp"
+    }
+  },
+  {
+    "name": "Be Extra Delicious",
+    "brand": "DKNY",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Black currant",
+      "Freesia",
+      "Bergamot"
+    ],
+    "heart": [
+      "Peony",
+      "Lily-of-the-valley",
+      "Heliotrope",
+      "Gardenia"
+    ],
+    "base": [
+      "Caramel",
+      "Raspberry",
+      "Ambroxan"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Dkny Be Extra Delicious EDP",
+      "url": "https://www.chaosfragrances.com/products/dkny-be-extra-delicious-edp"
+    }
+  },
+  {
+    "name": "Light Blue Summer Vibes Pour Femme",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 2023,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Calabrian bergamot"
+    ],
+    "heart": [
+      "Peach"
+    ],
+    "base": [
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: D & G Light Blue Summer Vibes EDT",
+      "url": "https://www.chaosfragrances.com/products/d-g-light-blue-summer-vibes-edt"
+    }
+  },
+  {
+    "name": "Elixir",
+    "brand": "Elie Saab",
+    "role": "original",
+    "year": 2023,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Neroli",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Iris"
+    ],
+    "base": [
+      "Amberwood",
+      "Benzoin",
+      "Myrrh"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Elie Saab Elixir EDP",
+      "url": "https://www.chaosfragrances.com/products/elie-saab-elixir-edp"
+    }
+  },
+  {
+    "name": "Le Parfum In White",
+    "brand": "Elie Saab",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange Blossom",
+      "Red Berries",
+      "Mandarin Orange",
+      "Bergamot"
+    ],
+    "heart": [
+      "Jasmine",
+      "Peach"
+    ],
+    "base": [
+      "White Amber",
+      "White Musk",
+      "Patchouli",
+      "Benzoin",
+      "Vanilla",
+      "Tolu Balsam"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Elie Saab Le Parfum In White EDP",
+      "url": "https://www.chaosfragrances.com/products/elie-saab-le-parfum-in-white-edp"
+    }
+  },
+  {
+    "name": "Magnetism",
+    "brand": "Escada",
+    "role": "original",
+    "year": 2003,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Red Berries",
+      "Black Currant",
+      "Cassia",
+      "Litchi",
+      "Pineapple",
+      "Melon"
+    ],
+    "heart": [
+      "Green Leaves",
+      "Basil",
+      "Almond Blossom",
+      "Iris",
+      "Freesia",
+      "Heliotrope",
+      "Jasmine",
+      "Magnolia",
+      "Rose",
+      "Caraway",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Caramel",
+      "Vanilla",
+      "Patchouli",
+      "Benzoin",
+      "Sandalwood",
+      "Musk",
+      "Amber",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Escada Magnetism EDP",
+      "url": "https://www.chaosfragrances.com/products/escada-magnetism-edp"
+    }
+  },
+  {
+    "name": "Irresistible Very Floral",
+    "brand": "Givenchy",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot Essence",
+      "Living Coconut Water",
+      "Blackcurrant Bud Absolute"
+    ],
+    "heart": [
+      "Rose Essential",
+      "Centifolia Rose Absolute From Grasse",
+      "Iris Concrete From China & Morocco",
+      "Ylang Heart From Madagascar",
+      "Sambac Jasmine Absolute From India"
+    ],
+    "base": [
+      "Cedarwood Heart From Virginia USA",
+      "Solar Accord",
+      "Ambrette Absolute From Ecuador & Peru",
+      "Sinfonide",
+      "Vegan Ambrettolide"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Irresistible Givenchy Very Floral EDP",
+      "url": "https://www.chaosfragrances.com/products/irresistible-givenchy-very-floral-edp"
+    }
+  },
+  {
+    "name": "Scandal Absolu Pour Femme",
+    "brand": "Jean Paul Gaultier",
+    "role": "original",
+    "year": 2024,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tuberose"
+    ],
+    "heart": [
+      "Black fig"
+    ],
+    "base": [
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Jean Paul Gaultier Scandal Absolu PARFUM",
+      "url": "https://www.chaosfragrances.com/products/jean-paul-gaultier-scandal-absolu-parfum"
+    }
+  },
+  {
+    "name": "Live Luxe",
+    "brand": "Jennifer Lopez",
+    "role": "original",
+    "year": 2006,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Melon",
+      "Peach",
+      "Pear"
+    ],
+    "heart": [
+      "Pink Freesia",
+      "Honeysuckle",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Vanilla",
+      "Musk",
+      "Sandalwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Live Luxe EDP",
+      "url": "https://www.chaosfragrances.com/products/live-luxe-edp"
+    }
+  },
+  {
+    "name": "Musk",
+    "brand": "Jovan",
+    "role": "original",
+    "year": 1972,
+    "concentration": "Cologne",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Jovan Musk COLOGNE",
+      "url": "https://www.chaosfragrances.com/products/jovan-musk-cologne"
+    }
+  },
+  {
+    "name": "Viva La Juicy Neon",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pink Grapefruit"
+    ],
+    "heart": [
+      "Orange Blossom"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Woodsy Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Viva La Juicy Neon EDP",
+      "url": "https://www.chaosfragrances.com/products/viva-la-juicy-neon-edp"
+    }
+  },
+  {
+    "name": "Viva La Juicy Noir",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Wild Berries",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Gardenia",
+      "Honeysuckle",
+      "Jasmine"
+    ],
+    "base": [
+      "Caramel",
+      "Vanilla",
+      "Amber",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Viva La Juicy Noir EDP",
+      "url": "https://www.chaosfragrances.com/products/viva-la-juicy-noir-edp"
+    }
+  },
+  {
+    "name": "Reaction for Her",
+    "brand": "Kenneth Cole",
+    "role": "original",
+    "year": 2004,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Melon",
+      "Watermelon",
+      "Green Apple",
+      "Lemon",
+      "Lime"
+    ],
+    "heart": [
+      "Lily-of-the-Valley",
+      "Patchouli"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Kenneth Cole Reaction EDP",
+      "url": "https://www.chaosfragrances.com/products/kenneth-cole-reaction-edp"
+    }
+  },
+  {
+    "name": "Gold",
+    "brand": "Kim Kardashian",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Jasmine",
+      "Violet",
+      "Rose"
+    ],
+    "base": [
+      "Amber",
+      "Benzoin",
+      "Patchouli",
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Kim Kardashian Gold EDP",
+      "url": "https://www.chaosfragrances.com/products/kim-kardashian-gold-edp"
+    }
+  },
+  {
+    "name": "Idole Aura",
+    "brand": "Lancôme",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Salt",
+      "Rose",
+      "Bergamot"
+    ],
+    "heart": [
+      "Rose",
+      "Jasmine"
+    ],
+    "base": [
+      "Bourbon Vanilla",
+      "Salt",
+      "Musk",
+      "Heliotrope"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lancôme Idole Aura EDP",
+      "url": "https://www.chaosfragrances.com/products/lancome-idole-aura-edp"
+    }
+  },
+  {
+    "name": "Curve Chill for Women",
+    "brand": "Liz Claiborne",
+    "role": "original",
+    "year": 2006,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Aldehydes",
+      "Lime",
+      "Bergamot"
+    ],
+    "heart": [
+      "Violet",
+      "Green Tea",
+      "White Pepper",
+      "Coriander"
+    ],
+    "base": [
+      "Sandalwood",
+      "Cardamom",
+      "Musk",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Curve Chill EDT",
+      "url": "https://www.chaosfragrances.com/products/curve-chill-edt"
+    }
+  },
+  {
+    "name": "Perfect Elixir",
+    "brand": "Marc Jacobs",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Plum",
+      "Honey",
+      "Rhubarb"
+    ],
+    "heart": [
+      "Amber",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla",
+      "Resin",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Marc Jacobs Perfect Elixir EDP",
+      "url": "https://www.chaosfragrances.com/products/marc-jacobs-perfect-elixir-edp"
+    }
+  },
+  {
+    "name": "Wonderlust Eau de Voyage",
+    "brand": "Michael Kors",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sicilian Mandarin",
+      "Pink Pepper",
+      "Lavender",
+      "Cardamom"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Carnation",
+      "Jasmine Sambac",
+      "Jasmine"
+    ],
+    "base": [
+      "Salt",
+      "Musk",
+      "Cashmere Wood",
+      "Mineral notes",
+      "Sandalwood",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Michael Kors Wonderlust Eau de Voyage EDP",
+      "url": "https://www.chaosfragrances.com/products/michael-kors-wonderlust-eau-de-voyage-edp"
+    }
+  },
+  {
+    "name": "Missoni Women Eau de Toilette",
+    "brand": "Missoni",
+    "role": "alternative",
+    "year": 2015,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Apple",
+      "Ginger"
+    ],
+    "heart": [
+      "Apple",
+      "Clary sage",
+      "Egyptian pelargonium",
+      "Jasmine",
+      "Musk"
+    ],
+    "base": [
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Missoni EDT",
+      "url": "https://www.chaosfragrances.com/products/missoni-edt"
+    }
+  },
+  {
+    "name": "Lady Emblem",
+    "brand": "Montblanc",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Litchi",
+      "Pepper",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Damask Rose",
+      "Iris",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla",
+      "Patchouli",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mont Blanc Lady Emblem EDP",
+      "url": "https://www.chaosfragrances.com/products/mont-blanc-lady-emblem-edp"
+    }
+  },
+  {
+    "name": "Maja",
+    "brand": "Myrurgia",
+    "role": "original",
+    "year": 0,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Geranium",
+      "Citruses",
+      "Tobacco",
+      "Orange Blossom"
+    ],
+    "heart": [
+      "Carnation",
+      "Cloves",
+      "Nutmeg",
+      "Rose",
+      "Lavender",
+      "Leather",
+      "Jasmine"
+    ],
+    "base": [
+      "Patchouli",
+      "Benzoin",
+      "Amber",
+      "Oakmoss",
+      "Cypress",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Maja EDT",
+      "url": "https://www.chaosfragrances.com/products/maja-edt"
+    }
+  },
+  {
+    "name": "Amber for Women",
+    "brand": "Prada",
+    "role": "original",
+    "year": 2006,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Neroli",
+      "Cardamom",
+      "Bergamot",
+      "Mandarin orange"
+    ],
+    "heart": [
+      "Myrrh",
+      "Musk",
+      "Orange blossom",
+      "Geranium",
+      "Vetiver"
+    ],
+    "base": [
+      "Saffron",
+      "Vanilla",
+      "Labdanum",
+      "Tonka bean",
+      "Leather",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Prada Amber EDP",
+      "url": "https://www.chaosfragrances.com/products/prada-amber-edp"
+    }
+  },
+  {
+    "name": "Paradiso Assoluto",
+    "brand": "Roberto Cavalli",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Wisteria",
+      "Pink Pepper",
+      "Grapefruit",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Wild Jasmine",
+      "Red Lily",
+      "Passionfruit"
+    ],
+    "base": [
+      "Vanilla",
+      "Cashmeran",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Roberto Cavalli Paradiso Assoluto EDP",
+      "url": "https://www.chaosfragrances.com/products/roberto-cavalli-paradiso-assoluto-edp"
+    }
+  },
+  {
+    "name": "Oh The Origin",
+    "brand": "Tous",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tangerine",
+      "Lemon",
+      "Black Currant",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Rose",
+      "Orris"
+    ],
+    "base": [
+      "Ambroxan",
+      "Musk",
+      "Tonka Bean",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tous Oh The Origin EDP",
+      "url": "https://www.chaosfragrances.com/products/oh-the-origin-edp"
+    }
+  },
+  {
+    "name": "Loveme Onyx",
+    "brand": "Tous",
+    "role": "original",
+    "year": 2021,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Hazelnut",
+      "Grapefruit",
+      "Peony"
+    ],
+    "heart": [
+      "Heliotrope",
+      "Black orchid"
+    ],
+    "base": [
+      "Vanilla",
+      "Vetiver",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Tous Loveme Onyx PARFUM",
+      "url": "https://www.chaosfragrances.com/products/tous-loveme-onyx-parfum"
+    }
+  },
+  {
+    "name": "Libre L'Absolu Platine",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 2023,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Aldehydes",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Lavender",
+      "Blue Lavender",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Libre L'absolu Platine Yves Saint Laurent PARFUM",
+      "url": "https://www.chaosfragrances.com/products/libre-l-absolu-platine-yves-saint-laurent-parfum"
+    }
+  },
+  {
+    "name": "Black Opium Glitter",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Green Mandarin",
+      "Lemon"
+    ],
+    "heart": [
+      "Orange Blossom"
+    ],
+    "base": [
+      "Vanilla Absolute",
+      "Coffee",
+      "Marshmallow",
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Black Opium Glitter EDP",
+      "url": "https://www.chaosfragrances.com/products/black-opium-glitter-edp"
+    }
+  },
+  {
+    "name": "Signorina Eleganza",
+    "brand": "Ferragamo",
+    "role": "original",
+    "year": 2014,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Osmanthus",
+      "Almond"
+    ],
+    "base": [
+      "Patchouli",
+      "Leather"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Salvatore Ferragamo Signorina Eleganza EDP",
+      "url": "https://www.chaosfragrances.com/products/salvatore-ferragamo-signorina-eleganza-edp"
+    }
+  },
+  {
+    "name": "Woman In Gold",
+    "brand": "Kilian",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Mandarin orange",
+      "Aldehydes"
+    ],
+    "heart": [
+      "Vanilla absolute",
+      "Rose",
+      "Geranium",
+      "Freesia"
+    ],
+    "base": [
+      "Vanilla",
+      "Akigalawood",
+      "Tonka bean",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Woman In Gold EDP",
+      "url": "https://www.chaosfragrances.com/products/woman-in-gold-edp"
+    }
+  },
+  {
+    "name": "Premier Jour",
+    "brand": "Nina Ricci",
+    "role": "original",
+    "year": 2001,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sweet Pea",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Gardenia",
+      "Orchid"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Woodsy Notes",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Premier Jour EDP",
+      "url": "https://www.chaosfragrances.com/products/premier-jour-edp"
+    }
+  },
+  {
+    "name": "CK One Shock for Him",
+    "brand": "Calvin Klein",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDT",
+    "gender": "Men",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lavender",
+      "Clementine",
+      "Cucumber"
+    ],
+    "heart": [
+      "Cardamom",
+      "Pepper",
+      "Basil",
+      "Osmanthus"
+    ],
+    "base": [
+      "Tobacco",
+      "Amber",
+      "Patchouli",
+      "Woodsy Notes",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Calvin Klein CK One Shock for Him",
+      "url": "https://www.chaosfragrances.com/products/ck-one-shock-edt-2"
+    }
+  },
+  {
+    "name": "Woman",
+    "brand": "Versace",
+    "role": "original",
+    "year": 2000,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Rose",
+      "Jasmine leaf",
+      "Bergamot"
+    ],
+    "heart": [
+      "Raspberry",
+      "Plum",
+      "Lotus",
+      "Cedar"
+    ],
+    "base": [
+      "Musk",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Woman EDP",
+      "url": "https://www.chaosfragrances.com/products/woman-edp"
+    }
+  },
+  {
+    "name": "D'light",
+    "brand": "Ajmal",
+    "role": "alternative",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Plum",
+      "Litchi",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Sandalwood",
+      "Vanilla",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ajmal D'light EDP",
+      "url": "https://www.chaosfragrances.com/products/ajmal-d-light-edp"
+    }
+  },
+  {
+    "name": "Petite Cherie",
+    "brand": "Annick Goutal",
+    "role": "original",
+    "year": 1998,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Petite Cherie EDT",
+      "url": "https://www.chaosfragrances.com/products/petite-cherie-edt"
+    }
+  },
+  {
+    "name": "Art D'amour",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange",
+      "Bergamot",
+      "Lemon",
+      "Litchi",
+      "Pear"
+    ],
+    "heart": [
+      "Rose",
+      "Jasmine",
+      "Fruity Notes"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Patchouli",
+      "Vanilla",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Art D'amour EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-art-d-amour-edp"
+    }
+  },
+  {
+    "name": "Miss Armaf Grandeur",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 2023,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Floral Notes",
+      "Bergamot",
+      "Rose"
+    ],
+    "heart": [
+      "Fruity Notes",
+      "Peach"
+    ],
+    "base": [
+      "Amber",
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Miss Armaf Grandeur EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-miss-armaf-grandeur-edp"
+    }
+  },
+  {
+    "name": "Dubai Garnet",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackberry",
+      "Pink Pepper",
+      "Bergamot",
+      "Seaweed",
+      "Cardamom"
+    ],
+    "heart": [
+      "Rose",
+      "Plum",
+      "Magnolia",
+      "Jasmine",
+      "Cumin",
+      "Lavender"
+    ],
+    "base": [
+      "Vetiver",
+      "Musk",
+      "Oakmoss",
+      "Amber",
+      "Myrhh"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bond No. 9 Dubai Garnet EDP",
+      "url": "https://www.chaosfragrances.com/products/bond-no-9-dubai-garnet-edp"
+    }
+  },
+  {
+    "name": "Gold Coast",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Litchi",
+      "Red Apple",
+      "Apricot"
+    ],
+    "heart": [
+      "French Rose",
+      "Watermelon"
+    ],
+    "base": [
+      "Musk",
+      "Vanilla",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bond No. 9 Gold Coast EDP",
+      "url": "https://www.chaosfragrances.com/products/bond-no-9-gold-coast-edp"
+    }
+  },
+  {
+    "name": "Madison Avenue",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blackberry",
+      "Apple",
+      "Bergamot"
+    ],
+    "heart": [
+      "Rose",
+      "Magnolia",
+      "Jasmine"
+    ],
+    "base": [
+      "Patchouli",
+      "Praline",
+      "Ambroxan"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bond No. 9 Madison Avenue EDP",
+      "url": "https://www.chaosfragrances.com/products/bond-no-9-madison-avenue-edp"
+    }
+  },
+  {
+    "name": "Madison Square Park",
+    "brand": "Bond No. 9",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grass",
+      "Blueberry",
+      "Hyacinth"
+    ],
+    "heart": [
+      "Rose",
+      "Pink tulip"
+    ],
+    "base": [
+      "Teak Wood",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bond No. 9 Madison Square Park EDP",
+      "url": "https://www.chaosfragrances.com/products/bond-no-9-madison-square-park-edp"
+    }
+  },
+  {
+    "name": "Omnia Crystalline Eau de Parfum",
+    "brand": "Bvlgari",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Bvlgari Omnia Crystalline EDP",
+      "url": "https://www.chaosfragrances.com/products/bvlgari-omnia-crystalline-edp"
+    }
+  },
+  {
+    "name": "Good Girl Legere",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Ylang-Ylang",
+      "Mandarin Orange",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Tuberose",
+      "Jasmine",
+      "Orange Blossom",
+      "Bulgarian Rose"
+    ],
+    "base": [
+      "Dulce de leche",
+      "Praline",
+      "Tonka Bean",
+      "Cinnamon",
+      "Cashmirwood",
+      "Sandalwood",
+      "Musk",
+      "Amber",
+      "Patchouli",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ch Good Girl Legere EDP",
+      "url": "https://www.chaosfragrances.com/products/ch-good-girl-legere-edp"
+    }
+  },
+  {
+    "name": "Very Good Girl Glam",
+    "brand": "Carolina Herrera",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Sour Cherry",
+      "Bitter Almond"
+    ],
+    "heart": [
+      "Rose",
+      "Lily"
+    ],
+    "base": [
+      "Bourbon Vanilla",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ch Very Good Girl Glam EDP",
+      "url": "https://www.chaosfragrances.com/products/ch-very-good-girl-glam-edp"
+    }
+  },
+  {
+    "name": "Casmir",
+    "brand": "Chopard",
+    "role": "original",
+    "year": 1992,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Amber",
+      "Fruity notes",
+      "Jasmine",
+      "Osmanthus",
+      "Rose"
+    ],
+    "heart": [
+      "Cedar",
+      "Heliotrope",
+      "Muguet",
+      "Orange blossom",
+      "Ylang ylang"
+    ],
+    "base": [
+      "Benzoin",
+      "Sandalwood",
+      "Tonka bean",
+      "Vanilla",
+      "Vanille"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Casmir EDP",
+      "url": "https://www.chaosfragrances.com/products/casmir-edp"
+    }
+  },
+  {
+    "name": "Joy",
+    "brand": "Dior",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Jasmine",
+      "Grasse Rose",
+      "Peach",
+      "Cassis"
+    ],
+    "base": [
+      "White Musk",
+      "Sandalwood",
+      "Cedar",
+      "Patchouli",
+      "Benzoin"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Dior Joy EDP",
+      "url": "https://www.chaosfragrances.com/products/dior-joy-edp"
+    }
+  },
+  {
+    "name": "Dune",
+    "brand": "Dior",
+    "role": "original",
+    "year": 1997,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Brazilian Rosewood",
+      "Aldehydes",
+      "Mandarin Orange",
+      "Bergamot",
+      "Peony"
+    ],
+    "heart": [
+      "Lily",
+      "Ylang-Ylang",
+      "Wallflower",
+      "Jasmine",
+      "Rose"
+    ],
+    "base": [
+      "Sandalwood",
+      "Amber",
+      "Benzoin",
+      "Oakmoss",
+      "Vanilla",
+      "Patchouli",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Dune EDT",
+      "url": "https://www.chaosfragrances.com/products/dune-edt"
+    }
+  },
+  {
+    "name": "Shower Fresh",
+    "brand": "Clean",
+    "role": "original",
+    "year": 2007,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lemon",
+      "Mandarin Orange",
+      "Orange"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Lily-of-the-Valley",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Woody Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Clean Shower Fresh EDP",
+      "url": "https://www.chaosfragrances.com/products/clean-shower-fresh-edp"
+    }
+  },
+  {
+    "name": "Chantilly",
+    "brand": "Dana",
+    "role": "original",
+    "year": 1941,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Cloves",
+      "Neroli",
+      "Ylang ylang"
+    ],
+    "heart": [
+      "Cloves",
+      "Jasmine",
+      "Neroli",
+      "Ylang ylang"
+    ],
+    "base": [
+      "Benzoin",
+      "Sandalwood",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Chantilly EDT",
+      "url": "https://www.chaosfragrances.com/products/chantilly-edt"
+    }
+  },
+  {
+    "name": "Q Parfum",
+    "brand": "Dolce&Gabbana",
+    "role": "original",
+    "year": 2023,
+    "concentration": "Parfum",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Dolce & Gabbana Q PARFUM",
+      "url": "https://www.chaosfragrances.com/products/dolce-gabbana-q-parfum"
+    }
+  },
+  {
+    "name": "Sensuous",
+    "brand": "Estee Lauder",
+    "role": "original",
+    "year": 2008,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Chinese Plum"
+    ],
+    "heart": [
+      "Lavender"
+    ],
+    "base": [
+      "Orris"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Sensuous EDP",
+      "url": "https://www.chaosfragrances.com/products/sensuous-edp"
+    }
+  },
+  {
+    "name": "Bloom Eau de Toilette",
+    "brand": "Gucci",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Gucci Bloom EDT",
+      "url": "https://www.chaosfragrances.com/products/gucci-bloom-edt"
+    }
+  },
+  {
+    "name": "Guilty Absolute Pour Femme",
+    "brand": "Gucci",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Gucci Guilty Absolute Pour Femme EDP",
+      "url": "https://www.chaosfragrances.com/products/gucci-guilty-absolute-pour-femme-edp"
+    }
+  },
+  {
+    "name": "Samsara",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 1989,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Samsara EDP",
+      "url": "https://www.chaosfragrances.com/products/samsara-edp"
+    }
+  },
+  {
+    "name": "Wave",
+    "brand": "Hollister",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Hollister Wave EDP",
+      "url": "https://www.chaosfragrances.com/products/hollister-wave-edp"
+    }
+  },
+  {
+    "name": "Peace, Love & Juicy Couture",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2010,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Hyacinth",
+      "Cassis",
+      "Red Apple",
+      "Amalfi Lemon"
+    ],
+    "heart": [
+      "Red Poppy",
+      "Lime (Linden) Blossom",
+      "Honeysuckle",
+      "Jasmine",
+      "Magnolia"
+    ],
+    "base": [
+      "Musk",
+      "Patchouli",
+      "Orris Root"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Peace Love & Juicy Couture EDP",
+      "url": "https://www.chaosfragrances.com/products/peace-love-juicy-edp"
+    }
+  },
+  {
+    "name": "Viva La Juicy La Fleur",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2012,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Red Berries",
+      "Mandarin Orange",
+      "Water Lily"
+    ],
+    "heart": [
+      "Honeysuckle",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "base": [
+      "Caramel",
+      "Vanilla",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Viva La Juicy La Fleur EDT",
+      "url": "https://www.chaosfragrances.com/products/viva-la-juicy-la-fleur-edt"
+    }
+  },
+  {
+    "name": "Viva La Juicy Petals Please",
+    "brand": "Juicy Couture",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cloudberry",
+      "Water Lily",
+      "Magnolia"
+    ],
+    "heart": [
+      "Rose Water",
+      "Gardenia",
+      "Pink Freesia",
+      "Egyptian Jasmine"
+    ],
+    "base": [
+      "Madagascar Vanilla",
+      "Caramel",
+      "Salt",
+      "Woodsy Notes",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Viva La Juicy Petals Please EDP",
+      "url": "https://www.chaosfragrances.com/products/viva-la-juicy-petals-please-edp"
+    }
+  },
+  {
+    "name": "Ego Stratis",
+    "brand": "Juliette Has A Gun",
+    "role": "original",
+    "year": 2022,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Lemon",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Sea Notes",
+      "Calone",
+      "Blueberry",
+      "Neroli",
+      "Peach"
+    ],
+    "base": [
+      "Ambroxan",
+      "Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ego Stratis EDP",
+      "url": "https://www.chaosfragrances.com/products/ego-stratis-edp"
+    }
+  },
+  {
+    "name": "Mad Potion",
+    "brand": "Katy Perry",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Vanilla Orchid",
+      "Apple",
+      "Peony"
+    ],
+    "heart": [
+      "Bourbon Vanilla",
+      "Musk",
+      "Jasmine"
+    ],
+    "base": [
+      "Vanilla",
+      "Musk",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mad Potion EDP",
+      "url": "https://www.chaosfragrances.com/products/mad-potion-edp"
+    }
+  },
+  {
+    "name": "Meow",
+    "brand": "Katy Perry",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Tangerine",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "heart": [
+      "Honeysuckle",
+      "African Orange Flower",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Vanille",
+      "Amber",
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Meow EDP",
+      "url": "https://www.chaosfragrances.com/products/meow-edp"
+    }
+  },
+  {
+    "name": "Satine",
+    "brand": "Lalique",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Heliotrope",
+      "Gardenia",
+      "Jasmine"
+    ],
+    "heart": [
+      "Tonka Bean",
+      "Vanila",
+      "Pink Pepper"
+    ],
+    "base": [
+      "Sandalwood",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lalique Satine EDP",
+      "url": "https://www.chaosfragrances.com/products/satine-edp"
+    }
+  },
+  {
+    "name": "La Vie Est Belle Rose Extraordinaire",
+    "brand": "Lancôme",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Orange",
+      "Stems Greens"
+    ],
+    "heart": [
+      "Damask Rose",
+      "Rose",
+      "Rose Water",
+      "Iris"
+    ],
+    "base": [
+      "Ambroxan",
+      "Musk",
+      "Sandalwood",
+      "Woody Notes",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: La Vie Est Belle Rose Extraordinaire EDP",
+      "url": "https://www.chaosfragrances.com/products/la-vie-est-belle-rose-extraordinaire-edp"
+    }
+  },
+  {
+    "name": "Ser Al Malika",
+    "brand": "Lattafa",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Geranium"
+    ],
+    "heart": [
+      "Cardamom",
+      "Pepper"
+    ],
+    "base": [
+      "Cedar",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Lattafa Ser Al Malika EDP",
+      "url": "https://www.chaosfragrances.com/products/lattafa-ser-al-malika-edp"
+    }
+  },
+  {
+    "name": "Mambo for Women",
+    "brand": "Liz Claiborne",
+    "role": "original",
+    "year": 2001,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lavender",
+      "Lime",
+      "Lemon Verbena",
+      "Bergamot"
+    ],
+    "heart": [
+      "Cedar",
+      "Cinnamon",
+      "Orange Blossom",
+      "Lily-of-the-Valley",
+      "Rose",
+      "Caraway",
+      "Patchouli",
+      "Geranium"
+    ],
+    "base": [
+      "Sandalwood",
+      "Musk",
+      "Balsam Fir",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mambo EDP",
+      "url": "https://www.chaosfragrances.com/products/mambo-edp"
+    }
+  },
+  {
+    "name": "Rose",
+    "brand": "Mercedes-Benz",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Black Currant"
+    ],
+    "heart": [
+      "Rose",
+      "Magnolia",
+      "Elemi resin",
+      "Palisander Rosewood"
+    ],
+    "base": [
+      "Musk",
+      "Amber",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mercedes-benz Rose EDT",
+      "url": "https://www.chaosfragrances.com/products/mercedes-benz-rose-edt"
+    }
+  },
+  {
+    "name": "Missoni Women Eau de Parfum",
+    "brand": "Missoni",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Apple",
+      "Ginger"
+    ],
+    "heart": [
+      "Apple",
+      "Clary sage",
+      "Egyptian pelargonium",
+      "Jasmine",
+      "Musk"
+    ],
+    "base": [
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Missoni EDP",
+      "url": "https://www.chaosfragrances.com/products/missoni-edp"
+    }
+  },
+  {
+    "name": "Sensual Instinct",
+    "brand": "Montale",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Roasted Coffee Beans"
+    ],
+    "heart": [
+      "Praline",
+      "Rose"
+    ],
+    "base": [
+      "Oakmoss",
+      "Amber",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Montale Paris Sensual Instinct EDP",
+      "url": "https://www.chaosfragrances.com/products/montale-paris-sensual-instinct-edp"
+    }
+  },
+  {
+    "name": "Gold Fresh Couture",
+    "brand": "Moschino",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Mango",
+      "White Peach",
+      "Rhubarb Leaf",
+      "Mandarin Orange",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Orchid",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Vanilla",
+      "Musk",
+      "Akigalawood",
+      "Sandalwood",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Moschino Gold Fresh Couture EDP",
+      "url": "https://www.chaosfragrances.com/products/moschino-gold-fresh-couture-edp"
+    }
+  },
+  {
+    "name": "Nina Extra Rouge",
+    "brand": "Nina Ricci",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Raspberry",
+      "Black Currant",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Tea",
+      "Rose"
+    ],
+    "base": [
+      "Praline",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Nina Extra Rouge EDP",
+      "url": "https://www.chaosfragrances.com/products/nina-extra-rouge-edp"
+    }
+  },
+  {
+    "name": "Pure Grace Nude Rose",
+    "brand": "Philosophy",
+    "role": "alternative",
+    "year": 2017,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Green Notes",
+      "Dew Drop"
+    ],
+    "heart": [
+      "Rose Petals",
+      "Neroli",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Musk",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Philosophy Pure Grace Nude Rose EDT",
+      "url": "https://www.chaosfragrances.com/products/philosophy-pure-grace-nude-rose-edt"
+    }
+  },
+  {
+    "name": "Nero Assoluto",
+    "brand": "Roberto Cavalli",
+    "role": "original",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orchid",
+      "Citruses"
+    ],
+    "heart": [
+      "Vanilla"
+    ],
+    "base": [
+      "Ebony",
+      "Woody Notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Roberto Cavalli Nero Assoluto EDP",
+      "url": "https://www.chaosfragrances.com/products/roberto-cavalli-nero-assoluto-edp"
+    }
+  },
+  {
+    "name": "Capri",
+    "brand": "Vince Camuto",
+    "role": "original",
+    "year": 2015,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Citruses"
+    ],
+    "heart": [
+      "Violet",
+      "Peach Blossom"
+    ],
+    "base": [
+      "Musk",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Vince Camuto Capri EDP",
+      "url": "https://www.chaosfragrances.com/products/vince-camuto-capri-edp"
+    }
+  },
+  {
+    "name": "Black Opium Neon",
+    "brand": "Yves Saint Laurent",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Black Opium Neon EDP",
+      "url": "https://www.chaosfragrances.com/products/black-opium-neon-edp"
+    }
+  },
+  {
+    "name": "Epic",
+    "brand": "Amouage",
+    "role": "original",
+    "year": 2009,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pink Pepper",
+      "Olibanum",
+      "Saffron",
+      "Nutmeg",
+      "Cardamom",
+      "Caraway",
+      "Mace",
+      "Myrtle"
+    ],
+    "heart": [
+      "Myrrh",
+      "Geranium"
+    ],
+    "base": [
+      "Incense",
+      "Agarwood (Oud)",
+      "Leather",
+      "Castoreum",
+      "Patchouli",
+      "Cedar",
+      "Sandalowood",
+      "Styrax",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Amouage Epic EDP",
+      "url": "https://www.chaosfragrances.com/products/amouage-epic-edp"
+    }
+  },
+  {
+    "name": "Her Secret Temptation",
+    "brand": "Antonio Banderas",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pink Pepper",
+      "Neroli"
+    ],
+    "heart": [
+      "Iris",
+      "Rose",
+      "Jasmine"
+    ],
+    "base": [
+      "Sugar Cane",
+      "Patchouli",
+      "Amber",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Her Secret Temptation EDT",
+      "url": "https://www.chaosfragrances.com/products/her-secret-temptation-edt"
+    }
+  },
+  {
+    "name": "Club de Nuit Maleka",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lychee",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Orris"
+    ],
+    "base": [
+      "Praline",
+      "Sandalwood",
+      "Ambroxan"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Club de Nuit Maleka EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-club-de-nuit-maleka-edp"
+    }
+  },
+  {
+    "name": "La Rosa",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Black Currant",
+      "Pink Pepper",
+      "Bergamot"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Tuberose",
+      "Ylang-Ylang",
+      "Mimosa",
+      "Jasmine"
+    ],
+    "base": [
+      "Praline",
+      "Hazelnut",
+      "Tonka Bean",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf La Rosa EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-la-rosa-edp"
+    }
+  },
+  {
+    "name": "Le Femme",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Plum",
+      "Orange",
+      "Gardenia",
+      "Bergamot"
+    ],
+    "heart": [
+      "Jasmine",
+      "Saffron",
+      "Lily-of-the-Valley",
+      "Rose"
+    ],
+    "base": [
+      "Vanilla",
+      "Woody Notes",
+      "Patchouli",
+      "White Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Le Femme EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-le-femme-edp"
+    }
+  },
+  {
+    "name": "Le Parfait Azure",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Cardamom",
+      "Peach",
+      "Rose"
+    ],
+    "heart": [
+      "Jasmine",
+      "Osmanthus",
+      "Tuberose",
+      "Plum",
+      "Apple"
+    ],
+    "base": [
+      "Sandalwood",
+      "Vanilla",
+      "Tobacco"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Le Parfait Azure EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-le-parfait-azure-edp"
+    }
+  },
+  {
+    "name": "Tag Her",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Neroli",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Jasmine",
+      "Rose",
+      "Honeysuckle",
+      "Iris"
+    ],
+    "base": [
+      "Vanilla",
+      "Musk",
+      "Caramel",
+      "Labdanum"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf Tag Her EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-tag-her-edp"
+    }
+  },
+  {
+    "name": "The Pride Rose Oud",
+    "brand": "Armaf",
+    "role": "alternative",
+    "year": 2024,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pineapple",
+      "Tangerine",
+      "Litchi",
+      "Lemon"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Coconut",
+      "Orchid"
+    ],
+    "base": [
+      "Vanilla",
+      "Amber",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Armaf The Pride Rose Oud EDP",
+      "url": "https://www.chaosfragrances.com/products/armaf-the-pride-rose-oud-edp"
+    }
+  },
+  {
+    "name": "Bouquet de Hongrie",
+    "brand": "BDK Parfums",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pear",
+      "Strawberry",
+      "Cassis"
+    ],
+    "heart": [
+      "Turkish Rose",
+      "Jasmine Sambac",
+      "Lorenox"
+    ],
+    "base": [
+      "Musk",
+      "Amber",
+      "Cedar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bdk Bouquet de Hongrie EDP",
+      "url": "https://www.chaosfragrances.com/products/bdk-bouquet-de-hongrie-edp"
+    }
+  },
+  {
+    "name": "Boucheron Pour Femme",
+    "brand": "Boucheron",
+    "role": "original",
+    "year": 1988,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Marigold",
+      "Orange",
+      "Tangerine",
+      "Bitter Orange",
+      "Apricot",
+      "Basil",
+      "Asafoetida",
+      "Cassia",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heart": [
+      "Tuberose",
+      "Madagascar Ylang-Ylang",
+      "Orange Blossom",
+      "Jasmine",
+      "Narcissus",
+      "Geranium",
+      "Orris Root",
+      "Cedar",
+      "Lydia Broom",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Amber",
+      "Civet",
+      "Sandalwood",
+      "Benzoin",
+      "Indian Vanilla",
+      "Oakmoss",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Boucheron EDT",
+      "url": "https://www.chaosfragrances.com/products/boucheron-edt"
+    }
+  },
+  {
+    "name": "Splendida Magnolia Sensuel",
+    "brand": "Bvlgari",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tangerine",
+      "Orange Blossom"
+    ],
+    "heart": [
+      "Magnolia",
+      "Orange Blossom",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Tahitian Vanilla",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Bvlgari Splendida Magnolia Sensuel EDP",
+      "url": "https://www.chaosfragrances.com/products/bvlgari-splendida-magnolia-sensuel-edp"
+    }
+  },
+  {
+    "name": "Byblos",
+    "brand": "Byblos",
+    "role": "original",
+    "year": 1990,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Passionfruit",
+      "Pineapple",
+      "Black Currant",
+      "Cassia",
+      "Peach",
+      "Marigold",
+      "Grapefruit",
+      "Bergamot",
+      "Mandarin Orange"
+    ],
+    "heart": [
+      "Mimosa",
+      "Honeysuckle",
+      "Jasmine",
+      "Gardenia",
+      "Heliotrope",
+      "Violet",
+      "Lily-of-the-Valley",
+      "Ylang-Ylang",
+      "Lily",
+      "Orchid",
+      "Iris",
+      "Rose",
+      "Orris Root"
+    ],
+    "base": [
+      "Raspberry",
+      "Pepper",
+      "Vetiver",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Byblos EDT",
+      "url": "https://www.chaosfragrances.com/products/byblos-edt"
+    }
+  },
+  {
+    "name": "Happy Lemon Dulci",
+    "brand": "Chopard",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lemon",
+      "Bergamot",
+      "Mandarin orange",
+      "Shiso",
+      "Ginger"
+    ],
+    "heart": [
+      "Orange blossom",
+      "Apple",
+      "Mango",
+      "Cucumber"
+    ],
+    "base": [
+      "Mint",
+      "Woody notes"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Happy Chopard Lemon Dulci EDP",
+      "url": "https://www.chaosfragrances.com/products/happy-chopard-lemon-dulci-edp"
+    }
+  },
+  {
+    "name": "Fresh Linens",
+    "brand": "Clean",
+    "role": "original",
+    "year": 2018,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Clementine",
+      "Linen",
+      "Pear"
+    ],
+    "heart": [
+      "Lily",
+      "White Woods",
+      "Orchid"
+    ],
+    "base": [
+      "Musk",
+      "Skin",
+      "Sandalwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Clean Fresh Linens EDP",
+      "url": "https://www.chaosfragrances.com/products/clean-fresh-linens-edp"
+    }
+  },
+  {
+    "name": "Rain",
+    "brand": "Clean",
+    "role": "original",
+    "year": 2012,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Clean Rain EDP",
+      "url": "https://www.chaosfragrances.com/products/clean-rain-edp"
+    }
+  },
+  {
+    "name": "Skin",
+    "brand": "Clean",
+    "role": "original",
+    "year": 2012,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mountain Air",
+      "Lotus",
+      "Melon"
+    ],
+    "heart": [
+      "Dew Drop",
+      "Vanilla",
+      "Blue Rose"
+    ],
+    "base": [
+      "White Musk",
+      "Amberwood",
+      "Cashmere Wood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Clean Skin EDP",
+      "url": "https://www.chaosfragrances.com/products/clean-skin-edp"
+    }
+  },
+  {
+    "name": "Vanille Abricot",
+    "brand": "Comptoir Sud Pacifique",
+    "role": "original",
+    "year": 1993,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Apricot",
+      "Papaya",
+      "Jackfruit"
+    ],
+    "heart": [
+      "Apricot",
+      "Papaya",
+      "Jackfruit"
+    ],
+    "base": [
+      "Vanilla",
+      "Sugar"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Comptoir Sud Pacifique Vanille Abricot EDT",
+      "url": "https://www.chaosfragrances.com/products/comptoir-sud-pacifique-vanille-abricot-edt"
+    }
+  },
+  {
+    "name": "Le Parfum Bridal",
+    "brand": "Elie Saab",
+    "role": "original",
+    "year": 2023,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Orange Blossom",
+      "Mandarin Orange",
+      "Neroli"
+    ],
+    "heart": [
+      "Ylang-Ylang",
+      "Gardenia",
+      "Vanilla"
+    ],
+    "base": [
+      "Amber",
+      "Musk",
+      "Benzoin"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Elie Saab Le Parfum Bridal EDP",
+      "url": "https://www.chaosfragrances.com/products/elie-saab-le-parfum-bridal-edp"
+    }
+  },
+  {
+    "name": "Nirvana Bourbon",
+    "brand": "Elizabeth and James",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Tuberose"
+    ],
+    "heart": [
+      "Bourbon vanilla",
+      "Brazilian orange",
+      "Oak",
+      "Tuberose"
+    ],
+    "base": [
+      "Bourbon vanilla",
+      "Bourbon vetiver",
+      "Oak"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Nirvana Bourbon EDP",
+      "url": "https://www.chaosfragrances.com/products/nirvana-bourbon-edp"
+    }
+  },
+  {
+    "name": "Brisa Cubana",
+    "brand": "Escada",
+    "role": "original",
+    "year": 2024,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Lime",
+      "Mojito"
+    ],
+    "heart": [
+      "Mint"
+    ],
+    "base": [
+      "Mariposa Lily"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Escada Brisa Cubana EDT",
+      "url": "https://www.chaosfragrances.com/products/escada-brisa-cubana-edt"
+    }
+  },
+  {
+    "name": "Youth Dew",
+    "brand": "Estee Lauder",
+    "role": "original",
+    "year": 1953,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Cinnamon",
+      "Ginger",
+      "Tea",
+      "Magnolia",
+      "Grapefruit"
+    ],
+    "heart": [
+      "Carnation",
+      "Ylang-Ylang",
+      "Black Rose",
+      "Jasmine"
+    ],
+    "base": [
+      "Amber",
+      "Sandalwood",
+      "Patchouli",
+      "Vetiver"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Youth Dew EDP",
+      "url": "https://www.chaosfragrances.com/products/youth-dew-edp"
+    }
+  },
+  {
+    "name": "She Was An Anomaly",
+    "brand": "Etat Libre d'Orange",
+    "role": "original",
+    "year": 2019,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Green Tangerine"
+    ],
+    "heart": [
+      "Vanilla Orchid",
+      "Incense",
+      "Plum"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Etat Libre D'orange She Was An Anomaly EDP",
+      "url": "https://www.chaosfragrances.com/products/etat-libre-d-orange-she-was-an-anomaly-edp"
+    }
+  },
+  {
+    "name": "White Touch",
+    "brand": "Franck Olivier",
+    "role": "original",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Water Lily",
+      "Melon",
+      "Pear",
+      "Black Currant"
+    ],
+    "heart": [
+      "Jasmine",
+      "Artemisia",
+      "Freesia",
+      "Violet",
+      "Rose"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Franck Olivier White Touch EDP",
+      "url": "https://www.chaosfragrances.com/products/franck-olivier-white-touch-edp"
+    }
+  },
+  {
+    "name": "Ysatis",
+    "brand": "Givenchy",
+    "role": "original",
+    "year": 1984,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Aldehydes",
+      "Ylang-Ylang",
+      "Orange Blossom",
+      "Galbanum",
+      "Brazilian Rosewood",
+      "Coconut",
+      "Bergamot",
+      "Mandarin Orange",
+      "Citruses"
+    ],
+    "heart": [
+      "Tuberose",
+      "Jasmine",
+      "Narcissus",
+      "Carnation",
+      "Rum",
+      "Iris",
+      "Rose"
+    ],
+    "base": [
+      "Honey",
+      "Civet",
+      "Oakmoss",
+      "Sandalwood",
+      "Cloves",
+      "Amber",
+      "Patchouli",
+      "Musk",
+      "Vetiver",
+      "Laurels",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Ysatis EDT",
+      "url": "https://www.chaosfragrances.com/products/ysatis-edt"
+    }
+  },
+  {
+    "name": "Aqua Allegoria Flora Salvaggia",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Watery Notes",
+      "Violet",
+      "Melon",
+      "Wildflowers"
+    ],
+    "heart": [
+      "Solar Notes",
+      "Jasmine",
+      "Orange Blossom"
+    ],
+    "base": [
+      "Violet",
+      "Iris",
+      "White Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Aqua Allegoria Flora Salvaggia EDT",
+      "url": "https://www.chaosfragrances.com/products/aqua-allegoria-flora-salvaggia-edt"
+    }
+  },
+  {
+    "name": "Aqua Allegoria Orange Soleia",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 2020,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Blood Orange",
+      "Bergamot",
+      "Pink Pepper"
+    ],
+    "heart": [
+      "Petitgrain",
+      "Mint"
+    ],
+    "base": [
+      "Musk",
+      "Tonka Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Aqua Allegoria Orange Soleia EDT",
+      "url": "https://www.chaosfragrances.com/products/aqua-allegoria-orange-soleia-edt"
+    }
+  },
+  {
+    "name": "Aqua Allegoria Pera Granita",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Lemon",
+      "Bergamot"
+    ],
+    "heart": [
+      "Pear",
+      "Orange blossom",
+      "Osmanthus",
+      "Hedione"
+    ],
+    "base": [
+      "White musk",
+      "Cedar",
+      "Moss"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Aqua Allegoria Pera Granita EDT",
+      "url": "https://www.chaosfragrances.com/products/aqua-allegoria-pera-granita-edt"
+    }
+  },
+  {
+    "name": "Samsara Eau de Toilette",
+    "brand": "Guerlain",
+    "role": "original",
+    "year": 1989,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Published notes have not been added yet.",
+    "source": {
+      "name": "Chaos Fragrances: Samsara EDT",
+      "url": "https://www.chaosfragrances.com/products/samsara-edt"
+    }
+  },
+  {
+    "name": "1981",
+    "brand": "Guess",
+    "role": "original",
+    "year": 2017,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Violet",
+      "Ambrette (Musk Mallow)"
+    ],
+    "heart": [
+      "Pear",
+      "Sandalwood",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Cedar",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Guess 1981 EDT",
+      "url": "https://www.chaosfragrances.com/products/guess-1981-edt-2"
+    }
+  },
+  {
+    "name": "Kelly Caleche",
+    "brand": "Hermes",
+    "role": "original",
+    "year": 2007,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Grapefruit",
+      "Narcissus",
+      "Lily-of-the-Valley"
+    ],
+    "heart": [
+      "Rose",
+      "Mimosa",
+      "Tuberose"
+    ],
+    "base": [
+      "Leather",
+      "Iris"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Kelly Caleche EDT",
+      "url": "https://www.chaosfragrances.com/products/kelly-caleche-edt"
+    }
+  },
+  {
+    "name": "Halloween Blue Drop",
+    "brand": "Jesus del Pozo",
+    "role": "original",
+    "year": 2012,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Citruses",
+      "Green Apple",
+      "Lavender"
+    ],
+    "heart": [
+      "White Flowers",
+      "Violet",
+      "Jasmine"
+    ],
+    "base": [
+      "Musk",
+      "Spices",
+      "Amber",
+      "Cinnamon"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Halloween Blue Drop EDT",
+      "url": "https://www.chaosfragrances.com/products/halloween-blue-drop-edt"
+    }
+  },
+  {
+    "name": "Woman In Red",
+    "brand": "Mercedes-Benz",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Pistachio",
+      "Pear",
+      "Mandarin Orange",
+      "Cherry Blossom"
+    ],
+    "heart": [
+      "Jasmine",
+      "Gardenia"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Sandalwood",
+      "Benzoin",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Mercedes-benz Woman In Red EDP",
+      "url": "https://www.chaosfragrances.com/products/mercedes-benz-woman-in-red-edp"
+    }
+  },
+  {
+    "name": "Crazy In Love",
+    "brand": "Montale",
+    "role": "original",
+    "year": 2021,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Wild Rose",
+      "Violet Leaves"
+    ],
+    "heart": [
+      "Saffron",
+      "Brown sugar"
+    ],
+    "base": [
+      "Amber",
+      "Vanilla Bean"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Montale Paris Crazy In Love EDP",
+      "url": "https://www.chaosfragrances.com/products/montale-paris-crazy-in-love-edp"
+    }
+  },
+  {
+    "name": "Dark Purple",
+    "brand": "Montale",
+    "role": "original",
+    "year": 2011,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Plum",
+      "Orange"
+    ],
+    "heart": [
+      "Rose",
+      "Red Berries",
+      "Patchouli",
+      "Geranium"
+    ],
+    "base": [
+      "Musk",
+      "Teak Wood",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Montale Paris Dark Purple EDP",
+      "url": "https://www.chaosfragrances.com/products/montale-paris-dark-purple-edp"
+    }
+  },
+  {
+    "name": "Vanille Absolu",
+    "brand": "Montale",
+    "role": "original",
+    "year": 2008,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Bergamot",
+      "Herbal notes",
+      "Oud",
+      "Pepper",
+      "Vanille"
+    ],
+    "heart": [
+      "Oud",
+      "Patchouli",
+      "Tobacco",
+      "Vanila",
+      "Vetiver"
+    ],
+    "base": [
+      "Sandalwood",
+      "Vanilla",
+      "Vanilla sugar",
+      "Vanille",
+      "White musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Montale Paris Vanille Absolu EDP",
+      "url": "https://www.chaosfragrances.com/products/montale-paris-vanille-absolu-edp"
+    }
+  },
+  {
+    "name": "Cerruti 1881 Pour Femme",
+    "brand": "Nino Cerruti",
+    "role": "original",
+    "year": 1995,
+    "concentration": "EDT",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mimosa",
+      "Iris",
+      "Rose",
+      "Freesia",
+      "Violet",
+      "Lily-of-the-Valley",
+      "Jasmine",
+      "Bergamot"
+    ],
+    "heart": [
+      "Chamomile",
+      "Iris",
+      "Narcissus",
+      "Galbanum",
+      "Geranium",
+      "Coriander",
+      "Jasmine",
+      "Brazilian Rosewood",
+      "Orange Blossom",
+      "Tuberose"
+    ],
+    "base": [
+      "Musk",
+      "Sandalwood",
+      "Cedar",
+      "Vanilla",
+      "Amber"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Cerruti 1881 EDT",
+      "url": "https://www.chaosfragrances.com/products/cerruti-1881-edt"
+    }
+  },
+  {
+    "name": "Candy Kiss",
+    "brand": "Prada",
+    "role": "original",
+    "year": 2016,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Musk"
+    ],
+    "heart": [
+      "Musk",
+      "Orange blossom"
+    ],
+    "base": [
+      "Musk",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Prada Candy Kiss EDP",
+      "url": "https://www.chaosfragrances.com/products/prada-candy-kiss-edp"
+    }
+  },
+  {
+    "name": "Layuqawam Orchid Prairie",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 2013,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Floral Notes",
+      "Rose",
+      "Geranium"
+    ],
+    "heart": [
+      "Agarwood (Oud)",
+      "Cashmeran",
+      "Coumarin"
+    ],
+    "base": [
+      "Agarwood (Oud)",
+      "Musk",
+      "Amber",
+      "Vanilla"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Rasasi Layuqawam Orchid Prairie EDP",
+      "url": "https://www.chaosfragrances.com/products/rasasi-layuqawam-orchid-prairie-edp"
+    }
+  },
+  {
+    "name": "Jontue",
+    "brand": "Revlon",
+    "role": "original",
+    "year": 1976,
+    "concentration": "Cologne",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Chamomile",
+      "Gardenia",
+      "Cypress",
+      "Bergamot",
+      "Rose"
+    ],
+    "heart": [
+      "Mimosa",
+      "Tuberose",
+      "Ylang-Ylang",
+      "Sage",
+      "Geranium"
+    ],
+    "base": [
+      "Oakmoss",
+      "Vetiver",
+      "Benzoin",
+      "Musk",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Jontue COLOGNE",
+      "url": "https://www.chaosfragrances.com/products/jontue-cologne"
+    }
+  },
+  {
+    "name": "B.a.d. Femme",
+    "brand": "Maison Alhambra",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Almond",
+      "Coffee",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Jasmine Sambac",
+      "Orange Blossom",
+      "Bulgarian Rose",
+      "Tuberose",
+      "Orris"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Praline",
+      "Cacao",
+      "Cashmere Wood",
+      "Sandalwood",
+      "Vanilla",
+      "Cedar",
+      "Amber",
+      "Musk",
+      "Patchouli",
+      "Cinnamon"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Maison Alhambra B.a.d. Femme EDP",
+      "url": "https://www.chaosfragrances.com/products/maison-alhambra-b-a-d-femme-edp"
+    }
+  },
+  {
+    "name": "Classy Chic Girl",
+    "brand": "Fragrance World",
+    "role": "alternative",
+    "year": 2020,
+    "concentration": "",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Almond",
+      "Coffee",
+      "Bergamot",
+      "Lemon"
+    ],
+    "heart": [
+      "Orange Blossom",
+      "Tuberose",
+      "Jasmine",
+      "Rose"
+    ],
+    "base": [
+      "Tonka Bean",
+      "Cinnamon",
+      "Vanilla",
+      "Praline",
+      "Cedar",
+      "Amber",
+      "Cacao",
+      "Patchouli",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Fragrance World Classy Chic Girl",
+      "url": "https://www.chaosfragrances.com/products/fragrance-world-classy-chic-girl"
+    }
+  },
+  {
+    "name": "Rawaa",
+    "brand": "Al Haramain",
+    "role": "alternative",
+    "year": 2018,
+    "concentration": "",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Almond",
+      "Coffee"
+    ],
+    "heart": [
+      "Jasmine",
+      "Tuberose",
+      "Orris"
+    ],
+    "base": [
+      "Cacao Pod",
+      "Vanilla",
+      "Tonka Bean",
+      "Sandalwood"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Al Haramain Perfumes Rawaa",
+      "url": "https://www.chaosfragrances.com/products/al-haramain-perfumes-rawaa"
+    }
+  },
+  {
+    "name": "Daarej pour Femme",
+    "brand": "Rasasi",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "EDP",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Peach",
+      "Orange",
+      "Green Notes",
+      "Bergamot"
+    ],
+    "heart": [
+      "Heliotrope",
+      "Orchid",
+      "Tuberose",
+      "Jasmine",
+      "Lily-of-the-Valley"
+    ],
+    "base": [
+      "Caramel",
+      "Vetiver",
+      "Musk",
+      "Sandalwood",
+      "Amber",
+      "Patchouli"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: Rasasi Daarej pour Femme EDP",
+      "url": "https://www.chaosfragrances.com/products/rasasi-daarej-pour-femme"
+    }
+  },
+  {
+    "name": "Venomous Rose",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 2021,
+    "concentration": "",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Chaos Fragrances lists these notes without top, heart and base layers, so they are shown as one list.",
+    "source": {
+      "name": "Chaos Fragrances: The Dua Brand Venomous Rose",
+      "url": "https://www.chaosfragrances.com/products/the-dua-brand-venomous-rose"
+    },
+    "flat": [
+      "Damask Rose",
+      "Grasse Rose",
+      "Tolu Balsam",
+      "Tonka Bean",
+      "Cashmeran",
+      "Vanilla",
+      "Orange Blossom",
+      "Bitter Orange",
+      "Lemon",
+      "Sandalwood",
+      "Heliotrope",
+      "Almond"
+    ]
+  },
+  {
+    "name": "Fleur de Femme",
+    "brand": "La Rive",
+    "role": "alternative",
+    "year": 2016,
+    "concentration": "",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Almond",
+      "Sour Cherry",
+      "Bitter Orange",
+      "Peach"
+    ],
+    "heart": [
+      "Sandalwood",
+      "Jasmine",
+      "Neroli",
+      "Patchouli",
+      "Rose",
+      "Cedar"
+    ],
+    "base": [
+      "Vanilla",
+      "Tonka Bean",
+      "Musk"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: La Rive Fleur de Femme",
+      "url": "https://www.chaosfragrances.com/products/la-rive-fleur-de-femme"
+    }
+  },
+  {
+    "name": "Veyra",
+    "brand": "Maison Asrar",
+    "role": "alternative",
+    "year": 2026,
+    "concentration": "EDP",
+    "gender": "Unisex",
+    "size": "",
+    "tier": "Not rated",
+    "top": [
+      "Mandarin",
+      "Pomegranate",
+      "Italian Bergamot",
+      "Blackcurrant"
+    ],
+    "heart": [
+      "Bulgarian Rose",
+      "Magnolia",
+      "Caramel",
+      "Lily Of The Valley"
+    ],
+    "base": [
+      "Vanilla",
+      "Ambergris Scented",
+      "Peach",
+      "Ambrette"
+    ],
+    "accords": [],
+    "season": [],
+    "notesNote": "Notes as listed by Chaos Fragrances.",
+    "source": {
+      "name": "Chaos Fragrances: MAISON ASRAR Veyra",
+      "url": "https://www.chaosfragrances.com/products/maison-asrar-veyra"
+    }
+  },
+  {
+    "name": "Attraction Floral",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 2025,
+    "concentration": "Extrait",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Chaos Fragrances lists these notes without top, heart and base layers, so they are shown as one list.",
+    "source": {
+      "name": "Chaos Fragrances: The Dua Brand Attraction Floral",
+      "url": "https://www.chaosfragrances.com/products/attraction-floral"
+    },
+    "flat": [
+      "Bergamot",
+      "Coconut Water",
+      "Blackcurrant Bud Absolute From France",
+      "Rose Essential",
+      "Centifolia Rose Absolute From Grasse",
+      "Iris Concrete From China & Morocco",
+      "Madagascar Ylang-Ylang",
+      "Indian Jasmine Sambac Absolute",
+      "Virginia Cedarwood",
+      "Solar Accord",
+      "Ambrette Absolute From Ecuador & Peru",
+      "Sinfonide",
+      "Vegan Ambrettolide"
+    ]
+  },
+  {
+    "name": "Life Is Beautiful: Extraordinary Rose",
+    "brand": "The Dua Brand",
+    "role": "alternative",
+    "year": 0,
+    "concentration": "Extrait",
+    "gender": "Women",
+    "size": "",
+    "tier": "Not rated",
+    "top": [],
+    "heart": [],
+    "base": [],
+    "accords": [],
+    "season": [],
+    "notesNote": "Chaos Fragrances lists these notes without top, heart and base layers, so they are shown as one list.",
+    "source": {
+      "name": "Chaos Fragrances: The Dua Brand Life Is Beautiful: Extraordinary Rose",
+      "url": "https://www.chaosfragrances.com/products/the-dua-brand-life-is-beautiful-extraordinary-rose"
+    },
+    "flat": [
+      "Rose Water",
+      "Rose Accord",
+      "Rose Damascena Absolute",
+      "Iris",
+      "Woody Musk"
+    ]
   }
 ]
