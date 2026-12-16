@@ -3480,7 +3480,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 2024,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
@@ -8947,9 +8947,9 @@
   "brand": "Gucci",
   "role": "original",
   "year": 2022,
-  "concentration": "EDT",
+  "concentration": "",
   "gender": "Men",
-  "size": "10 / 30 / 50 / 90 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Juniper",
@@ -8989,10 +8989,7 @@
    "Gucci Guilty Pour Homme Parfum"
   ],
   "seasonSource": "FragranceX",
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/gucci-guilty-pour-femme-edt"
-  }
+  "perfumer": ""
  },
  {
   "name": "Sotoor Taa",
@@ -10267,9 +10264,9 @@
   "brand": "Roja Parfums",
   "role": "original",
   "year": 2022,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -10322,7 +10319,11 @@
   },
   "aliases": [
    "Apex Parfum"
-  ]
+  ],
+  "factsSource": {
+   "name": "Roja Parfums official store",
+   "url": "https://rojaparfums.com/products/apex-pour-homme"
+  }
  },
  {
   "name": "Imperium X",
@@ -33445,7 +33446,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 2024,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
   "tier": "Not rated",
@@ -36162,7 +36163,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "30 / 50 / 75 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Grapefruit",
@@ -36186,10 +36187,7 @@
    "name": "Chaos Fragrances: Dolce & Gabbana The One for Men EDP",
    "url": "https://www.chaosfragrances.com/products/dolce-gabbana-the-one-edp"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/dolce-gabbana-the-one-edp-for-women"
-  }
+  "perfumer": ""
  },
  {
   "name": "1 And Only",
@@ -38008,7 +38006,8 @@
   "source": {
    "name": "Chaos Fragrances: Roja Elysium Pour Homme Eau de Parfum",
    "url": "https://www.chaosfragrances.com/products/roja-elysium-edp"
-  }
+  },
+  "perfumer": ""
  },
  {
   "name": "Nirvana",
@@ -47581,7 +47580,7 @@
   "year": 2019,
   "concentration": "Parfum",
   "gender": "Men",
-  "size": "75 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Lavender",
@@ -47622,10 +47621,7 @@
   "longevity": "8+ hours",
   "perfSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "factsSource": {
-   "name": "Roja Parfums official store",
-   "url": "https://rojaparfums.com/products/danger-femme-parfum"
-  }
+  "perfumer": ""
  },
  {
   "name": "Sportivo",
@@ -70561,7 +70557,7 @@
   "year": 2010,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "100 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Passionfruit",
@@ -70587,10 +70583,7 @@
    "name": "Chaos Fragrances: 212 Vip EDP",
    "url": "https://www.chaosfragrances.com/products/212-vip-edp"
   },
-  "factsSource": {
-   "name": "JustMyLook",
-   "url": "https://www.justmylook.com/products/carolina-herrera-212-vip-men-eau-de-toilette-100ml"
-  }
+  "perfumer": ""
  },
  {
   "name": "Miracle",
@@ -71034,7 +71027,7 @@
   "year": 1990,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "10 / 30 / 50 / 100 / 200 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Lavender",
@@ -71067,10 +71060,7 @@
    "name": "Chaos Fragrances: Eternity EDP",
    "url": "https://www.chaosfragrances.com/products/eternity-edp-2"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/calvin-klein-eternity-edt-for-men"
-  }
+  "perfumer": ""
  },
  {
   "name": "Ange Ou Demon Le Secret",
@@ -72053,7 +72043,7 @@
   "year": 2003,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "50 / 100 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Almond",
@@ -72078,10 +72068,7 @@
    "name": "Chaos Fragrances: Burberry Brit EDP",
    "url": "https://www.chaosfragrances.com/products/burberry-brit-edp"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/burberry-brit-edt-for-men"
-  }
+  "perfumer": ""
  },
  {
   "name": "Weekend for Women",
@@ -81390,7 +81377,7 @@
   "year": 2006,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "100 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Neroli",
@@ -81421,10 +81408,7 @@
    "name": "Chaos Fragrances: Prada Amber EDP",
    "url": "https://www.chaosfragrances.com/products/prada-amber-edp"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/prada-amber-pour-homme-edt"
-  }
+  "perfumer": ""
  },
  {
   "name": "Paradiso Assoluto",
@@ -85276,7 +85260,7 @@
   "year": 0,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "100 ml",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Peach",
@@ -85306,10 +85290,7 @@
    "name": "Chaos Fragrances: Rasasi Daarej pour Femme EDP",
    "url": "https://www.chaosfragrances.com/products/rasasi-daarej-pour-femme"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/rasasi-daarej-extrait-edp-pour-homme"
-  }
+  "perfumer": ""
  },
  {
   "name": "Venomous Rose",
@@ -90155,15 +90136,28 @@
   "gender": "",
   "size": "20 / 35 / 60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Bergamot",
+   "Sicilian Mandarin",
+   "Juniper"
+  ],
+  "heart": [
+   "Pepper",
+   "Rosemary",
+   "Brazilian Rosewood"
+  ],
+  "base": [
+   "Musk",
+   "Incense",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed by La Ree Fragrances official store.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/shades-of-blue-him"
   },
   "factsSource": {
    "name": "La Ree Fragrances official store",
@@ -96987,9 +96981,9 @@
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 0,
-  "concentration": "EDP",
-  "gender": "Women",
-  "size": "100 ml",
+  "concentration": "",
+  "gender": "",
+  "size": "",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -97001,10 +96995,7 @@
    "name": "Dupe Archive brand dupe list",
    "url": "https://dupearchive.com/perfume/maison-alhambra-kismet-for-men"
   },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/maison-alhambra-kismet-edp-for-women"
-  }
+  "perfumer": ""
  },
  {
   "name": "Nouveau Monde",
@@ -102134,9 +102125,9 @@
   "brand": "Jean Paul Gaultier",
   "role": "original",
   "year": 0,
-  "concentration": "Parfum",
-  "gender": "Women",
-  "size": "50 / 80 ml",
+  "concentration": "",
+  "gender": "",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -102169,10 +102160,7 @@
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/jean-paul-gaultier-scandal-absolu-parfum-for-women"
-  }
+  "perfumer": ""
  },
  {
   "name": "King",
@@ -128954,9 +128942,9 @@
   "brand": "Afnan",
   "role": "alternative",
   "year": 0,
-  "concentration": "EDP",
-  "gender": "Men",
-  "size": "100 ml",
+  "concentration": "",
+  "gender": "",
+  "size": "",
   "tier": "Not rated",
   "top": [
    "Apple",
@@ -128980,10 +128968,7 @@
    "name": "Afnan official store",
    "url": "https://afnan.com/products/ornament-pour-homme"
   },
-  "factsSource": {
-   "name": "Afnan official store",
-   "url": "https://afnan.com/products/ornament-pour-homme"
-  }
+  "perfumer": ""
  },
  {
   "name": "Shaghaf Oud Aswad",
