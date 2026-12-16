@@ -985,11 +985,32 @@ const autoTake = (f) => {
   return { title: TAKE_TITLES[h % TAKE_TITLES.length], text: t };
 };
 const reviewBox = (f) => { const r = f.review || autoTake(f); return r ? `<section class="dv-panel take"><h2><span class="take-k">Quick take</span> ${esc(r.title)}</h2><p class="take-t">${esc(r.text)}</p></section>` : ''; };
-const noteTag = (n) => { const v = norm(n); return tagA('note', v.charAt(0).toUpperCase() + v.slice(1)).replace(/>[^<]*<\/a>$/, `>${esc(n)}</a>`); };
+// ---------- Note icons + note pages ----------
+const NOTE_ICONS = [
+  [/bergamot|lemon|citron|lime|yuzu|citrus|grapefruit|verbena|lemongrass|calamansi|kumquat/, '🍋'], [/orange|mandarin|tangerine|clementine|neroli|petitgrain|blossom of orange/, '🍊'],
+  [/apple/, '🍏'], [/pear/, '🍐'], [/peach|apricot|nectarine/, '🍑'], [/cherry/, '🍒'], [/strawberr|raspberr|berr|cassis|blackcurrant|currant/, '🍓'], [/pineapple/, '🍍'], [/coconut/, '🥥'], [/melon|watermelon/, '🍈'], [/grape|wine|cognac|rum|whisk|bourbon|liquor|champagne|gin\b/, '🍷'], [/plum|fig|date|prune|fruit|lychee|mango|passion|guava|pomegranate|banana|quince/, '🍇'],
+  [/rosemary/, '🌿'], [/rosewood/, '🌲'], [/rose/, '🌹'], [/jasmine|tuberose|gardenia|orange blossom|ylang|frangipani|magnolia|lily|honeysuckle|white flower/, '🌼'], [/lavender|lavandin|violet|iris|orris|lilac|heliotrope|wisteria/, '💜'], [/peony|freesia|geranium|orchid|carnation|mimosa|osmanthus|hibiscus|flower|floral|cyclamen|lotus|narcissus|daffodil|tulip|sakura|cherry blossom|marigold|chamomile/, '🌸'],
+  [/vanilla|tonka|benzoin/, '🍦'], [/caramel|praline|toffee|sugar|honey|candy|marshmallow|cotton candy|meringue|dulce|syrup|maple/, '🍯'], [/chocolate|cacao|cocoa/, '🍫'], [/coffee|espresso/, '☕'], [/tea\b|matcha|mate/, '🍵'], [/almond|pistachio|hazelnut|nut|chestnut|walnut|coconut/, '🌰'], [/milk|cream|butter|rice|bread|biscuit|cake|cookie|pastry|croissant|lactonic/, '🥛'],
+  [/cinnamon|cardamom|clove|nutmeg|ginger|pepper|saffron|spice|cumin|anise|star anise|coriander|chili|pimento|caraway|juniper/, '🌶️'],
+  [/oud|agarwood/, '🪵'], [/cedar|sandalwood|wood|guaiac|vetiver|birch|cypress|pine|fir|cashmeran|akigalawood|ebony|teak|oak|papyrus|haitian|cypriol|rosewood|palo santo|hinoki/, '🌲'],
+  [/patchouli|moss|oakmoss|mint|basil|sage|rosemary|thyme|herb|green|leaf|leaves|grass|tea leaf|galbanum|fern|tobacco leaf|violet leaf|artemisia|davana|clary|tarragon|bamboo|ivy|fig leaf/, '🌿'], [/tobacco/, '🍂'],
+  [/incense|olibanum|frankincense|myrrh|smoke|smoky|resin|labdanum|elemi|copal|styrax|opoponax|birch tar|cade/, '🔥'],
+  [/amber|ambergris|ambroxan|ambrette|ambrox/, '🟠'], [/musk|musc|cashmere|skin|powder|aldehyde|soap|clean|cotton|linen|iso e|cetalox|lorenox|ozonic/, '☁️'],
+  [/leather|suede|saddle/, '👜'], [/sea|marine|aquatic|water|salt|ozone|calone|rain|ocean|algae/, '🌊'], [/mineral|metal|flint|stone|ink|gun/, '💎'],
+];
+const noteIcon = (n) => { const k = n.toLowerCase(); for (const [re, ic] of NOTE_ICONS) if (re.test(k)) return ic; return null; };
+const NOTE_MAP = new Map();
+for (const f of F) for (const n of new Set(f.allNotes)) { const k = norm(n); if (!NOTE_MAP.has(k)) NOTE_MAP.set(k, { label: n, list: new Set() }); NOTE_MAP.get(k).list.add(f); }
+const noteSlug = (k) => slugify(k);
+const NOTE_PAGES = [...NOTE_MAP.entries()].filter(([k, v]) => v.list.size >= 3 && noteSlug(k));
+const NOTE_PAGE_SET = new Set(NOTE_PAGES.map(([k]) => k));
+const noteHref = (n) => { const k = norm(n); return NOTE_PAGE_SET.has(k) ? `/note/${noteSlug(k)}/` : fq('note', k.charAt(0).toUpperCase() + k.slice(1)); };
+const noteTile = (n) => { const ic = noteIcon(n); const label = n.replace(/^./, (c) => c.toUpperCase()); return `<a class="nt" href="${esc(noteHref(n))}"${NOTE_PAGE_SET.has(norm(n)) ? '' : ' rel="nofollow"'} title="Fragrances with ${esc(label)}"><span class="nt-i${ic ? '' : ' nt-x'}" aria-hidden="true">${ic || esc(label.charAt(0).toUpperCase())}</span><span class="nt-l">${esc(label)}</span></a>`; };
+const noteTag = noteTile;
 const pyramid = (f) =>
   f.flat.length
-    ? `<div class="hh-tags">${f.flat.map((n) => noteTag(n)).join('')}</div>`
-    : [['Top notes', f.top], ['Heart notes', f.heart], ['Base notes', f.base]].filter(([, a]) => a.length).map(([k, a]) => `<h3 class="nl">${k}</h3><div class="hh-tags">${a.map((n) => noteTag(n)).join('')}</div>`).join('');
+    ? `<div class="nt-grid">${f.flat.map((n) => noteTile(n)).join('')}</div>`
+    : [['Top notes', f.top], ['Heart notes', f.heart], ['Base notes', f.base]].filter(([, a]) => a.length).map(([k, a]) => `<h3 class="nl">${k}</h3><div class="nt-grid">${a.map((n) => noteTile(n)).join('')}</div>`).join('');
 // ---------- Share cards (1200x630) ----------
 const OG_SPECS = [];
 const ogSpec = (f) => {
@@ -1100,8 +1121,29 @@ for (const p of PAIRS) {
   write(`compare/${pairSlug(a, b)}`, page({ title: `${a.full} vs ${b.full}: Notes Comparison | ${cfg.siteName}`, desc: `${a.full} vs ${b.full} compared side by side: ${p.main != null ? mainTxt(p) + ', ' : ''}concentration, gender and price tier.`, url: `/compare/${pairSlug(a, b)}/`, wide: true, scripts: cmpScripts({ a: a.slug, b: b.slug }), body: cmpShell(`${a.full} vs. ${b.full} Comparison`, staticTable(a, b), cloneTabs(a, b)), crumbs: [['Home', '/'], ['Compare', '/compare/'], [`${a.name} vs ${b.name}`, `/compare/${pairSlug(a, b)}/`]] }));
 }
 
+for (const [k, v] of NOTE_PAGES) {
+  const label = v.label.replace(/^./, (c) => c.toUpperCase());
+  const list = [...v.list].sort((a, b) => (b.pairs || []).length + (b.origs || []).length - (a.pairs || []).length - (a.origs || []).length || a.full.localeCompare(b.full));
+  const nO = list.filter((f) => f.role === 'original').length;
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/notes/">Notes</a> / ${esc(label)}</nav>
+<span class="pill">NOTE</span><h1><span class="nt-h" aria-hidden="true">${noteIcon(label) || ''}</span> Fragrances with ${esc(label)}</h1>
+<p class="lead">${list.length} fragrances in our database list ${esc(label.toLowerCase())} as a note: ${nO} originals and ${list.length - nO} dupes or alternatives. Notes are as published by the sources named on each page. We have not tested them.</p>
+<p><a class="btn" href="${esc(fq('note', k.charAt(0).toUpperCase() + k.slice(1)))}" rel="nofollow">Filter by ${esc(label)} in the database</a></p>
+<div class="hh-list hh-preview brand-list">${list.map(houseRow).join('\n')}</div>
+${disclosureBox}`;
+  write(`note/${noteSlug(k)}`, page({ title: `Fragrances with ${label}: Originals and Dupes | ${cfg.siteName}`, desc: `${list.length} perfumes and colognes with ${label.toLowerCase()} in their published notes, including designer originals and affordable dupes.`, url: `/note/${noteSlug(k)}/`, body, crumbs: [['Home', '/'], ['Notes', '/notes/'], [label, `/note/${noteSlug(k)}/`]] }));
+}
+{
+  const sorted = [...NOTE_PAGES].sort((a, b) => b[1].list.size - a[1].list.size);
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Notes</nav>
+<span class="pill">NOTES</span><h1>Browse Fragrances by Note</h1>
+<p class="lead">Pick a note to see every original and dupe in our database that lists it. Numbers show how many fragrances list each note.</p>
+<div class="nt-grid nt-big">${sorted.map(([k, v]) => noteTile(v.label).replace('</span></a>', ` <small>${v.list.size}</small></span></a>`)).join('')}</div>
+${disclosureBox}`;
+  write('notes', page({ title: `Fragrance Notes: Browse Perfumes and Dupes by Note | ${cfg.siteName}`, desc: `Browse ${sorted.length} fragrance notes, from bergamot to vanilla, and see the originals and dupes that list each one.`, url: '/notes/', body, crumbs: [['Home', '/'], ['Notes', '/notes/']] }));
+}
 // ---- sitemap, robots, headers ----
-const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
+const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/notes/', ...NOTE_PAGES.map(([k]) => `/note/${noteSlug(k)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
 fs.writeFileSync(path.join(root, 'tools', 'og-cards.json'), JSON.stringify(OG_SPECS));
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${cfg.domain}${u}</loc><lastmod>${published}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n# Filtered and pre-filled tool views are the same page as /database/ and /compare/\nDisallow: /database/?\nDisallow: /compare/?\nSitemap: ${cfg.domain}/sitemap.xml\n`);

@@ -419,3 +419,14 @@ h3.nl{font-size:15px;margin:14px 0 6px;color:var(--accent2)}
 @media(max-width:560px){.vs-hero img,.vs-hero svg{max-height:170px}}
 .ody-card{padding:16px;text-align:center}.ody-img{display:flex;justify-content:center;height:130px;margin-bottom:10px}.ody-img img,.ody-img svg{height:100%;width:auto;max-width:100%;object-fit:contain}.ody-card b{display:block;margin-bottom:4px}
 .qa h2{font-size:1.15rem;margin:0 0 .4rem}.qa .qa-a{font-size:1.05rem;line-height:1.5;margin:0 0 .4rem}
+
+.nt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:10px;margin:8px 0 14px}
+.nt{display:flex;flex-direction:column;align-items:center;gap:6px;text-decoration:none;color:inherit;padding:8px 4px;border-radius:12px;transition:background .15s,transform .15s}
+.nt:hover,.nt:focus-visible{background:#25344a;transform:translateY(-1px)}
+.nt-i{width:54px;height:54px;border-radius:14px;background:#1a2638;border:1px solid #2c3d57;display:flex;align-items:center;justify-content:center;font-size:28px;line-height:1}
+.nt-x{font-size:22px;font-weight:700;color:#a8e8cf}
+.nt-l{font-size:12.5px;text-align:center;line-height:1.25;color:#cfd8e6}
+.nt-l small{display:block;color:#8a97ab;font-size:11px}
+.nt:hover .nt-l{color:#a8e8cf}
+.nt-big{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+.nt-h{font-size:.9em}
