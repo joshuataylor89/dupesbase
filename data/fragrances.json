@@ -33639,39 +33639,6 @@
   }
  },
  {
-  "name": "Expressions III Trois",
-  "brand": "North Stag",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "Extrait",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Citron",
-   "Calabrian Bergamot",
-   "Sicilian Orange"
-  ],
-  "heart": [
-   "Tunisian Neroli",
-   "Nigerian Ginger",
-   "Ceylon Cinnamon"
-  ],
-  "base": [
-   "Chinese Black Tea",
-   "Ambroxan",
-   "Guaiac Wood",
-   "Olibanum"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: North Stag Expressions III Trois Extrait",
-   "url": "https://www.chaosfragrances.com/products/north-stag-expressions-iii-trois-extrait"
-  }
- },
- {
   "name": "Hawas Kobra",
   "brand": "Rasasi",
   "role": "alternative",
@@ -104884,20 +104851,37 @@
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citron",
+   "Calabrian Bergamot",
+   "Sicilian Orange"
+  ],
+  "heart": [
+   "Tunisian Neroli",
+   "Nigerian Ginger",
+   "Ceylon Cinnamon"
+  ],
+  "base": [
+   "Chinese Black Tea",
+   "Ambroxan",
+   "Guaiac Wood",
+   "Olibanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "aliases": [
+   "Expressions III Trois",
+   "North Stag Expressions III Trois"
+  ]
  },
  {
   "name": "North Stag Expressions IV Quatre",
