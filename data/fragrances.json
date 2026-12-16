@@ -552,9 +552,20 @@
   "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Blackcurrant",
+   "Pineapple"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine",
+   "Patchouli"
+  ],
+  "base": [
+   "Oakmoss",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
   "similarTo": "Aventus",
@@ -563,7 +574,11 @@
    "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
    "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
   },
-  "notesNote": "Published notes have not been added yet."
+  "notesNote": "Published notes have not been added yet.",
+  "source": {
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/alternative-to-aventus"
+  }
  },
  {
   "name": "Supremacy Silver",
@@ -31017,9 +31032,20 @@
   "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Blackcurrant",
+   "Pineapple"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine",
+   "Patchouli"
+  ],
+  "base": [
+   "Oakmoss",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
   "similarTo": "Aventus",
@@ -31028,7 +31054,11 @@
    "name": "Chaos Fragrances: Creed Aventus EDP alternatives (estimated scent match, Dec 2026; not our testing)",
    "url": "https://www.chaosfragrances.com/clones/creed-aventus-edp"
   },
-  "notesNote": "Published notes have not been added yet."
+  "notesNote": "Published notes have not been added yet.",
+  "source": {
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/alternative-to-aventus"
+  }
  },
  {
   "name": "Poseidon's Elixir 13N",
@@ -75214,15 +75244,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Sugar",
+   "Red berries"
+  ],
+  "heart": [
+   "Vanilla",
+   "Cacao",
+   "Spicy notes"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/vanilla-dream"
   }
  },
  {
@@ -75286,15 +75323,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Violet leaf",
+   "Blueberry",
+   "Cassis"
+  ],
+  "heart": [
+   "Cedar",
+   "Cinnamon"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/177a"
   }
  },
  {
@@ -75606,15 +75650,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Juniper",
+   "Lemon",
+   "Bergamot"
+  ],
+  "heart": [
+   "Pine needles",
+   "Incense"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/fortune-teller"
   }
  },
  {
@@ -75766,15 +75817,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Almond",
+   "Bergamot"
+  ],
+  "heart": [
+   "Tuberose",
+   "Orange blossom",
+   "Orris"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/heels-in-the-bedroom"
   }
  },
  {
@@ -76018,15 +76076,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Black pepper"
+  ],
+  "heart": [
+   "Cacao"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/sunday-memories"
   }
  },
  {
@@ -76098,15 +76160,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Grapefruit",
+   "Peach",
+   "Orange"
+  ],
+  "heart": [
+   "Geranium",
+   "Jasmine",
+   "Litchi",
+   "Rose"
+  ],
+  "base": [
+   "Musk",
+   "Patchouli",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/club-de-nuit-w"
   }
  },
  {
@@ -76488,15 +76564,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Pink Peppercorn",
+   "Ginger"
+  ],
+  "heart": [
+   "Vetiver"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/successful-cologne"
   }
  },
  {
@@ -76548,15 +76629,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Lemon Verbena",
+   "Iris"
+  ],
+  "heart": [
+   "Violet Leaf"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/green-ireland"
   }
  },
  {
@@ -76568,15 +76654,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Fruity Notes"
+  ],
+  "heart": [
+   "Sicilian Lemon",
+   "Bergamot",
+   "Iris"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/golden-empire"
   }
  },
  {
@@ -76588,15 +76680,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Bergamot"
+  ],
+  "heart": [
+   "Green Tea"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/platinum-peaks-river"
   }
  },
  {
@@ -76702,15 +76798,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Grapefruit",
+   "Bergamot"
+  ],
+  "heart": [
+   "Vetiver"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/alaska-winter"
   }
  },
  {
@@ -76722,15 +76823,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Juniper berries",
+   "Coriander",
+   "Ginger",
+   "Rosemary",
+   "Bergamot"
+  ],
+  "heart": [
+   "Lavender",
+   "Orange blossom"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/native-santal"
   }
  },
  {
@@ -76762,15 +76872,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Pink pepper",
+   "Lemon"
+  ],
+  "heart": [
+   "Cedar",
+   "Angelica root"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/king-agar"
   }
  },
  {
@@ -76782,15 +76898,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Lemon"
+  ],
+  "heart": [
+   "Aromatic Spicy mint"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/odins-voyage"
   }
  },
  {
@@ -76802,15 +76922,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Tropical Coconut",
+   "Lime",
+   "White bergamot"
+  ],
+  "heart": [
+   "Ginger",
+   "Ylang-ylang",
+   "Indian jasmine"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/private-beach"
   }
  },
  {
@@ -77002,15 +77130,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citrus",
+   "Vetiver"
+  ],
+  "heart": [
+   "Cedar",
+   "Grape fruit",
+   "Labdanum"
+  ],
+  "base": [
+   "Frankincense",
+   "Ginger",
+   "Sandal wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/futura-la-homme-edp-men-100ml"
   }
  },
  {
@@ -77262,15 +77401,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Cinnamon",
+   "Nutmeg",
+   "Cardamom",
+   "Grapefruit"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Sandalwood",
+   "Amber",
+   "Patchouli",
+   "Haitian Vetiver"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "Alexandria Fragrances official store",
+   "url": "https://www.alexandriafragrances.com/products/ete-sauvage-elixir"
   }
  },
  {
@@ -77442,15 +77591,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Grapefruit"
+  ],
+  "heart": [
+   "Ozonic Notes",
+   "Green Notes",
+   "Violet Leaf"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/amore-in-italy"
   }
  },
  {
@@ -77931,15 +78086,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Red berries"
+  ],
+  "heart": [
+   "Frangipani"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/endless-floral-gardens"
   }
  },
  {
@@ -78235,15 +78394,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Lemon",
+   "Green Tea",
+   "Ginger"
+  ],
+  "heart": [
+   "Peach",
+   "Jasmine",
+   "Delicate jasmine",
+   "Hedione"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/independent-princess"
   }
  },
  {
@@ -78275,15 +78443,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Neroli",
+   "Bergamot",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Romantic",
+   "Delicate Orange Blossom",
+   "Honeysuckle",
+   "Jasmine",
+   "Marshmallow",
+   "Iris"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/confident-love"
   }
  },
  {
@@ -78967,15 +79146,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Apple",
+   "Bergamot",
+   "Lavender"
+  ],
+  "heart": [
+   "Geranium",
+   "Violet",
+   "Jasmine"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/country-meadow"
   }
  },
  {
@@ -79038,15 +79225,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Nutmeg",
+   "Green Apple"
+  ],
+  "heart": [
+   "Tonka Bean",
+   "Rose",
+   "Osmanthus"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/autumn-air"
   }
  },
  {
@@ -79518,15 +79712,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Sour Cherry"
+  ],
+  "heart": [
+   "Leather",
+   "Olive",
+   "Chinese Osmanthus"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/campfire-cherry"
   }
  },
  {
@@ -79850,15 +80050,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
+  "top": [
+   "Cinnamon"
+  ],
+  "heart": [
+   "Japanese plum",
+   "Plum blossom",
+   "Immortelle",
+   "Liquor",
+   "Cypress"
+  ],
   "base": [],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store",
+   "url": "https://lareefragrances.com/products/springtime-in-japan"
   }
  },
  {
@@ -85595,15 +85803,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Lemon",
+   "Mint",
+   "Pink Pepper",
+   "Coriander"
+  ],
+  "heart": [
+   "Ginger",
+   "Nutmeg",
+   "Jasmine",
+   "Melon"
+  ],
+  "base": [
+   "Incense",
+   "Amber",
+   "Cedar",
+   "Sandalwood",
+   "Patchouli",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-club-de-nuit-iconic-extrait-de-parfum"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/club-de-nuit-blue-iconic-200ml"
   }
  },
  {
@@ -85715,15 +85941,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lavender",
+   "Cardamom"
+  ],
+  "heart": [
+   "Black Pepper"
+  ],
+  "base": [
+   "Incense",
+   "Patchouli",
+   "Vanilla",
+   "Tonka"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-tag-him-uomo-rosso"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/tag-him-uomo-rosso-red"
   }
  },
  {
@@ -85795,15 +86031,34 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Raspberry",
+   "Pear",
+   "Orange",
+   "Tangerine",
+   "Bergamot",
+   "Calone"
+  ],
+  "heart": [
+   "Jasmine",
+   "Peony",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Patchouli",
+   "Musk",
+   "Vanilla",
+   "Ambroxan",
+   "Cedar",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-miss-armaf-chic"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/miss-armaf-chic"
   }
  },
  {
@@ -85835,15 +86090,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange",
+   "Blossom",
+   "Peach"
+  ],
+  "heart": [
+   "Jasmine",
+   "Sambac",
+   "Tuberose",
+   "Rose"
+  ],
+  "base": [
+   "Musk",
+   "Praline",
+   "Sandalwood",
+   "Iris"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-ego-exotic"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/ego-exotic"
   }
  },
  {
@@ -85875,15 +86144,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Grapefruit",
+   "Ginger",
+   "Aldehydes"
+  ],
+  "heart": [
+   "Geranium",
+   "Lavender",
+   "Sage"
+  ],
+  "base": [
+   "Olibanum",
+   "Tonka Bean",
+   "Patchouli",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-connoisseur-man"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/connoisseur-spr-1"
   }
  },
  {
@@ -85975,15 +86258,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Citrus"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Woods",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-spartacus"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/spartacus-edp"
   }
  },
  {
@@ -86015,15 +86304,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Musk",
+   "Lime"
+  ],
+  "heart": [
+   "Saffron",
+   "Metallic",
+   "Damascus Rose",
+   "Iris"
+  ],
+  "base": [
+   "Amber",
+   "Incense"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-ombre-d-or"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/ombre-dor"
   }
  },
  {
@@ -86035,15 +86335,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Mandarin",
+   "Bergamot",
+   "Blood Orange",
+   "Ginger",
+   "Juniper",
+   "Sage"
+  ],
+  "heart": [
+   "Cashmeran",
+   "Ozonic",
+   "Geranium",
+   "Rose",
+   "Apple"
+  ],
+  "base": [
+   "Dry Amber",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-dunescape"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/dunescape-1"
   }
  },
  {
@@ -86055,15 +86373,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon",
+   "Bergamot",
+   "Coriander",
+   "Lavender",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Violet Leaf",
+   "Rose"
+  ],
+  "base": [
+   "Patchouli",
+   "Ambergris",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/armaf-tag-him-uomo-nero"
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/tag-him-uomo-nero-black"
   }
  },
  {
@@ -88096,15 +88427,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Bergamot",
+   "Rose",
+   "Iris",
+   "Jasmine"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-emir-lueur-despoir-arena"
+   "name": "Paris Corner official store",
+   "url": "https://pariscornerperfumes.com/products/lueur-arena"
   }
  },
  {
@@ -91394,15 +91732,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Tangerine"
+  ],
+  "heart": [
+   "Marshmallow",
+   "Coconut",
+   "Vanilla",
+   "Sugar",
+   "Ambroxan"
+  ],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Sugar",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/cloud-candy-100-ml-extrait-de-parfum-fruity-marshmallow-fragrance-for-women-to-shop-online-in-dubai-uae"
   }
  },
  {
@@ -93726,15 +94078,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Red Fruits"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Musk",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Maison Asrar official store",
+   "url": "https://maisonasrar.com/products/maison-asrar-red-velvet-eau-de-parfum-100-ml-for-women"
   }
  },
  {
@@ -93746,15 +94103,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Milk"
+  ],
+  "heart": [
+   "White flowers"
+  ],
+  "base": [
+   "Caramel"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Maison Asrar official store",
+   "url": "https://maisonasrar.com/products/coffee-blend-eau-de-parfum"
   }
  },
  {
@@ -95343,15 +95706,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Raspberry",
+   "Cognac"
+  ],
+  "heart": [
+   "Tonka Bean",
+   "Bulgarian Rose",
+   "Oakmoss"
+  ],
+  "base": [
+   "Praline",
+   "Oak",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Rayhaan official store",
+   "url": "https://rayhaanperfumes.com/products/rayhaan-valhalla"
   }
  },
  {
@@ -96641,15 +97015,21 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Jasmine",
+   "Peony"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/hareem-al-sultan-gold-35ml"
   }
  },
  {
@@ -98834,15 +99214,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Lemon",
+   "Mint",
+   "Pink Pepper",
+   "Coriander"
+  ],
+  "heart": [
+   "Ginger",
+   "Nutmeg",
+   "Jasmine",
+   "Melon"
+  ],
+  "base": [
+   "Incense",
+   "Amber",
+   "Cedar",
+   "Sandalwood",
+   "Patchouli",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/club-de-nuit-blue-iconic-200ml"
   }
  },
  {
@@ -98854,15 +99252,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Calabrian Bergamot",
+   "Citrus"
+  ],
+  "heart": [
+   "Tunisian Orange Blossom"
+  ],
+  "base": [
+   "Amber",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/dubai-nights-midnight-spr"
   }
  },
  {
@@ -99994,15 +100400,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Mint",
+   "Ginger",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Watery",
+   "Violet Leaves"
+  ],
+  "base": [
+   "Ambergris",
+   "Amber",
+   "Guaiac Wood",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/niche-saphire"
   }
  },
  {
@@ -101494,15 +101913,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Pear",
+   "Pink Pepper",
+   "Orange Blossom"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Vanilla",
+   "Patchouli",
+   "Cashmere Wood",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/fleur-noire"
   }
  },
  {
@@ -101794,15 +102222,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Sicilian orange",
+   "Grapefruit",
+   "Bergamot",
+   "Jasmine",
+   "Bourbon vanilla",
+   "White musk",
+   "Patchouli"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Vetiver",
+   "Bourbon vanilla",
+   "White musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/mistress"
   }
  },
  {
@@ -101914,15 +102355,19 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Citrus"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Musk"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/inspired-by-light-blue-for-women"
   }
  },
  {
@@ -102314,15 +102759,24 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Pear",
+   "Melon",
+   "Peach",
+   "Bergamot"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Blackberry"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/lamour"
   }
  },
  {
@@ -103377,15 +103831,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rum"
+  ],
+  "heart": [
+   "Ebony wood",
+   "Peony"
+  ],
+  "base": [
+   "Olibanum",
+   "Amber resins"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
-   "url": ""
+   "name": "ALT. Fragrances official store",
+   "url": "https://altfragrances.com/products/noir-varnish"
   }
  },
  {
@@ -106089,15 +106551,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Oud",
+   "Pink pepper"
+  ],
+  "heart": [
+   "Rose",
+   "Praline",
+   "Oud",
+   "Sage"
+  ],
+  "base": [
+   "Oud",
+   "Vanilla",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Swiss Arabian official store",
+   "url": "https://swissarabian.com/products/shaghaf-oud-elixir"
   }
  },
  {
@@ -108952,15 +109426,34 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cognac",
+   "Almond",
+   "Bergamot",
+   "Mandarin",
+   "Freesia"
+  ],
+  "heart": [
+   "Cinnamon",
+   "Tonka Bean",
+   "Coconut",
+   "Caramel",
+   "Plum Blossom",
+   "Peony"
+  ],
+  "base": [
+   "Praline",
+   "Vanilla",
+   "Amber",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Khadlaj official store",
+   "url": "https://khadlaj-perfumes.com/products/la-fede-intoxicate-100-ml-edp-spray"
   }
  },
  {
@@ -109652,15 +110145,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
+  "top": [
+   "Citruses"
+  ],
   "heart": [],
-  "base": [],
+  "base": [
+   "Vanilla",
+   "Velvet Wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/club-de-nuit-bling"
   }
  },
  {
@@ -109672,15 +110170,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Citrus",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Rose"
+  ],
+  "base": [
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/tag-her-donna-di-terra-beige"
   }
  },
  {
@@ -109732,15 +110237,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Caraway",
+   "Sage",
+   "Bergamot"
+  ],
+  "heart": [
+   "Cedar",
+   "Iris",
+   "Black Pepper"
+  ],
+  "base": [
+   "Leather",
+   "Patchouli",
+   "Vanilla",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/armaf-niche-oud"
   }
  },
  {
@@ -109792,15 +110310,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Yuzu",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Ea Water",
+   "Violet Leaf"
+  ],
+  "base": [
+   "Ambergris",
+   "Amberwood",
+   "Guaiac Wood"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/dubai-nights-umbra-spr"
   }
  },
  {
@@ -109812,15 +110341,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Wild Berries",
+   "Cherry",
+   "Orange",
+   "Bergamot"
+  ],
+  "heart": [
+   "Rose",
+   "White Flowers",
+   "Vanilla"
+  ],
+  "base": [
+   "Musk",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/yum-yum-spr"
   }
  },
  {
@@ -109852,15 +110393,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Galbanum",
+   "Grapefruit",
+   "Ginger",
+   "Apple"
+  ],
+  "heart": [
+   "Vanilla",
+   "Suede"
+  ],
+  "base": [
+   "Cedar",
+   "Musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Published notes have not been added yet.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
+   "name": "Armaf official store",
+   "url": "https://armaf.com/products/magnificent-pour-homme"
   }
  },
  {
