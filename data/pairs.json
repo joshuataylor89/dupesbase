@@ -7275,9 +7275,9 @@
  {
   "original": "Chanel Coco Mademoiselle",
   "clone": "Armaf Club de Nuit Woman",
-  "pct": 93,
+  "pct": 94,
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -8769,9 +8769,9 @@
  {
   "original": "Tom Ford Black Orchid",
   "clone": "Ard Al Zaafaran Oud 24 Hours",
-  "pct": 91,
+  "pct": 92,
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -15843,9 +15843,9 @@
  {
   "original": "Burberry Her",
   "clone": "Lattafa Rave Now Women",
-  "pct": 90,
+  "pct": 92,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -15870,9 +15870,9 @@
  {
   "original": "Burberry Her Elixir",
   "clone": "Lattafa Yara",
-  "pct": 82,
+  "pct": 90,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -17886,18 +17886,18 @@
  {
   "original": "Gucci Bloom",
   "clone": "Dossier Floral Honeysuckle",
-  "pct": 84,
+  "pct": 92,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % set by the site owner for all Dossier clones (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
  {
   "original": "Dior J'adore",
   "clone": "Dossier Fruity Jasmine",
-  "pct": 84,
+  "pct": 91,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % set by the site owner for all Dossier clones (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -24063,6 +24063,375 @@
   "pct": 90,
   "source": {
    "name": "Clone ranking spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Libre",
+  "clone": "Lattafa Tharwah Gold",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Black Opium Over Red",
+  "clone": "Dossier Ambery Cherry",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Black Opium Over Red",
+  "clone": "The Dua Brand Over Red",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Mon Paris",
+  "clone": "Maison Alhambra Mon Parisis",
+  "pct": 89,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Prada Paradoxe Intense",
+  "clone": "The Dua Brand Enigmox Intense",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Prada Paradoxe Sweet Chemistry",
+  "clone": "Bujairami Pure Chemistry",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Prada Infusion de Rhubarbe",
+  "clone": "Oakcha Neon Stem",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born in Roma",
+  "clone": "Maison Alhambra Voce Viva",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born in Roma",
+  "clone": "Lattafa Ana Abiyedh Coral",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born In Roma Intense",
+  "clone": "The Dua Brand Heart of Rome Intense",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born In Roma Green Stravaganza",
+  "clone": "Fragrance World Mia Dolcezza Verde",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born in Roma Purple Melancholia",
+  "clone": "The Dua Brand Heart of Rome Purple Melancholia",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl",
+  "clone": "Armaf Club de Nuit Woman",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl",
+  "clone": "Lattafa Qimmah",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl Blush",
+  "clone": "Dossier Powdery Peony",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl Blush",
+  "clone": "Oakcha Blush",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl Blush Elixir",
+  "clone": "The Dua Brand Blush Elixir of Good Girl",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Very Good Girl",
+  "clone": "Maison Alhambra Very Velvet Rouge",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Burberry Goddess Intense",
+  "clone": "The Dua Brand Goddess Within Her Intense",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Burberry Her Elixir",
+  "clone": "Armaf Odyssey Candee",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Chanel Coco Mademoiselle Crush Absolu",
+  "clone": "The Dua Brand Mademoiselle Crush",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Chanel No. 5",
+  "clone": "Milton Lloyd Bondage",
+  "pct": 88,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Chanel No. 5",
+  "clone": "Dossier Aldehydic Floral",
+  "pct": 88,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Dior Miss Dior",
+  "clone": "Dossier Floral Rose",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Dior Miss Dior",
+  "clone": "Zara Nude Bouquet",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Dior Hypnotic Poison",
+  "clone": "Dossier Ambery Almond",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Gucci Flora Gorgeous Gardenia",
+  "clone": "Dossier Floral Pear",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Gucci Flora Gorgeous Gardenia",
+  "clone": "Maison Alhambra Reyna",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Gucci Flora Gorgeous Jasmine",
+  "clone": "The Dua Brand Gorgeous Jasmine",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giorgio Armani My Way",
+  "clone": "Maison Alhambra La Voie",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giorgio Armani Sì Passione",
+  "clone": "Maison Alhambra La Vita Bella",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giorgio Armani Sì Passione",
+  "clone": "Dossier Fruity Redcurrant",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giorgio Armani Power of You",
+  "clone": "Aroma Concepts Entangled",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme La Vie Est Belle",
+  "clone": "Maison Alhambra La Vita Bella",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme Idôle",
+  "clone": "Maison Alhambra Delilah Blanc",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme Idôle",
+  "clone": "Dossier Floral Musk",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Mugler Alien Goddess",
+  "clone": "Dossier Powdery Coconut",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Jean Paul Gaultier La Belle",
+  "clone": "Maison Alhambra La Belle",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Jean Paul Gaultier La Belle",
+  "clone": "Lattafa Ana Abiyedh Rouge",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Hermes Un Jardin Sur Le Nil",
+  "clone": "Dossier Citrus Green Tea",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Hermes Un Jardin Sur Le Nil",
+  "clone": "Oil Perfumery Nil",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  }
