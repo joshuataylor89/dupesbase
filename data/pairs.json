@@ -639,7 +639,11 @@
  {
   "original": "Maison Crivelli Hibiscus Mahajad",
   "clone": "Paris Corner Ibisco Nirvana",
-  "pct": 94
+  "pct": 96,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
  },
  {
   "original": "Dior Rouge Trafalgar",
@@ -909,9 +913,9 @@
  {
   "original": "Yves Saint Laurent Babycat",
   "clone": "Paris Corner Rifaaqat",
-  "pct": 94,
+  "pct": 96,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -979,9 +983,9 @@
  {
   "original": "Burberry Goddess",
   "clone": "Lattafa Angham",
-  "pct": 94,
+  "pct": 96,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -1479,9 +1483,9 @@
  {
   "original": "Kilian Angels' Share",
   "clone": "Lattafa Khamrah Qahwa",
-  "pct": 80,
+  "pct": 91,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -6866,10 +6870,10 @@
  {
   "original": "Kilian Angels' Share",
   "clone": "Lattafa Khamrah",
-  "pct": 82,
+  "pct": 96,
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -8396,9 +8400,9 @@
  {
   "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
   "clone": "Al Haramain Amber Oud Ruby Edition",
-  "pct": 93,
+  "pct": 95,
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -8882,9 +8886,9 @@
  {
   "original": "Xerjoff Naxos",
   "clone": "Paris Corner Emir Voux Elegante",
-  "pct": 89,
+  "pct": 95,
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -10367,10 +10371,10 @@
  {
   "original": "BORNTOSTANDOUT Sugar Addict",
   "clone": "Lattafa Artisan Ethnique",
-  "pct": 85,
+  "pct": 95,
   "source": {
-   "name": "Dupe Archive brand dupe list (reported match; not our testing)",
-   "url": "https://dupearchive.com/perfume/lattafa-artisan-ethnique"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -10394,10 +10398,10 @@
  {
   "original": "Kayali Yum Pistachio Gelato",
   "clone": "Lattafa Affection",
-  "pct": 90,
+  "pct": 93,
   "source": {
-   "name": "Dupe Archive brand dupe list (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
-   "url": "https://dupearchive.com/perfume/lattafa-affection"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -10673,10 +10677,10 @@
  {
   "original": "Mancera Roses Vanille",
   "clone": "Lattafa Ajwad",
-  "pct": null,
+  "pct": 92,
   "source": {
-   "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
-   "url": "https://dupearchive.com/perfume/lattafa-ajwad"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -11222,10 +11226,10 @@
  {
   "original": "Marc-Antoine Barrois Tilia",
   "clone": "French Avenue Jasmere",
-  "pct": 85,
+  "pct": 96,
   "source": {
-   "name": "Dupe Archive brand dupe list (reported match; not our testing)",
-   "url": "https://dupearchive.com/perfume/french-avenue-jasmere"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -11447,10 +11451,10 @@
  {
   "original": "Kayali The Wedding Silk Santal 36",
   "clone": "Paris Corner Khair Felicity",
-  "pct": 93,
+  "pct": 95,
   "source": {
-   "name": "Dupe Archive brand dupe list (reported match; not our testing)",
-   "url": "https://dupearchive.com/perfume/paris-corner-khair-felicity"
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -13436,9 +13440,9 @@
  {
   "original": "Guerlain Vanille Planifolia Extrait 21",
   "clone": "Maison Asrar Vanilla Aura",
-  "pct": 92,
+  "pct": 95,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -13895,9 +13899,9 @@
  {
   "original": "Kilian Angels' Share",
   "clone": "French Avenue Royal Blend",
-  "pct": 94,
+  "pct": 96,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -14462,9 +14466,9 @@
  {
   "original": "Burberry Her Elixir",
   "clone": "Lattafa Rave Now Women",
-  "pct": 92,
+  "pct": 94,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -14786,18 +14790,18 @@
  {
   "original": "Kilian Love Don't Be Shy",
   "clone": "Lattafa Ansaam Gold",
-  "pct": 88,
+  "pct": 94,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
  {
   "original": "Kilian Love Don't Be Shy",
   "clone": "Oakcha Sweet Addict",
-  "pct": 92,
+  "pct": 94,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -22049,9 +22053,9 @@
  {
   "original": "Kayali Yum Boujee Marshmallow 81",
   "clone": "Khadlaj Cloud Candy",
-  "pct": 92,
+  "pct": 95,
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  },
@@ -23573,6 +23577,240 @@
   "pct": 94,
   "source": {
    "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giardini di Toscana Bianco Latte",
+  "clone": "Lattafa Eclaire",
+  "pct": 97,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Bvlgari Allegra Baciami",
+  "clone": "Lattafa Gharam",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
+  "clone": "Armaf Club de Nuit Untold",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "BDK Parfums Impadia",
+  "clone": "Hekayat Attar Impalissa",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Valentino Donna Born in Roma",
+  "clone": "Zayn Reverie Petals",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Dolce&Gabbana Devotion",
+  "clone": "Khadlaj Empire Victor",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Amouage Guidance",
+  "clone": "Nusuk Mahab",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Black Opium",
+  "clone": "Fragrance World Demure Luxe",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Paco Rabanne Olympéa",
+  "clone": "Ahmed Al Maghribi Rose Noir",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Dolce&Gabbana The Only One Intense",
+  "clone": "Fragrance World L'Uno",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Kilian Angels' Share",
+  "clone": "French Avenue Royal Blend Nero",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Tiziana Terenzi Kirké",
+  "clone": "Lattafa Ana Abiyedh",
+  "pct": 91,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Tom Ford Cherry Smoke",
+  "clone": "Fragrance World Just Anabi",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Carolina Herrera Good Girl",
+  "clone": "Atralia Eden Chic",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Louis Vuitton Symphony",
+  "clone": "Velixir Concordia",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Xerjoff Torino21",
+  "clone": "Velixir Demeter",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Louis Vuitton Imagination",
+  "clone": "Velixir Morpheus",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Guerlain Angelique Noire",
+  "clone": "Lattafa Beyond Precious",
+  "pct": 95,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Guerlain Vanille Planifolia Extrait 21",
+  "clone": "Volare Vanilla Florel",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Yves Saint Laurent Black Opium Over Red",
+  "clone": "Lattafa Ana Abiyedh Scarlet",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Sol de Janeiro Cheirosa '71",
+  "clone": "Lattafa Whipped Pleasure",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Kayali Yum Boujee Marshmallow 81",
+  "clone": "Sttes Pink Marshmallow",
+  "pct": 93,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Juliette Has a Gun Miami Shake",
+  "clone": "Rayhaan Kiss",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Maison Mataha Printemps Blanc",
+  "clone": "Rayhaan Equinox",
+  "pct": 99,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Xerjoff Casamorati Quattro Pizzi",
+  "clone": "Lattafa Petra",
+  "pct": 94,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme Oud Bouquet",
+  "clone": "Lattafa Oud Mood",
+  "pct": 92,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
  }

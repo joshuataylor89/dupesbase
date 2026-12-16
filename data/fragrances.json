@@ -2035,7 +2035,7 @@
   "year": 2023,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pink Pepper",
@@ -2076,7 +2076,9 @@
   "factsSource": {
    "name": "Fragrance Market",
    "url": "https://fragrancemarket.com/products/infini-rose-eau-de-parfum"
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Erba Gold",
@@ -2393,7 +2395,9 @@
    "name": "Afnan official store",
    "url": "https://afnan.com/products/mystique-bouquet"
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "8–9.5 hours"
  },
  {
   "name": "Opera",
@@ -11882,7 +11886,7 @@
   "year": 2024,
   "concentration": "Extrait",
   "gender": "Unisex",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Black Currant",
@@ -11921,7 +11925,9 @@
   "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/ibisco-nirvana"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Rouge Trafalgar",
@@ -16509,7 +16515,9 @@
   "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/rifaaqat"
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Oud Maracuja",
@@ -23373,7 +23381,9 @@
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/khamrah-qahwa"
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "projection": "Strong / Beast Mode (3+ hrs)",
+  "longevity": "10–12+ hours"
  },
  {
   "name": "Musamam Black Intense",
@@ -62049,7 +62059,9 @@
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/teriaq-intense"
   },
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "The Lion's Club Majestueux",
@@ -94542,20 +94554,35 @@
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Lemon",
+   "Lavender"
+  ],
+  "heart": [
+   "Honey",
+   "Cinnamon",
+   "Cashmeran",
+   "Jasmine Sambac"
+  ],
+  "base": [
+   "Tobacco Leaf",
+   "Tonka Bean",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Gardenia",
@@ -100732,7 +100759,7 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
@@ -100763,7 +100790,9 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/artisan-ethnique"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Le Male Essence de Parfum",
@@ -100854,7 +100883,9 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/affection"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Flora Gorgeous Orchid",
@@ -104390,7 +104421,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "projection": "Strong / Beast Mode (3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Cuir InfraRouge",
@@ -105350,9 +105383,22 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Champagne",
+   "Freesia",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "May Rose",
+   "Jasmine",
+   "Musk"
+  ],
+  "base": [
+   "Vanilla",
+   "Sugar",
+   "Sandalwood",
+   "Amber"
+  ],
   "accords": [
    "Amber",
    "Floral"
@@ -105361,17 +105407,19 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/paris-corner-khair-felicity"
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
   },
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8.5 hours"
  },
  {
   "name": "Amber Oud",
@@ -109928,7 +109976,9 @@
   "factsSource": {
    "name": "Khadlaj official store",
    "url": "https://khadlaj-perfumes.com/products/cloud-candy-100-ml-extrait-de-parfum-fruity-marshmallow-fragrance-for-women-to-shop-online-in-dubai-uae"
-  }
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "7–8.5 hours"
  },
  {
   "name": "Women in Gold",
@@ -112914,7 +112964,9 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-asrar-vanilla-aura-edp-for-women"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Vision",
@@ -114464,16 +114516,29 @@
   "brand": "Lattafa",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Mandarin",
+   "Pineapple"
+  ],
+  "heart": [
+   "Gardenia",
+   "Jasmine",
+   "Magnolia"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
@@ -114481,7 +114546,9 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/gharam"
-  }
+  },
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "8–9.5 hours"
  },
  {
   "name": "Natural Oud",
@@ -116551,7 +116618,9 @@
    "Woody musk"
   ],
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8.5 hours"
  },
  {
   "name": "Mayar Natural Intense",
@@ -128768,7 +128837,9 @@
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
-  }
+  },
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Hirfah",
@@ -129030,7 +129101,9 @@
    "url": ""
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Azure Royal",
@@ -138939,5 +139012,893 @@
   },
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "9–11 hours"
+ },
+ {
+  "name": "Allegra Baciami",
+  "brand": "Bvlgari",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Impadia",
+  "brand": "BDK Parfums",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "The Only One Intense",
+  "brand": "Dolce&Gabbana",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Devotion",
+  "brand": "Dolce&Gabbana",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Angelique Noire",
+  "brand": "Guerlain",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Casamorati Quattro Pizzi",
+  "brand": "Xerjoff",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Miami Shake",
+  "brand": "Juliette Has a Gun",
+  "role": "original",
+  "year": 0,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Eclaire",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Caramel",
+   "Warm Milk",
+   "Sugar"
+  ],
+  "heart": [
+   "Honey",
+   "White Flowers"
+  ],
+  "base": [
+   "Vanilla",
+   "Praline",
+   "Airy Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Impalissa",
+  "brand": "Hekayat Attar",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Pear",
+   "Mandarin",
+   "Grapefruit",
+   "Italian Lemon",
+   "Olibanum"
+  ],
+  "heart": [
+   "Turkish Rose Absolute",
+   "Taif Rose",
+   "Magnolia",
+   "Muguet"
+  ],
+  "base": [
+   "Vanilla Absolute",
+   "Cotton Candy",
+   "Sandalwood",
+   "Amber",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Reverie Petals",
+  "brand": "Zayn",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Blackcurrant",
+   "Bergamot",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Jasmine",
+   "Lavender",
+   "Floral Petals"
+  ],
+  "base": [
+   "Bourbon Vanilla",
+   "Cashmeran",
+   "Woody Notes",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "7–8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Oravea",
+  "brand": "Paris Corner",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Raspberry",
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Red Fruits",
+   "Rose",
+   "Jasmine"
+  ],
+  "base": [
+   "Ambroxan",
+   "Cedarwood",
+   "Soft Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Mahab",
+  "brand": "Nusuk",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Red Berries",
+   "Incense",
+   "Fennel",
+   "Bergamot",
+   "Saffron"
+  ],
+  "heart": [
+   "Peach",
+   "Osmanthus",
+   "Jasmine"
+  ],
+  "base": [
+   "Sandalwood",
+   "Rose",
+   "Amber",
+   "Cashmeran",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong / Heavy (2.5–3 hrs)",
+  "longevity": "9–11 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Demure Luxe",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Pear",
+   "Pink Pepper",
+   "Orange Blossom"
+  ],
+  "heart": [
+   "Coffee",
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla",
+   "Patchouli",
+   "Cedarwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "7.5–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "L'Uno",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Italian Mandarin",
+   "Green Apple",
+   "Neroli"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Jasmine",
+   "Coconut"
+  ],
+  "base": [
+   "Black Vanilla",
+   "Caramelized Honey",
+   "Cashmere Wood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Just Anabi",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Dark Cherry",
+   "Saffron"
+  ],
+  "heart": [
+   "Leather",
+   "Olive",
+   "Apricot",
+   "Osmanthus"
+  ],
+  "base": [
+   "Sandalwood",
+   "Amber",
+   "Smoke",
+   "Woody Notes"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8.5–10 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Eden Chic",
+  "brand": "Atralia",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Aldehydes"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Lily of the Valley"
+  ],
+  "base": [
+   "White Musk",
+   "Cedarwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "7–8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Orange Halo",
+  "brand": "Julianna's Perfume",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "Extrait",
+  "gender": "",
+  "size": "40 ml",
+  "tier": "Not rated",
+  "top": [
+   "Yuzu",
+   "Calabrian Bergamot",
+   "Neroli"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Jasmine"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Vanilla",
+   "Ambrox"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Concordia",
+  "brand": "Velixir",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Citrus"
+  ],
+  "heart": [
+   "Grapefruit",
+   "Florals"
+  ],
+  "base": [
+   "Ginger",
+   "Woody Accords"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7.5–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Demeter",
+  "brand": "Velixir",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mint",
+   "Lemon",
+   "Basil",
+   "Thyme"
+  ],
+  "heart": [
+   "Jasmine",
+   "Rosemary",
+   "Black Currant",
+   "Lavender"
+  ],
+  "base": [
+   "Lemon Verbena",
+   "Clean Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Morpheus",
+  "brand": "Velixir",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Citron",
+   "Bergamot",
+   "Sicilian Orange"
+  ],
+  "heart": [
+   "Neroli",
+   "Nigerian Ginger"
+  ],
+  "base": [
+   "Black Tea",
+   "Ambroxan",
+   "Guaiac Wood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Beyond Precious",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Pear",
+   "Neroli"
+  ],
+  "heart": [
+   "Jasmine",
+   "Angelica",
+   "Orange Flower"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Immortelle",
+   "Vanilla"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Vanilla Florel",
+  "brand": "Volare",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Vanilla Pod",
+   "Bergamot"
+  ],
+  "heart": [
+   "Iris",
+   "Heliotrope",
+   "Amber"
+  ],
+  "base": [
+   "Madagascar Vanilla",
+   "White Musk",
+   "Tonka Bean"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Ana Abiyedh Scarlet",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "60 ml",
+  "tier": "Not rated",
+  "top": [
+   "Black Cherry",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "White Rose",
+   "Peony",
+   "Tonka Bean",
+   "Nutmeg"
+  ],
+  "base": [
+   "Caramel",
+   "Vanilla",
+   "Patchouli"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–9.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Lush Loyal",
+  "brand": "Aroma Concepts",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Cherry",
+   "Red Berries",
+   "Bergamot"
+  ],
+  "heart": [
+   "Rose Petals",
+   "Jasmine",
+   "Heliotrope"
+  ],
+  "base": [
+   "Vanilla",
+   "Sweet Musk",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "7–8.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Whipped Pleasure",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Caramel",
+   "Salted Caramel",
+   "Popcorn"
+  ],
+  "heart": [
+   "Warm Milk",
+   "Jasmine"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Benzoin",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "7–8.5 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Pink Marshmallow",
+  "brand": "Sttes",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Strawberry Cream",
+   "Berries"
+  ],
+  "heart": [
+   "Marshmallow",
+   "Sugar"
+  ],
+  "base": [
+   "Madagascar Vanilla",
+   "Soft Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "Up to 8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Kiss",
+  "brand": "Rayhaan",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Strawberry",
+   "Coconut",
+   "Raspberry"
+  ],
+  "heart": [
+   "Praline",
+   "Condensed Milk",
+   "Caramel"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "7.5–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Equinox",
+  "brand": "Rayhaan",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Orange Blossom",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Jasmine Sambac",
+   "White Tea"
+  ],
+  "base": [
+   "Vanilla",
+   "Sandalwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Petra",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Plum",
+   "Rum"
+  ],
+  "heart": [
+   "Coconut",
+   "Tuberose"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk",
+   "Praline"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8–9 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
+ },
+ {
+  "name": "Oud Mood",
+  "brand": "Lattafa",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Rose",
+   "Saffron",
+   "Pimento"
+  ],
+  "heart": [
+   "Agarwood (Oud)",
+   "Caramel",
+   "Floral Notes",
+   "Patchouli"
+  ],
+  "base": [
+   "Resins",
+   "Amber",
+   "Woody Notes",
+   "Incense",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
+  "projection": "Strong / Room-Filling (3 hrs)",
+  "longevity": "10–12 hours",
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase",
+   "url": ""
+  }
  }
 ]

@@ -404,9 +404,9 @@ ${disclosureBox}
 
 // SERIES: Attack of the Clones (deathmatch rankings, worst to best of the top clones)
 const AOTC = [];
-const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = '' }) => {
+const aotcPost = ({ slug, title, orig, n = 13, intro, at, perf = {}, perfNote = '', only = null }) => {
   const o = F.find((f) => f.full === orig); if (!o) throw new Error('aotc: unknown ' + orig);
-  const list = (o.pairs || []).filter((p) => p.rep != null).slice(0, n).map((p) => ({ p, f: BY[p.with] }));
+  const list = (o.pairs || []).filter((p) => p.rep != null && (!only || only.includes(BY[p.with].full))).slice(0, n).map((p) => ({ p, f: BY[p.with] }));
   const N = list.length;
   const oNotes = new Set(o.nk);
   const entry = ({ p, f }, i) => {
@@ -443,6 +443,7 @@ aotcPost({
   slug: 'attack-of-the-clones-louis-vuitton-imagination-dupe-deathmatch',
   title: 'Attack of the Clones: Louis Vuitton Imagination Dupe Deathmatch',
   orig: 'Louis Vuitton Imagination',
+  only: ["Arabiyat Prestige Marwa", "Mykonos Inception", "Ibraheem Al Qurashi French Tobacco", "Arabiyat Prestige Marwa Extrait", "Rasasi Hawas Kobra", "Jo Milano Game of Spades Full House", "Zimaya Mazaaj Infused", "Khadlaj Karus Blu Spice", "Paris Corner North Stag Expressions III Trois", "Ard Al Zaafaran Saheb Intense", "Junaid Perfumes Sanaya", "Bujairami Hectic", "Zara Sunrise on the Red Sand Dunes"],
   at: '2026-12-16T17:00:00Z',
   perf: {
     "Arabiyat Prestige Marwa": ["Moderate (arms-length for 1.5\u20132 hrs)", "7\u20138.5 hours"],
