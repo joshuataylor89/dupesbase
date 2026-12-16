@@ -8849,7 +8849,7 @@
   "year": 2017,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Tangerine",
@@ -12820,7 +12820,7 @@
   "year": 2018,
   "concentration": "",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -12854,6 +12854,10 @@
   "source": {
    "name": "Fragrantica: Bond No. 9 Lafayette Street",
    "url": "https://www.fragrantica.com/"
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/lafayette-street"
   }
  },
  {
@@ -12954,7 +12958,7 @@
   "year": 2005,
   "concentration": "EDP",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Violet Leaf",
@@ -15888,7 +15892,7 @@
   "year": 2017,
   "concentration": "",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Gardenia",
@@ -15926,7 +15930,11 @@
    "name": "Fragrantica: Bond No. 9 New York Nights",
    "url": "https://www.fragrantica.com/"
   },
-  "seasonSource": "FragranceX"
+  "seasonSource": "FragranceX",
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/new-york-nights"
+  }
  },
  {
   "name": "Game Of Spades Moon",
@@ -18845,7 +18853,7 @@
   "year": 2021,
   "concentration": "",
   "gender": "Unisex",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Black Currant",
@@ -18880,6 +18888,10 @@
   "source": {
    "name": "Fragrantica: Bond No. 9 NoMad",
    "url": "https://www.fragrantica.com/"
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/nomad"
   }
  },
  {
@@ -46020,7 +46032,7 @@
   "year": 2004,
   "concentration": "EDP",
   "gender": "Men",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Bitter orange",
@@ -46051,7 +46063,11 @@
    "url": "https://www.chaosfragrances.com/products/bond-no-9-wall-street-edp"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/wall-street"
+  }
  },
  {
   "name": "Pour Homme",
@@ -47565,7 +47581,7 @@
   "year": 2019,
   "concentration": "Parfum",
   "gender": "Men",
-  "size": "",
+  "size": "75 ml",
   "tier": "Not rated",
   "top": [
    "Lavender",
@@ -47605,7 +47621,11 @@
   },
   "longevity": "8+ hours",
   "perfSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Roja Parfums official store",
+   "url": "https://rojaparfums.com/products/danger-femme-parfum"
+  }
  },
  {
   "name": "Sportivo",
@@ -78757,7 +78777,7 @@
   "year": 2009,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Violet Leaf",
@@ -78790,7 +78810,11 @@
   "longevity": "6–8 hours",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/astor-place"
+  }
  },
  {
   "name": "Hidden Fantasy",
@@ -81983,7 +82007,7 @@
   "year": 2016,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Blackberry",
@@ -82013,6 +82037,10 @@
   "source": {
    "name": "Chaos Fragrances: Bond No. 9 Dubai Garnet EDP",
    "url": "https://www.chaosfragrances.com/products/bond-no-9-dubai-garnet-edp"
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/dubai-garnet"
   }
  },
  {
@@ -82022,7 +82050,7 @@
   "year": 2019,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Litchi",
@@ -82054,7 +82082,11 @@
   "longevity": "6–8 hours",
   "perfSource": "FragranceX",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/gold-coast"
+  }
  },
  {
   "name": "Madison Avenue",
@@ -82063,7 +82095,7 @@
   "year": 2016,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Blackberry",
@@ -82086,6 +82118,10 @@
   "source": {
    "name": "Chaos Fragrances: Bond No. 9 Madison Avenue EDP",
    "url": "https://www.chaosfragrances.com/products/bond-no-9-madison-avenue-edp"
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/madison-avenue"
   }
  },
  {
@@ -82095,7 +82131,7 @@
   "year": 2011,
   "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Grass",
@@ -82116,6 +82152,10 @@
   "source": {
    "name": "Chaos Fragrances: Bond No. 9 Madison Square Park EDP",
    "url": "https://www.chaosfragrances.com/products/bond-no-9-madison-square-park-edp"
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/madison-square-park"
   }
  },
  {
@@ -87070,7 +87110,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -87081,6 +87121,10 @@
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
    "url": ""
+  },
+  "factsSource": {
+   "name": "Amouage official store",
+   "url": "https://www.amouage.com/products/epic-man-100ml"
   }
  },
  {
@@ -87130,7 +87174,7 @@
   "year": 1983,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -87492,7 +87536,7 @@
   "year": 2019,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [
    "Grapefruit",
@@ -100650,7 +100694,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -100667,7 +100711,11 @@
    "url": "https://dupearchive.com/perfume/lattafa-bade-e-al-oud-honour-and-glory"
   },
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/tribeca"
+  }
  },
  {
   "name": "Bade'e Al Oud Honor & Glory",
@@ -105240,7 +105288,7 @@
   "year": 2008,
   "concentration": "",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -105533,7 +105581,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "10 / 50 / 100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -105544,6 +105592,10 @@
   "source": {
    "name": "Dupe Archive brand dupe list",
    "url": "https://dupearchive.com/perfume/paris-corner-kaheela-lux"
+  },
+  "factsSource": {
+   "name": "Kayali official store",
+   "url": "https://kayali.com/products/invite-only-amber-23"
   }
  },
  {
@@ -110479,7 +110531,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -110490,6 +110542,10 @@
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/dubai-gold"
   }
  },
  {
@@ -110533,7 +110589,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -110544,6 +110600,10 @@
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/dubai-ruby"
   }
  },
  {
@@ -124788,7 +124848,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -124799,6 +124859,10 @@
   "source": {
    "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
    "url": ""
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/sutton-place"
   }
  },
  {
@@ -125283,7 +125347,7 @@
   "year": 0,
   "concentration": "",
   "gender": "",
-  "size": "",
+  "size": "50 / 100 ml",
   "tier": "Not rated",
   "top": [],
   "heart": [],
@@ -125294,6 +125358,10 @@
   "source": {
    "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
    "url": ""
+  },
+  "factsSource": {
+   "name": "Bond No. 9 official store",
+   "url": "https://www.bondno9.com/products/beekman-place"
   }
  },
  {
