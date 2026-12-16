@@ -18195,15 +18195,6 @@
     }
   },
   {
-    "original": "Creed Aventus Cologne",
-    "clone": "ALT Fragrances Executive Cologne",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
     "original": "Tom Ford Lost Cherry",
     "clone": "ALT Fragrances Cherry Smash",
     "pct": 92,
@@ -18231,17 +18222,8 @@
     }
   },
   {
-    "original": "Yves Saint Laurent Libre",
-    "clone": "ALT Fragrances Farrah",
-    "pct": 91,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
     "original": "Tom Ford Neroli Portofino",
-    "clone": "ALT Fragrances Just Porter",
+    "clone": "ALT Fragrances Just Porto",
     "pct": 90,
     "source": {
       "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -18252,15 +18234,6 @@
     "original": "Tom Ford Bitter Peach",
     "clone": "ALT Fragrances Peach Smash",
     "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Tom Ford Black Orchid",
-    "clone": "ALT Fragrances Fleur Noir",
-    "pct": 89,
     "source": {
       "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
       "url": ""
@@ -18313,7 +18286,7 @@
   },
   {
     "original": "Maison Margiela Replica Beach Walk",
-    "clone": "ALT Fragrances Beachside",
+    "clone": "ALT Fragrances Beach Side",
     "pct": 90,
     "source": {
       "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -18339,51 +18312,6 @@
     }
   },
   {
-    "original": "Parfums de Marly Delina",
-    "clone": "ALT Fragrances Princess",
-    "pct": 91,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Parfums de Marly Delina Exclusif",
-    "clone": "ALT Fragrances Duchess",
-    "pct": 91,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Parfums de Marly Pegasus",
-    "clone": "ALT Fragrances Throne",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Parfums de Marly Herod",
-    "clone": "ALT Fragrances King",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Creed Green Irish Tweed",
-    "clone": "ALT Fragrances Emerald",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
     "original": "Creed Virgin Island Water",
     "clone": "ALT Fragrances Caribbean Water",
     "pct": 90,
@@ -18393,101 +18321,650 @@
     }
   },
   {
-    "original": "Le Labo Another 13",
-    "clone": "ALT Fragrances Reality",
-    "pct": 92,
+    "original": "Tom Ford F**cking Fabulous",
+    "clone": "ALT Fragrances F'N Fantastic",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Le Labo Rose 31",
-    "clone": "ALT Fragrances Thorned Rose",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Le Labo Bergamote 22",
-    "clone": "ALT Fragrances Bergamot 22",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Maison Francis Kurkdjian Gentle Fluidity Gold",
-    "clone": "ALT Fragrances Duchess of Windsor",
-    "pct": 90,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Maison Francis Kurkdjian Grand Soir",
-    "clone": "ALT Fragrances Grand Evening",
-    "pct": 91,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   },
   {
     "original": "Dior Sauvage",
-    "clone": "ALT Fragrances Pristine",
-    "pct": 90,
+    "clone": "ALT Fragrances Farouche",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-      "url": ""
-    }
-  },
-  {
-    "original": "Dior Sauvage Elixir",
-    "clone": "ALT Fragrances Pristine Elixir",
-    "pct": 91,
-    "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   },
   {
     "original": "Yves Saint Laurent Black Opium",
-    "clone": "ALT Fragrances Cafe Noir",
-    "pct": 90,
+    "clone": "ALT Fragrances Fleur Noire",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   },
   {
-    "original": "Yves Saint Laurent Tuxedo",
-    "clone": "ALT Fragrances Tux",
-    "pct": 91,
+    "original": "Chanel Bleu De Chanel EDP",
+    "clone": "ALT Fragrances Bleau",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Coco Mademoiselle",
+    "clone": "ALT Fragrances Mistress",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Carolina Herrera Good Girl",
+    "clone": "ALT Fragrances Stiletto",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Viktor & Rolf Flowerbomb",
+    "clone": "ALT Fragrances Petal Explosion",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Greenwich Village",
+    "clone": "ALT Fragrances Gables",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Chance Eau Tendre",
+    "clone": "ALT Fragrances Fortuna",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Mugler Alien",
+    "clone": "ALT Fragrances Terrestrial",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue",
+    "clone": "ALT Fragrances Splash",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dolce&Gabbana Light Blue Pour Homme",
+    "clone": "ALT Fragrances Splish",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton L'Immensite",
+    "clone": "ALT Fragrances Immense",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Soleil Blanc",
+    "clone": "ALT Fragrances White Sun",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Versace Eros",
+    "clone": "ALT Fragrances Lust",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Escentric Molecules Molecule 01",
+    "clone": "ALT Fragrances Particle",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Gucci Bloom",
+    "clone": "ALT Fragrances Floret",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Gentle Fluidity Gold",
+    "clone": "ALT Fragrances Tender Fluency Gold",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Gentle Fluidity Silver",
+    "clone": "ALT Fragrances Tender Fluency Silver",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Lancôme La Vie Est Belle",
+    "clone": "ALT Fragrances Bella Vita",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Millesime Imperial",
+    "clone": "ALT Fragrances Sovereign",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Creed Aventus for Women",
+    "clone": "ALT Fragrances Señorita",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Good Girl Gone Bad",
+    "clone": "ALT Fragrances Girl Gone Wild",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Orchid",
+    "clone": "ALT Fragrances Truffle",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Thé Noir 29",
+    "clone": "ALT Fragrances Simply Noir",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Whispers in the Library",
+    "clone": "ALT Fragrances Novel",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Replica Coffee Break",
+    "clone": "ALT Fragrances Café",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Margiela Replica Springtime in a Park",
+    "clone": "ALT Fragrances Springtide",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Dior J'adore",
+    "clone": "ALT Fragrances L'amour",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Le Labo Bergamote 22",
+    "clone": "ALT Fragrances Simply Bergamot",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Wood Sage & Sea Salt",
+    "clone": "ALT Fragrances Driftwood",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Chanel Gabrielle",
+    "clone": "ALT Fragrances Elle",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Byredo Blanche",
+    "clone": "ALT Fragrances White",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Amyris Femme",
+    "clone": "ALT Fragrances Iris Femme",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Ralph Lauren Polo Blue",
+    "clone": "ALT Fragrances Blue Horse",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Diptyque Do Son",
+    "clone": "ALT Fragrances Ha Long",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian 724",
+    "clone": "ALT Fragrances 212",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Kilian Angels' Share",
+    "clone": "ALT Fragrances Amber Angel",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Ombre Leather",
+    "clone": "ALT Fragrances Shadow Leather",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Ombre Nomade",
+    "clone": "ALT Fragrances Nomadic Shadow",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Electric Cherry",
+    "clone": "ALT Fragrances Cherry Lightning",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Cherry Smoke",
+    "clone": "ALT Fragrances Cherry Fire",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Hermes Terre d'Hermès",
+    "clone": "ALT Fragrances Terrain",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Peony & Blush Suede",
+    "clone": "ALT Fragrances Velvet Blush",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Bleecker Street",
+    "clone": "ALT Fragrances Deco Drive",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Pacific Chill",
+    "clone": "ALT Fragrances Atlantic Breeze",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Giorgio Armani Acqua Di Gio",
+    "clone": "ALT Fragrances Acqua di ALT",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone Nectarine Blossom & Honey",
+    "clone": "ALT Fragrances Honey Flower",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jo Malone English Pear & Freesia",
+    "clone": "ALT Fragrances Saxon Pear",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Melanie Martinez Pink Milk",
+    "clone": "ALT Fragrances Strawberry Milkshake",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Maison Francis Kurkdjian Oud Satin Mood",
+    "clone": "ALT Fragrances Smooth Agar Spirit",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 New York Nights",
+    "clone": "ALT Fragrances Miami Nights",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Sutton Place",
+    "clone": "ALT Fragrances Venetian",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Café Rose",
+    "clone": "ALT Fragrances Espresso Petals",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Vanilla Sex",
+    "clone": "ALT Fragrances Sensual Vanilla",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Myrrhe Mystère",
+    "clone": "ALT Fragrances Myrrhique",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Afternoon Swim",
+    "clone": "ALT Fragrances Daytime Drift",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Yves Saint Laurent MYSLF Eau de Parfum",
+    "clone": "ALT Fragrances Identity",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   },
   {
     "original": "Valentino Donna Born in Roma",
-    "clone": "ALT Fragrances Rome",
-    "pct": 90,
+    "clone": "ALT Fragrances Amore a Roma",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   },
   {
-    "original": "Burberry Her Elixir",
-    "clone": "ALT Fragrances Strawberry Milkshake",
-    "pct": 91,
+    "original": "Creed Carmina",
+    "clone": "ALT Fragrances Melodia",
+    "pct": null,
     "source": {
-      "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Prada Paradoxe",
+    "clone": "ALT Fragrances Enigma",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Oud Wood Parfum",
+    "clone": "ALT Fragrances Agar Gold Parfum",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Météore",
+    "clone": "ALT Fragrances Asteroid",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Spell on You",
+    "clone": "ALT Fragrances Spell Breaker",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Lovers",
+    "clone": "ALT Fragrances Haters",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Louis Vuitton Attrape-Rêves",
+    "clone": "ALT Fragrances Dream Chaser",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Beekman Place",
+    "clone": "ALT Fragrances Star Island",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Taylor Swift Wonderstruck",
+    "clone": "ALT Fragrances Starstruck",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Burberry Goddess",
+    "clone": "ALT Fragrances Queen",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Tom Ford Black Lacquer",
+    "clone": "ALT Fragrances Noir Varnish",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Bond No. 9 Tribeca",
+    "clone": "ALT Fragrances South of Fifth",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
+      "url": ""
+    }
+  },
+  {
+    "original": "Jean Paul Gaultier Le Male",
+    "clone": "ALT Fragrances The Gentleman",
+    "pct": null,
+    "source": {
+      "name": "ALT. Fragrances official dupe list (supplied to DupesBase)",
       "url": ""
     }
   }
