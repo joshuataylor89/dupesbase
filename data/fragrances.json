@@ -3844,57 +3844,6 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Pink Boa",
-  "brand": "Stéphane Humbert Lucas",
-  "role": "original",
-  "year": 2022,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "50 ml",
-  "tier": "Not rated",
-  "top": [
-   "Black Currant",
-   "Blackberry",
-   "Rosemary",
-   "Bergamot"
-  ],
-  "heart": [
-   "Raspberry",
-   "Vodka",
-   "Basil",
-   "Lily of the Valley"
-  ],
-  "base": [
-   "Strawberry",
-   "Musk",
-   "Peach",
-   "Sandalwood",
-   "Amber",
-   "Patchouli",
-   "Incense"
-  ],
-  "accords": [
-   "Fruity",
-   "Sweet",
-   "Aromatic",
-   "Fresh Spicy",
-   "Vodka",
-   "Woody"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Stéphane Humbert Lucas 777 Pink Boa",
-   "url": "https://www.fragrantica.com/"
-  },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/stephane-humbert-lucas-pink-boa-edp"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Vulcan Baie",
   "brand": "French Avenue",
   "role": "alternative",
@@ -4708,57 +4657,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "God Of Fire",
-  "brand": "Stéphane Humbert Lucas",
-  "role": "original",
-  "year": 2022,
-  "concentration": "",
-  "gender": "Unisex",
-  "size": "10 / 50 ml",
-  "tier": "Not rated",
-  "top": [
-   "Mango",
-   "Lemon",
-   "Ginger",
-   "Red Berries"
-  ],
-  "heart": [
-   "Coumarin",
-   "Jasmine",
-   "Cedar"
-  ],
-  "base": [
-   "Musk",
-   "Agarwood (Oud)",
-   "Amber",
-   "Cypriol Oil or Nagarmotha"
-  ],
-  "accords": [
-   "Fruity",
-   "Tropical",
-   "Sweet",
-   "Citrus",
-   "Fresh",
-   "Woody",
-   "Fresh Spicy",
-   "Musky",
-   "Terpenic",
-   "Oud"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Stéphane Humbert Lucas 777 God of Fire",
-   "url": "https://www.fragrantica.com/"
-  },
-  "factsSource": {
-   "name": "Parfum Exquis",
-   "url": "https://parfumexquis.us/products/god-of-fire"
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
   "name": "Vulcan Feu",
   "brand": "French Avenue",
   "role": "alternative",
@@ -4816,7 +4714,7 @@
  },
  {
   "name": "Soleil De Jeddah Mango Kiss",
-  "brand": "Stéphane Humbert Lucas",
+  "brand": "Stéphane Humbert Lucas 777",
   "role": "original",
   "year": 2022,
   "concentration": "EDP",
@@ -4864,7 +4762,10 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/stephane-humbert-lucas-soleil-de-jeddah-mango-kiss-edp"
-  }
+  },
+  "aliases": [
+   "Soleil De Jeddah Mango Kiss"
+  ]
  },
  {
   "name": "Tropical Kiss",
@@ -6667,7 +6568,7 @@
  },
  {
   "name": "Venom Incarnat",
-  "brand": "Stéphane Humbert Lucas",
+  "brand": "Stéphane Humbert Lucas 777",
   "role": "original",
   "year": 2022,
   "concentration": "EDP",
@@ -6711,7 +6612,10 @@
    "url": "https://www.myperfumeshop.com/products/stephane-humbert-lucas-venom-incarnat-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Venom Incarnat"
+  ]
  },
  {
   "name": "Veneno Scarlet",
@@ -15816,53 +15720,6 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Cuba Gold",
-  "brand": "Cuba",
-  "role": "alternative",
-  "year": 1992,
-  "concentration": "EDT",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Pink Pepper",
-   "Grapefruit"
-  ],
-  "heart": [
-   "Lavender",
-   "Vetiver"
-  ],
-  "base": [
-   "Vanilla",
-   "Amber",
-   "Tonka Bean"
-  ],
-  "accords": [
-   "Lavender",
-   "Vanilla",
-   "Aromatic",
-   "Amber",
-   "Sweet",
-   "Woody",
-   "Fresh Spicy",
-   "Earthy",
-   "Powdery",
-   "Soft Spicy"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Cuba Paris Cuba Gold",
-   "url": "https://www.fragrantica.com/"
-  },
-  "factsSource": {
-   "name": "Fragrance Market",
-   "url": "https://fragrancemarket.com/products/cuba-gold-mens-eau-de-toilette-spray"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Kirké",
   "brand": "Tiziana Terenzi",
   "role": "original",
@@ -21081,61 +20938,6 @@
   "seasonSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Sand Dance",
-  "brand": "Stéphane Humbert Lucas",
-  "role": "original",
-  "year": 2022,
-  "concentration": "",
-  "gender": "Unisex",
-  "size": "50 ml",
-  "tier": "Not rated",
-  "top": [
-   "Whiskey",
-   "Coriander",
-   "Mandarin Orange",
-   "Sesame",
-   "Anise"
-  ],
-  "heart": [
-   "Cacao",
-   "Sandalwood",
-   "Cashmeran"
-  ],
-  "base": [
-   "Tonka Bean",
-   "Benzoin",
-   "Styrax",
-   "Vanilla",
-   "White Cedar Extract",
-   "Patchouli",
-   "Cashmere Wood"
-  ],
-  "accords": [
-   "Woody",
-   "Warm Spicy",
-   "Amber",
-   "Cacao",
-   "Vanilla",
-   "Whiskey",
-   "Powdery",
-   "Balsamic",
-   "Sweet",
-   "Aromatic"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Stéphane Humbert Lucas 777 Sand Dance",
-   "url": "https://www.fragrantica.com/"
-  },
-  "factsSource": {
-   "name": "Parfum Exquis",
-   "url": "https://parfumexquis.us/products/sand-dance"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
  },
  {
   "name": "Vulcan Sable",
@@ -31329,7 +31131,7 @@
   "longevity": "4–6 hours"
  },
  {
-  "name": "Libre L’Eau Nue",
+  "name": "Libre L'Eau Nue",
   "brand": "Yves Saint Laurent",
   "role": "original",
   "year": 2025,
@@ -31365,7 +31167,10 @@
    "url": "https://fragrancemarket.com/products/libre-leau-nue-eau-de-parfum"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Libre L’Eau Nue"
+  ]
  },
  {
   "name": "Oud Mood Elixir",
@@ -57105,7 +56910,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "22 Shades of Judea’s Legendary Fortune",
+  "name": "22 Shades of Judea's Legendary Fortune",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 2020,
@@ -57157,7 +56962,10 @@
    "url": "https://theduabrand.com/products/22-shades-of-judea-s-legendary-fortune"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "22 Shades of Judea’s Legendary Fortune"
+  ]
  },
  {
   "name": "Judea's Casino Royale",
@@ -59117,7 +58925,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Royal Chariot’s Legendary Tux",
+  "name": "Royal Chariot's Legendary Tux",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 2023,
@@ -59166,7 +58974,10 @@
    "url": "https://theduabrand.com/products/royal-chariot-s-legendary-tux"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Royal Chariot’s Legendary Tux"
+  ]
  },
  {
   "name": "Elixir of His Desire",
@@ -59662,7 +59473,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "L’Eau d’Issey Pour Homme Noir Ambre",
+  "name": "L'Eau d'Issey Pour Homme Noir Ambre",
   "brand": "Issey Miyake",
   "role": "original",
   "year": 2016,
@@ -59695,7 +59506,10 @@
    "url": "https://www.chaosfragrances.com/products/l-eau-d-issey-pour-homme-noir-ambre-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "L’Eau d’Issey Pour Homme Noir Ambre"
+  ]
  },
  {
   "name": "Homme Noir 1691",
@@ -61250,7 +61064,7 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "King’s Holy Grail Oud",
+  "name": "King's Holy Grail Oud",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 2021,
@@ -61296,7 +61110,10 @@
    "url": "https://theduabrand.com/products/king-s-holy-grail-oud"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "aliases": [
+   "King’s Holy Grail Oud"
+  ]
  },
  {
   "name": "Brickell",
@@ -77285,7 +77102,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Jimmy Choo L'Eau",
+  "name": "L'Eau",
   "brand": "Jimmy Choo",
   "role": "original",
   "year": 2017,
@@ -77317,7 +77134,10 @@
    "url": "https://www.myperfumeshop.com/products/jimmy-choo-leau-edt"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Jimmy Choo L'Eau"
+  ]
  },
  {
   "name": "Viva La Juicy Rose",
@@ -78347,7 +78167,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Guess Girl",
+  "name": "Girl",
   "brand": "Guess",
   "role": "original",
   "year": 2013,
@@ -78389,10 +78209,13 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/guess-girl-edt"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "aliases": [
+   "Guess Girl"
+  ]
  },
  {
-  "name": "Halston Classic",
+  "name": "Classic",
   "brand": "Halston",
   "role": "original",
   "year": 1975,
@@ -78433,7 +78256,10 @@
    "url": "https://www.chaosfragrances.com/products/halston-cologne"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Halston Classic"
+  ]
  },
  {
   "name": "Eau Des Merveilles Bleue",
@@ -79414,7 +79240,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "MCM Eau de Parfum",
+  "name": "Eau de Parfum",
   "brand": "MCM",
   "role": "original",
   "year": 2021,
@@ -79445,7 +79271,10 @@
    "url": "https://www.chaosfragrances.com/products/mcm-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "MCM Eau de Parfum"
+  ]
  },
  {
   "name": "Pink Bouquet",
@@ -82113,7 +81942,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Tiffany & Co. Eau de Parfum",
+  "name": "& Co. Eau de Parfum",
   "brand": "Tiffany",
   "role": "original",
   "year": 2017,
@@ -82148,7 +81977,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Tiffany & Co. Eau de Parfum"
+  ]
  },
  {
   "name": "Loveme",
@@ -82231,7 +82063,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Vera Wang for Women",
+  "name": "for Women",
   "brand": "Vera Wang",
   "role": "original",
   "year": 2002,
@@ -82261,7 +82093,10 @@
    "url": "https://www.chaosfragrances.com/products/vera-wang-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Vera Wang for Women"
+  ]
  },
  {
   "name": "For Her Musc Noir",
@@ -84919,7 +84754,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Missoni Women Eau de Toilette",
+  "name": "Women Eau de Toilette",
   "brand": "Missoni",
   "role": "alternative",
   "year": 2015,
@@ -84950,7 +84785,10 @@
    "url": "https://www.chaosfragrances.com/products/missoni-edt"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "aliases": [
+   "Missoni Women Eau de Toilette"
+  ]
  },
  {
   "name": "Lady Emblem",
@@ -86944,7 +86782,7 @@
   "longevity": "4–6 hours"
  },
  {
-  "name": "Missoni Women Eau de Parfum",
+  "name": "Women Eau de Parfum",
   "brand": "Missoni",
   "role": "alternative",
   "year": 2015,
@@ -86975,7 +86813,10 @@
    "url": "https://www.chaosfragrances.com/products/missoni-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Missoni Women Eau de Parfum"
+  ]
  },
  {
   "name": "Sensual Instinct",
@@ -87657,7 +87498,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Boucheron Pour Femme",
+  "name": "Pour Femme",
   "brand": "Boucheron",
   "role": "original",
   "year": 1988,
@@ -87707,7 +87548,10 @@
    "url": "https://www.chaosfragrances.com/products/boucheron-edt"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Boucheron Pour Femme"
+  ]
  },
  {
   "name": "Splendida Magnolia Sensuel",
@@ -89076,53 +88920,6 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)"
- },
- {
-  "name": "Daarej pour Femme",
-  "brand": "Rasasi",
-  "role": "alternative",
-  "year": 2009,
-  "concentration": "EDP",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Peach",
-   "Orange",
-   "Green Notes",
-   "Bergamot"
-  ],
-  "heart": [
-   "Heliotrope",
-   "Orchid",
-   "Tuberose",
-   "Jasmine",
-   "Lily-of-the-Valley"
-  ],
-  "base": [
-   "Caramel",
-   "Vetiver",
-   "Musk",
-   "Sandalwood",
-   "Amber",
-   "Patchouli"
-  ],
-  "accords": [
-   "Amber"
-  ],
-  "season": [
-   "Fall"
-  ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Rasasi Daarej pour Femme EDP",
-   "url": "https://www.chaosfragrances.com/products/rasasi-daarej-pour-femme"
-  },
-  "perfumer": "",
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
  },
  {
   "name": "Venomous Rose",
@@ -93598,7 +93395,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Chloé Eau de Toilette",
+  "name": "Eau de Toilette",
   "brand": "Chloé",
   "role": "original",
   "year": 2009,
@@ -93628,7 +93425,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Chloé Eau de Toilette"
+  ]
  },
  {
   "name": "Sunset Rose",
@@ -94201,7 +94001,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Odin’s Voyage",
+  "name": "Odin's Voyage",
   "brand": "La Ree Fragrances",
   "role": "alternative",
   "year": 2019,
@@ -94228,7 +94028,10 @@
    "url": "https://lareefragrances.com/products/odins-voyage"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Odin’s Voyage"
+  ]
  },
  {
   "name": "Private Beach",
@@ -94265,7 +94068,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Baby’s Favorite",
+  "name": "Baby's Favorite",
   "brand": "La Ree Fragrances",
   "role": "alternative",
   "year": 2016,
@@ -94294,7 +94097,10 @@
    "url": "https://lareefragrances.com/products/babys-favorite"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Baby’s Favorite"
+  ]
  },
  {
   "name": "Wonder Rose",
@@ -107347,8 +107153,8 @@
   "role": "original",
   "year": 2022,
   "concentration": "",
-  "gender": "",
-  "size": "",
+  "gender": "Unisex",
+  "size": "10 / 50 ml",
   "tier": "Not rated",
   "top": [
    "Mango",
@@ -107367,7 +107173,18 @@
    "Amber",
    "Cypriol Oil or Nagarmotha"
   ],
-  "accords": [],
+  "accords": [
+   "Fruity",
+   "Tropical",
+   "Sweet",
+   "Citrus",
+   "Fresh",
+   "Woody",
+   "Fresh Spicy",
+   "Musky",
+   "Terpenic",
+   "Oud"
+  ],
   "season": [],
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
@@ -107375,7 +107192,15 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "factsSource": {
+   "name": "Parfum Exquis",
+   "url": "https://parfumexquis.us/products/god-of-fire"
+  },
+  "aliases": [
+   "God Of Fire",
+   "Stéphane Humbert Lucas God Of Fire"
+  ]
  },
  {
   "name": "Opulent Dubai",
@@ -111255,9 +111080,9 @@
   "brand": "Stéphane Humbert Lucas 777",
   "role": "original",
   "year": 2022,
-  "concentration": "",
-  "gender": "",
-  "size": "",
+  "concentration": "EDP",
+  "gender": "Unisex",
+  "size": "50 ml",
   "tier": "Not rated",
   "top": [
    "Black Currant",
@@ -111280,7 +111105,14 @@
    "Patchouli",
    "Incense"
   ],
-  "accords": [],
+  "accords": [
+   "Fruity",
+   "Sweet",
+   "Aromatic",
+   "Fresh Spicy",
+   "Vodka",
+   "Woody"
+  ],
   "season": [],
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
@@ -111288,7 +111120,15 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "factsSource": {
+   "name": "MyPerfumeShop",
+   "url": "https://www.myperfumeshop.com/products/stephane-humbert-lucas-pink-boa-edp"
+  },
+  "aliases": [
+   "Pink Boa",
+   "Stéphane Humbert Lucas Pink Boa"
+  ]
  },
  {
   "name": "Zenith Santal",
@@ -111424,8 +111264,8 @@
   "role": "original",
   "year": 2022,
   "concentration": "",
-  "gender": "",
-  "size": "",
+  "gender": "Unisex",
+  "size": "50 ml",
   "tier": "Not rated",
   "top": [
    "Whiskey",
@@ -111448,7 +111288,18 @@
    "Patchouli",
    "Cashmere Wood"
   ],
-  "accords": [],
+  "accords": [
+   "Woody",
+   "Warm Spicy",
+   "Amber",
+   "Cacao",
+   "Vanilla",
+   "Whiskey",
+   "Powdery",
+   "Balsamic",
+   "Sweet",
+   "Aromatic"
+  ],
   "season": [],
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
@@ -111456,7 +111307,15 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "factsSource": {
+   "name": "Parfum Exquis",
+   "url": "https://parfumexquis.us/products/sand-dance"
+  },
+  "aliases": [
+   "Sand Dance",
+   "Stéphane Humbert Lucas Sand Dance"
+  ]
  },
  {
   "name": "Vulcan Sable",
@@ -113837,7 +113696,7 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Emir Lueur D’espoir Arena",
+  "name": "Emir Lueur D'espoir Arena",
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 2024,
@@ -113867,7 +113726,10 @@
    "url": "https://pariscornerperfumes.com/products/lueur-arena"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Emir Lueur D’espoir Arena"
+  ]
  },
  {
   "name": "Killer Oud Jubilant",
@@ -127042,9 +126904,9 @@
   "name": "Daarej Pour Femme",
   "brand": "Rasasi",
   "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
+  "year": 2009,
+  "concentration": "EDP",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
   "top": [
@@ -127060,8 +126922,12 @@
    "Musk",
    "Cedar"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Amber"
+  ],
+  "season": [
+   "Fall"
+  ],
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
@@ -127070,8 +126936,12 @@
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours",
   "aliases": [
-   "Pour Femme"
-  ]
+   "Pour Femme",
+   "Daarej pour Femme",
+   "Rasasi Daarej pour Femme"
+  ],
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX"
  },
  {
   "name": "Red Temptation Elixir",
@@ -133427,10 +133297,31 @@
   "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
+  "top": [
+   "Pink Pepper",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Lavender",
+   "Vetiver"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Tonka Bean"
+  ],
+  "accords": [
+   "Lavender",
+   "Vanilla",
+   "Aromatic",
+   "Amber",
+   "Sweet",
+   "Woody",
+   "Fresh Spicy",
+   "Earthy",
+   "Powdery",
+   "Soft Spicy"
+  ],
   "season": [],
   "notesNote": "Notes as listed by FragranceNet.",
   "source": {
@@ -133449,7 +133340,11 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Cuba Gold",
+   "Cuba Cuba Gold"
+  ]
  },
  {
   "name": "Pure XS",
