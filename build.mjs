@@ -825,8 +825,9 @@ ${disclosureBox}
   for (const g of GUIDES) {
     if (Date.parse(g.at) > nowG) continue;
     const items = g.items.map((it) => { const f = byFull[it.full]; if (!f) throw new Error('guides.json: unknown ' + it.full); return { ...it, f }; });
-    const ref = (it) => { const p = pairOf(it.f); return p && p.asClone ? BY[p.with] : null; };
-    const rows = items.map((it, i) => { const o = ref(it); return `<tr><td>${i + 1}</td><td><a href="#${it.f.slug}">${esc(it.f.full)}</a></td><td>${esc(it.f.concentration || '—')}</td><td>${it.f.year || '—'}</td><td>${o ? `<a href="/fragrance/${o.slug}/">${esc(o.full)}</a>` : esc(it.ref || '—')}</td></tr>`; }).join('\n');
+    const ref = (it) => { if (it.vs) { if (!byFull[it.vs]) throw new Error('guides.json: unknown vs ' + it.vs); return byFull[it.vs]; } if (it.ref) return null; const p = pairOf(it.f); return p && p.asClone ? BY[p.with] : null; };
+    const tiered = items.some((it) => it.tier);
+    const rows = items.map((it, i) => { const o = ref(it); return `<tr><td>${tiered ? `<b>${esc(it.tier)}</b>` : i + 1}</td><td><a href="#${it.f.slug}">${esc(it.f.full)}</a></td><td>${esc(it.f.concentration || '—')}</td><td>${it.f.year || '—'}</td><td>${o ? `<a href="/fragrance/${o.slug}/">${esc(o.full)}</a>` : esc(it.ref || '—')}</td></tr>`; }).join('\n');
     const body = `<article>
 <span class="pill">${esc(g.kicker)}</span>
 <h1>${esc(g.h1 || g.title)}</h1>
@@ -835,12 +836,12 @@ ${g.intro.map((x, i) => `<p${i ? '' : ' class="lead"'}>${x}</p>`).join('\n')}
 <p><b>How this list works.</b> ${g.how || 'This is an editorial ranking. We have not tested these fragrances ourselves, so the notes come from the published sources linked on each fragrance page, and every "compared to" link is named with its source. Use the list to build a shortlist, then sample before you buy a full bottle.'}</p>
 <h2>${esc(g.tableHead || 'The list at a glance')}</h2>
 <div class="tablewrap"><table>
-<tr><th>#</th><th>Fragrance</th><th>Concentration</th><th>Released</th><th>${esc(g.refHead || 'Commonly compared to')}</th></tr>
+<tr><th>${tiered ? 'Tier' : '#'}</th><th>Fragrance</th><th>Concentration</th><th>Released</th><th>${esc(g.refHead || 'Commonly compared to')}</th></tr>
 ${rows}
 </table></div>
 <h2>${esc(g.listHead || 'The picks')}</h2>
-${items.map((it, i) => `${productCard(it.f, i + 1)}
-<p><b>Why it made the list:</b> ${it.why}${ref(it) ? ` <a href="/compare/${pairSlug(ref(it), it.f)}/">Compare it with ${esc(ref(it).full)}</a>.` : ''}</p>`).join('\n')}
+${items.map((it, i) => `${tiered && it.tier !== (items[i - 1] || {}).tier ? `<h2 id="tier-${esc(it.tier.toLowerCase())}">${esc((g.tiers || {})[it.tier] || it.tier + '-Tier')}</h2>\n` : ''}${productCard(it.f, tiered ? null : i + 1)}
+<p><b>${esc(it.whyLabel || g.whyLabel || 'Why it made the list:')}</b> ${it.why}${ref(it) ? ` <a href="/compare/${pairSlug(ref(it), it.f)}/">Compare it with ${esc(ref(it).full)}</a>.` : ''}</p>`).join('\n')}
 ${g.outro ? `<h2>${esc(g.outroHead || 'How to choose')}</h2>\n${g.outro}` : ''}
 ${faqBlock(g.faq)}
 ${sourcesFor(items.map((x) => x.f))}
