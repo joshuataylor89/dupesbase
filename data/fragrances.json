@@ -97650,28 +97650,6 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Leather and Spice",
-  "brand": "Westside",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Warm Neroli",
   "brand": "Marks & Spencer",
   "role": "alternative",
@@ -118893,28 +118871,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Nitro Yellow",
-  "brand": "Dumont",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Imperial Valley",
   "brand": "Gissah Perfumes",
   "role": "original",
@@ -119263,28 +119219,6 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)"
- },
- {
-  "name": "Hawas Ruby",
-  "brand": "Rasasi",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours"
  },
  {
   "name": "Game of Spades Royale",
@@ -128630,28 +128564,6 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Poisonous",
-  "brand": "Alexandria",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Pure Poison",
   "brand": "Dior",
   "role": "original",
@@ -130492,28 +130404,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Amber Oud Neroli",
-  "brand": "Al Haramain",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Love in White",
   "brand": "Maison Alhambra",
   "role": "alternative",
@@ -131922,28 +131812,6 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Tonka",
-  "brand": "Karisma",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Bleu de Chanel Parfum",
   "brand": "Chanel",
   "role": "original",
@@ -132208,28 +132076,6 @@
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
-  "name": "Storm",
-  "brand": "Montagne Parfums",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -134373,28 +134219,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Caramelized Almond",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Powdery Coconut",
   "brand": "Dossier",
   "role": "alternative",
@@ -135100,28 +134924,6 @@
  },
  {
   "name": "Petal Please",
-  "brand": "Fine'ry",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
-  "name": "After Hours",
   "brand": "Fine'ry",
   "role": "alternative",
   "year": 0,
@@ -142085,28 +141887,6 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
-  "name": "Al Qusar",
-  "brand": "Ahmed Al Maghribi",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
  },
  {
@@ -155128,39 +154908,6 @@
   }
  },
  {
-  "name": "Fellujah Intense",
-  "brand": "Junaid Perfumes",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Mandarin Orange",
-   "Grapefruit",
-   "Citrus Rind"
-  ],
-  "heart": [
-   "Ginger",
-   "Aquatic Notes"
-  ],
-  "base": [
-   "Ambroxan",
-   "Ambergris",
-   "Musk"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–9.5 hours",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  }
- },
- {
   "name": "Soaked Sun Exclusif",
   "brand": "Grandeur",
   "role": "alternative",
@@ -156015,22 +155762,6 @@
   ]
  },
  {
-  "name": "Ambery Almond",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": ""
- },
- {
   "name": "Gorgeous Jasmine",
   "brand": "The Dua Brand",
   "role": "alternative",
@@ -156078,22 +155809,6 @@
  {
   "name": "La Vita Bella",
   "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": ""
- },
- {
-  "name": "Fruity Redcurrant",
-  "brand": "Dossier",
   "role": "alternative",
   "year": 0,
   "concentration": "",
