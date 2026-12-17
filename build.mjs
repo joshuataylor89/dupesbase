@@ -168,7 +168,7 @@ function page({ title, desc, url, body, type = 'website', datePublished, wide = 
   const graph = [];
   if (faq && faq.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   if (type === 'article') {
-    graph.push({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: `${cfg.domain}/og-card.jpg`, datePublished, dateModified: datePublished, mainEntityOfPage: full, author: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain }, publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain } });
+    graph.push({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: image ? cfg.domain + image : `${cfg.domain}/og-card.jpg`, datePublished, dateModified: datePublished, mainEntityOfPage: full, author: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain }, publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain } });
     const faqs = [...String(body).matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map((m) => ({ '@type': 'Question', name: m[1].replace(/<[^>]+>/g, ''), acceptedAnswer: { '@type': 'Answer', text: m[2].replace(/<[^>]+>/g, '') } }));
     if (faqs.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs });
   }
@@ -224,7 +224,7 @@ ${body}
 </div></footer>
 ${scripts}
 <script>(function(){var P={tq:'home','hh-q':'database','cmp-a':'compare','cmp-b':'compare'},T={},L={};function cnt(id){if(id==='tq')return document.querySelectorAll('#tiles .tile:not([hidden])').length;if(id==='hh-q'){var c=document.getElementById('hh-count'),m=c&&c.textContent.replace(/,/g,'').match(/\\d+/);return m?+m[0]:-1}var l=document.getElementById(id+'-list');return l?l.querySelectorAll('li').length:-1}function send(el){var v=(el.value||'').trim();if(v.length<2||L[el.id]===v.toLowerCase())return;L[el.id]=v.toLowerCase();var b=JSON.stringify({q:v,w:P[el.id],n:cnt(el.id)});try{navigator.sendBeacon('/api/search',new Blob([b],{type:'application/json'}))}catch(e){}}document.addEventListener('input',function(e){var el=e.target;if(!el||!P[el.id])return;clearTimeout(T[el.id]);T[el.id]=setTimeout(function(){send(el)},1500)});document.addEventListener('keydown',function(e){var el=e.target;if(e.key==='Enter'&&el&&P[el.id]){clearTimeout(T[el.id]);setTimeout(function(){send(el)},300)}})})();</script>
-<script>(function(){function go(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,s=/(^|\\.)amazon\\.com\\//.test(h)?'amazon':/jomashop\\.com|anrdoezrs\\.net|jdoqocy\\.com|tkqlhce\\.com|dpbolvw\\.net|kqzyfj\\.com/.test(h)?'jomashop':'';if(!s)return;var i='';try{var u=new URL(h);i=u.searchParams.get('k')||u.searchParams.get('q')||decodeURIComponent(u.pathname.split('/').pop()||'')}catch(x){}if(!i)i=(a.getAttribute('aria-label')||a.textContent||'').trim();try{navigator.sendBeacon('/api/click',new Blob([JSON.stringify({s:s,p:location.pathname,i:i})],{type:'application/json'}))}catch(x){}}document.addEventListener('click',go,true);document.addEventListener('auxclick',function(e){if(e.button===1)go(e)},true)})();</script>
+<script>(function(){function go(e){var a=e.target&&e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href,s=/(^|\\.)amazon\\.com\\/|link\\.amazon\\/|amzn\\.to\\//.test(h)?'amazon':/jomashop\\.com|anrdoezrs\\.net|jdoqocy\\.com|tkqlhce\\.com|dpbolvw\\.net|kqzyfj\\.com/.test(h)?'jomashop':'';if(!s)return;var i='';try{var u=new URL(h);i=u.searchParams.get('k')||u.searchParams.get('q')||decodeURIComponent(u.pathname.split('/').pop()||'')}catch(x){}if(!i)i=(a.getAttribute('aria-label')||a.textContent||'').trim();try{navigator.sendBeacon('/api/click',new Blob([JSON.stringify({s:s,p:location.pathname,i:i})],{type:'application/json'}))}catch(x){}}document.addEventListener('click',go,true);document.addEventListener('auxclick',function(e){if(e.button===1)go(e)},true)})();</script>
 <script src="https://www.anrdoezrs.net/am/101926594/include/allCj/am.js"></script>
 ${CF_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "${CF_TOKEN}"}'></script>` : ''}
 </body>
@@ -853,6 +853,103 @@ ${disclosureBox}
   }
 }
 
+// ---------- Spotlight: French Avenue Dusk Till Dawn gift set ----------
+{
+  const at = '2026-12-17T21:20:00Z';
+  const slug = 'french-avenue-dusk-till-dawn-gift-set';
+  const SHOP = 'https://link.amazon/B07MQ4ANb';
+  const IMG = '/img/posts/dusk-till-dawn/';
+  const vf = byFull['French Avenue Vulcan Feu'], lb = byFull['French Avenue Liquid Brun'];
+  const gof = byFull['Stéphane Humbert Lucas 777 God of Fire'], alt = byFull['Parfums de Marly Althair'];
+  if (!vf || !lb || !gof || !alt) throw new Error('dusk-till-dawn: missing fragrance');
+  const low = (a) => a.map((x) => x.toLowerCase().replace(/wood$/, '').replace(/ bean$/, '').trim());
+  const shared = (a, b) => { const B = new Set(low(b.allNotes)); return a.allNotes.filter((n, i) => B.has(low([n])[0])); };
+  const sVF = shared(vf, gof), sLB = shared(lb, alt);
+  const PAIRS_RAW = JSON.parse(fs.readFileSync(path.join(root, 'data', 'pairs.json'), 'utf8'));
+  const rated = PAIRS_RAW.filter((p) => p.pct), top99 = rated.filter((p) => p.pct >= 99).length;
+  const vfA = (vf.aotc || []).find((a) => a.orig.slug === gof.slug);
+  const pct = (o, c) => (PAIRS_RAW.find((p) => p.original === o.full && p.clone === c.full) || {}).pct;
+  const pVF = pct(gof, vf), pLB = pct(alt, lb);
+  const fmtD = (ms) => new Date(ms).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' });
+  const pyr = (f) => `<dl class="sp-pyr">${[['Top', f.top], ['Heart', f.heart], ['Base', f.base]].filter(([, v]) => v && v.length).map(([k, v]) => `<div><dt>${k}</dt><dd>${v.map(esc).join(' · ')}</dd></div>`).join('')}</dl>`;
+  const look = (f, o, p, mode, color, blurb, extra) => `<section class="sp-look sp-${color}" id="${f.slug}">
+<div class="sp-look-img">${pic(f)}</div>
+<div class="sp-look-txt"><p class="sp-eyebrow">${mode}</p><h2>${esc(f.name)}</h2>
+<p class="sp-match"><span class="sp-pct">${p}%</span> closeness to <a href="/fragrance/${o.slug}/">${esc(o.full)}</a></p>
+${blurb}
+${pyr(f)}
+<div class="aotc-perf"><span><small>Projection</small>${esc(f.projection || '—')}</span><span><small>Longevity</small>${esc(f.longevity || '—')}</span></div>
+${extra}
+<p class="sp-links"><a href="/compare/${pairSlug(o, f)}/">${esc(f.name)} vs ${esc(o.name)}, side by side →</a></p></div></section>`;
+  const faq = [
+    ['What is in the French Avenue Dusk Till Dawn gift set?', 'Two 100 ml bottles: French Avenue Vulcan Feu and French Avenue Liquid Brun, packed in a printed gift box with a sunset on one side and a full moon on the other.'],
+    ['What is Liquid Brun a dupe of?', `Liquid Brun is a clone of Parfums de Marly Althaïr. It carries a ${pLB}% closeness rating on DupesBase, one of only ${top99} pairings rated 99% or higher out of ${rated.length.toLocaleString('en-US')} rated pairs.`],
+    ['What is Vulcan Feu a dupe of?', `Vulcan Feu is a clone of Stéphane Humbert Lucas 777 God of Fire, with a ${pVF}% closeness rating on DupesBase.`],
+    ['Which one should I wear during the day, and which at night?', 'Vulcan Feu is the daytime bottle: mango, lemon and ginger make it bright and juicy. Liquid Brun is the night bottle: cinnamon, bourbon vanilla and praline make it warm and cozy.'],
+    ['Is the Dusk Till Dawn set a good holiday gift?', 'Yes. It comes ready to give in a gift box, includes two full-size bottles and covers both day and night, so it works as a present for someone else or as a treat for yourself.'],
+  ];
+  const body = `<article class="sp">
+<header class="sp-hero">
+<div class="sp-hero-txt"><span class="pill">HOLIDAY GIFT EDIT</span>
+<h1>French Avenue Dusk Till Dawn Gift Set: Vulcan Feu by Day, Liquid Brun by Night</h1>
+<p class="sp-dek">Two French Avenue favorites in one box. One is a ${pVF}% match for Stéphane Humbert Lucas God of Fire. The other is a ${pLB}% match for Parfums de Marly Althaïr, one of the closest clones on DupesBase.</p>
+<p class="meta">By Joshua, founder of DupesBase · ${esc(fmtD(Date.parse(at)))}</p>
+<a class="btn sp-cta" href="${SHOP}" target="_blank" rel="sponsored nofollow noopener">Shop the set on Amazon →</a></div>
+<figure class="sp-hero-img"><img src="${IMG}hero.webp" width="447" height="447" alt="French Avenue Dusk Till Dawn gift set with Vulcan Feu and Liquid Brun bottles in front of the sunset gift box" fetchpriority="high"></figure>
+</header>
+
+<p class="lead sp-drop">The holidays are the one time of year a fragrance box is never the wrong gift. French Avenue’s <b>Dusk Till Dawn</b> set puts two 100 ml bottles side by side: <a href="/fragrance/${vf.slug}/">Vulcan Feu</a> and <a href="/fragrance/${lb.slug}/">Liquid Brun</a>. The box tells the story before you open it. A tropical sunset with mangoes on one side, a full moon with white flowers on the other. One bottle for the day, one for the night.</p>
+
+<nav class="sp-toc" aria-label="In this article"><a href="#${vf.slug}">Vulcan Feu</a><a href="#${lb.slug}">Liquid Brun</a><a href="#day-night">Day vs night</a><a href="#gift">Why it’s the gift</a><a href="#faq">FAQ</a></nav>
+
+<div class="sp-gallery">
+<figure><img src="${IMG}set-front.webp" width="900" height="852" loading="lazy" alt="Vulcan Feu and Liquid Brun bottles standing in front of the Dusk Till Dawn box"><figcaption>The pair: teal Vulcan Feu with its gold snake, and the brown Liquid Brun.</figcaption></figure>
+<figure><img src="${IMG}box-open.webp" width="896" height="900" loading="lazy" alt="Dusk Till Dawn gift box open with both bottles inside"><figcaption>Ready to give, no wrapping skills needed.</figcaption></figure>
+</div>
+
+${look(vf, gof, pVF, 'Dusk · Your daytime bottle', 'teal', `<p>Vulcan Feu is the sunny half of the set. It opens with <b>mango, lemon and ginger</b>, then pink pepper, jasmine and violet, and dries down to tonka, cedar and ambergris. It’s juicy and bright, which is why it’s the one to reach for in daylight: at the office, at brunch, on a weekend out.</p>
+<p>It’s modeled on <a href="/fragrance/${gof.slug}/">Stéphane Humbert Lucas 777 God of Fire</a>, a niche mango fragrance that costs many times more. The two share ${sVF.length} published notes, including ${sVF.slice(0, 4).map((n) => n.toLowerCase()).join(', ')}.</p>`, vfA ? `<p class="hh-note">Vulcan Feu ranks <b>#${vfA.rank} of ${vfA.N}</b> in our <a href="/${vfA.slug}/">God of Fire Attack of the Clones deathmatch</a>.</p>` : '')}
+
+<blockquote class="sp-quote">“${pLB}% is about as close as a clone gets. Liquid Brun is one of only ${top99} pairings in the whole database rated that high.”</blockquote>
+
+${look(lb, alt, pLB, 'Till Dawn · Your night bottle', 'brun', `<p>If Vulcan Feu is golden hour, Liquid Brun is the night after. It opens with <b>cinnamon, cardamom, orange blossom and bergamot</b>, moves into bourbon vanilla and elemi, and settles on praline, ambroxan, musk and guaiac wood. Warm, sweet and spicy, made for cold nights, dinners and holiday parties.</p>
+<p>This is the headline of the set. Liquid Brun is a clone of <a href="/fragrance/${alt.slug}/">Parfums de Marly Althaïr</a> and carries a <b>${pLB}% closeness rating</b>. Its top and heart notes match Althaïr’s published notes one for one, and ${sLB.length} notes are shared in total. Out of ${rated.length.toLocaleString('en-US')} rated pairings on DupesBase, only ${top99} reach 99%.</p>`, `<aside class="sp-own"><b>I own it.</b> Liquid Brun is in my own collection, and it’s one of my go-to bottles for winter.<span>Joshua, founder of DupesBase</span></aside>`)}
+
+<section class="sp-dn" id="day-night"><h2>Day vs night, at a glance</h2>
+<div class="tablewrap"><table>
+<tr><th></th><th>Vulcan Feu</th><th>Liquid Brun</th></tr>
+<tr><td>Best time</td><td>Daytime</td><td>Night</td></tr>
+<tr><td>Inspired by</td><td><a href="/fragrance/${gof.slug}/">${esc(gof.full)}</a></td><td><a href="/fragrance/${alt.slug}/">${esc(alt.full)}</a></td></tr>
+<tr><td>Closeness</td><td>${pVF}%</td><td>${pLB}%</td></tr>
+<tr><td>Mood</td><td>Juicy, tropical, bright</td><td>Warm, sweet, spicy</td></tr>
+<tr><td>Key notes</td><td>Mango, lemon, ginger, jasmine</td><td>Cinnamon, cardamom, bourbon vanilla, praline</td></tr>
+<tr><td>Size in the set</td><td>100 ml</td><td>100 ml</td></tr>
+<tr><td>Projection</td><td>${esc(vf.projection || '—')}</td><td>${esc(lb.projection || '—')}</td></tr>
+<tr><td>Longevity</td><td>${esc(vf.longevity || '—')}</td><td>${esc(lb.longevity || '—')}</td></tr>
+</table></div>
+<p class="hh-note">Projection and longevity are estimates supplied to DupesBase by the site owner, not lab measurements. Skin, weather and number of sprays all change them.</p></section>
+
+<section class="sp-gift" id="gift"><figure><img src="${IMG}box.webp" width="900" height="895" loading="lazy" alt="Front of the French Avenue Dusk Till Dawn gift box with a sunset and a full moon"></figure>
+<div><p class="sp-eyebrow">Gift it, or keep it</p><h2>Why it’s the holiday gift to get</h2>
+<ul class="sp-list">
+<li><b>Two full bottles.</b> 100 ml of each, not minis.</li>
+<li><b>Day and night covered.</b> A bright scent and a cozy scent in one box.</li>
+<li><b>Niche-inspired.</b> The profiles of God of Fire and Althaïr, without niche prices.</li>
+<li><b>Already gift-ready.</b> The printed box does the wrapping for you.</li>
+</ul>
+<p>Buying for someone who loves fragrance? This is an easy win. Buying for yourself? Also fair. Winter is Liquid Brun’s season, and Vulcan Feu will carry you into spring.</p>
+<a class="btn sp-cta" href="${SHOP}" target="_blank" rel="sponsored nofollow noopener">Check today’s price on Amazon →</a></div></section>
+
+<div id="faq">${faqBlock(faq)}</div>
+<p class="hh-note">Closeness percentages are the ratings listed on DupesBase, not lab tests. Notes are as listed by Fragrantica. The concentration on the gift set listing may differ from the bottles sold alone, so check the listing before you buy. Gift set photos: French Avenue product images.</p>
+<h2>Sources</h2>
+<ul>${[...new Map([vf, lb, gof, alt].filter((f) => f.source).map((f) => [f.source.name, f.source.url])).entries()].map(([n, u]) => `<li>${u ? `<a href="${esc(u)}" rel="noopener nofollow" target="_blank">${esc(n)}</a>` : esc(n)}</li>`).join('')}<li>Product facts: <a href="https://www.myperfumeshop.com/" rel="noopener nofollow" target="_blank">MyPerfumeShop</a></li><li>Gift set photos: French Avenue product images</li></ul>
+${disclosureBox}
+</article>`;
+  const post = { slug, title: 'French Avenue Dusk Till Dawn Gift Set: Vulcan Feu and Liquid Brun Dupes', desc: `French Avenue Dusk Till Dawn gift set: Vulcan Feu (${pVF}% God of Fire dupe) for day and Liquid Brun (${pLB}% Althaïr dupe) for night. Notes, wear and why it makes a great holiday gift.`, body, blurb: `Vulcan Feu for day, Liquid Brun for night. Liquid Brun is a ${pLB}% Althaïr clone, one of the closest on the site.`, kicker: 'HOLIDAY GIFT EDIT', hero: lb, at, noStrip: true, cover: IMG + 'hero.webp', og: IMG + 'og.jpg', photoFr: [vf, lb], faq };
+  if (Date.parse(at) <= (process.env.BUILD_NOW ? Date.parse(process.env.BUILD_NOW) : Date.now())) posts.push(post);
+}
+
 // ---------- Static pages ----------
 const aboutFaq = [
   ['What is a fragrance clone, and how is it different from a fake perfume?', 'A fragrance clone, also called a perfume dupe or cologne alternative, is a fragrance made and sold under its own name by a real perfume house, inspired by the scent profile of a popular designer or niche original. A fake perfume copies the original brand’s name and packaging. Clones are sold openly by retailers worldwide.'],
@@ -941,8 +1038,8 @@ write('', page({ title: `${cfg.siteName}: Fragrance Dupes Database`, desc: 'A se
 const postPhotos = (p) => { const seen = []; for (const m of p.body.matchAll(/\/fragrance\/([a-z0-9-]+)\//g)) { const f = BY[m[1]]; if (f && !seen.includes(f)) seen.push(f); } p.photoFr = seen; return seen; };
 const photoStrip = (p) => { const fr = postPhotos(p).slice(0, 10); return fr.length ? `<div class="post-photos" aria-label="Bottles featured in this post">${fr.map((f) => `<a class="pp" href="/fragrance/${f.slug}/" title="${esc(f.full)}">${pic(f)}<span>${esc(f.full)}</span></a>`).join('')}</div>` : ''; };
 for (const p of posts) { if (p.noStrip) continue; const ps = photoStrip(p); if (ps) p.body = p.body.replace(/(<p class="meta">[^<]*<\/p>)/, `$1\n${ps}`); }
-for (const p of posts) write(p.slug, page({ title: `${p.title} | ${cfg.siteName}`, desc: p.desc, url: `/${p.slug}/`, body: p.body, type: 'article', datePublished: p.at ? p.at.slice(0, 10) : published, crumbs: [['Home', '/'], ['Latest', '/guides/'], [p.title, `/${p.slug}/`]] }));
-write('guides', page({ title: `Latest Fragrance Dupe News and Guides | ${cfg.siteName}`, desc: 'The latest fragrance dupe news and guides: popular pairs, budget picks, winter scents and side-by-side comparisons.', url: '/guides/', body: `<section class="hero"><span class="pill">LATEST</span><h1>Latest fragrance dupe news</h1><p>New dupe picks, season guides, budget lists and side-by-side comparisons.</p></section><div class="cards">${ordered.map((p) => `<a class="postcard" href="/${p.slug}/">${(p.photoFr || []).filter((f) => f.img || f.imageUrl).slice(0, 3).map((f) => `<span class="pc-img">${pic(f)}</span>`).join('') ? `<span class="pc-photos">${(p.photoFr || []).filter((f) => f.img || f.imageUrl).slice(0, 3).map((f) => `<span class="pc-img">${pic(f)}</span>`).join('')}</span>` : ''}<span class="pill">${esc(p.kicker)}</span><h2>${esc(p.title)}</h2><p>${esc(p.blurb)}</p></a>`).join('\n')}</div>${disclosureBox}` }));
+for (const p of posts) write(p.slug, page({ title: `${p.title} | ${cfg.siteName}`, desc: p.desc, url: `/${p.slug}/`, body: p.body, type: 'article', image: p.og || null, wide: !!p.cover, datePublished: p.at ? p.at.slice(0, 10) : published, crumbs: [['Home', '/'], ['Latest', '/guides/'], [p.title, `/${p.slug}/`]] }));
+write('guides', page({ title: `Latest Fragrance Dupe News and Guides | ${cfg.siteName}`, desc: 'The latest fragrance dupe news and guides: popular pairs, budget picks, winter scents and side-by-side comparisons.', url: '/guides/', body: `<section class="hero"><span class="pill">LATEST</span><h1>Latest fragrance dupe news</h1><p>New dupe picks, season guides, budget lists and side-by-side comparisons.</p></section><div class="cards">${ordered.map((p) => `<a class="postcard" href="/${p.slug}/">${p.cover ? `<span class="pc-cover"><img src="${p.cover}" alt="" loading="lazy"></span>` : ''}${!p.cover && (p.photoFr || []).filter((f) => f.img || f.imageUrl).slice(0, 3).map((f) => `<span class="pc-img">${pic(f)}</span>`).join('') ? `<span class="pc-photos">${(p.photoFr || []).filter((f) => f.img || f.imageUrl).slice(0, 3).map((f) => `<span class="pc-img">${pic(f)}</span>`).join('')}</span>` : ''}<span class="pill">${esc(p.kicker)}</span><h2>${esc(p.title)}</h2><p>${esc(p.blurb)}</p></a>`).join('\n')}</div>${disclosureBox}` }));
 write('about', page({ title: `About | ${cfg.siteName}`, desc: 'Dupes Base is a searchable fragrance dupe database. Find perfume dupes, cologne clones and cheaper alternatives to designer and niche fragrances.', url: '/about/', body: aboutBody }));
 write('affiliate-disclosure', page({ title: `Affiliate Disclosure | ${cfg.siteName}`, desc: 'Amazon Associates affiliate disclosure.', url: '/affiliate-disclosure/', body: disclosureBody }));
 write('privacy', page({ title: `Privacy Policy | ${cfg.siteName}`, desc: 'Privacy policy for Dupes Base.', url: '/privacy/', body: privacyBody }));
