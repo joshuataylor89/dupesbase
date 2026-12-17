@@ -19999,7 +19999,9 @@
    "url": "https://www.fragrantica.com/"
   },
   "aliases": [
-   "Lovefest Burning Cherry | 48 Eau de Parfum"
+   "Lovefest Burning Cherry | 48 Eau de Parfum",
+   "Burning Cherry 48",
+   "Kayali Burning Cherry 48"
   ],
   "factsSource": {
    "name": "MyPerfumeShop",
@@ -20116,7 +20118,11 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Sparkling Lychee 39",
+   "Kayali Sparkling Lychee 39"
+  ]
  },
  {
   "name": "Khair Fusion",
@@ -38120,7 +38126,11 @@
    "url": "https://www.chaosfragrances.com/products/bujairami-wicked-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Green Valley",
+   "Bujairami Green Valley"
+  ]
  },
  {
   "name": "Dua Ocean Mist Formula 003",
@@ -39017,7 +39027,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Imaginary Pineapple",
+  "name": "Chilly Pineapple",
   "brand": "Montagne Parfums",
   "role": "alternative",
   "year": 0,
@@ -39046,7 +39056,10 @@
    "url": "https://www.chaosfragrances.com/products/montagne-parfums-imaginary-pineapple"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Imaginary Pineapple"
+  ]
  },
  {
   "name": "Fierce & Zesty Spiced Poseidon's Cologne",
@@ -58910,7 +58923,11 @@
    "url": "https://bujairami.com.au/products/tip-top-inspired-by-dior-sauvage-elixir-1"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "aliases": [
+   "Savage Elixir",
+   "Bujairami Savage Elixir"
+  ]
  },
  {
   "name": "Dream Of Savage Elixir: Gold Bar",
@@ -90372,47 +90389,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Shaghaf Ahmar",
-  "brand": "Swiss Arabian",
-  "role": "alternative",
-  "year": 2023,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Melon",
-   "Peach",
-   "Iris",
-   "Freesia"
-  ],
-  "heart": [
-   "Amber",
-   "Apple",
-   "Tonka Bean",
-   "Rose"
-  ],
-  "base": [
-   "Sandalwood",
-   "Amber",
-   "Vanilla",
-   "Musk",
-   "Agarwood (Oud)",
-   "Cedarwood",
-   "Powdery Notes"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Noble Blush",
   "brand": "Lattafa",
   "role": "alternative",
@@ -90444,7 +90420,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Pink Milk",
+  "name": "Cry Baby Perfume Milk",
   "brand": "Melanie Martinez",
   "role": "original",
   "year": 2025,
@@ -90472,7 +90448,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Pink Milk"
+  ]
  },
  {
   "name": "Lush Cherry",
@@ -92372,7 +92351,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Strawberry Her Potion",
+  "name": "Her Strawberry Potion",
   "brand": "La Ree Fragrances",
   "role": "alternative",
   "year": 0,
@@ -92400,7 +92379,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Strawberry Her Potion"
+  ]
  },
  {
   "name": "Her Elixir",
@@ -93248,40 +93230,6 @@
   "factsSource": {
    "name": "Paris Corner official store",
    "url": "https://pariscornerperfumes.com/products/paris-corner-perfumes"
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
-  "name": "Mysterious Tobacco",
-  "brand": "Carolina Herrera",
-  "role": "original",
-  "year": 2016,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Osmanthus",
-   "Ginger",
-   "Citruses",
-   "Artemisia"
-  ],
-  "heart": [
-   "Tobacco",
-   "Patchouli",
-   "Guaiac Wood",
-   "Vetiver"
-  ],
-  "base": [
-   "Tonka Bean"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
@@ -94298,48 +94246,6 @@
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Her Success",
-  "brand": "La Ree Fragrances",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Green apple",
-   "Bergamot",
-   "Lemon",
-   "Pink pepper",
-   "Violet"
-  ],
-  "heart": [
-   "Musk",
-   "Rose",
-   "Sandalwood",
-   "Styrax"
-  ],
-  "base": [
-   "Black currant",
-   "Peach",
-   "Amber",
-   "Lilac",
-   "Ylang-ylang"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed on the La Ree Fragrances official store page for Successful For Her.",
-  "source": {
-   "name": "La Ree Fragrances official store (Successful For Her)",
-   "url": "https://lareefragrances.com/products/her-success"
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
-  "aliases": [
-   "Successful For Her"
-  ]
  },
  {
   "name": "Green Ireland",
@@ -95786,7 +95692,7 @@
   "longevity": "4–6 hours"
  },
  {
-  "name": "24K White Gold",
+  "name": "24 Carat White Gold",
   "brand": "Lattafa",
   "role": "alternative",
   "year": 2023,
@@ -95817,7 +95723,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "24K White Gold"
+  ]
  },
  {
   "name": "Joie De Vivre",
@@ -99607,44 +99516,6 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Almar Coast",
-  "brand": "Just Jack",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Citron",
-   "Grapefruit",
-   "Mint",
-   "Black Currant",
-   "Tarragon"
-  ],
-  "heart": [
-   "Coriander",
-   "Jasmine",
-   "Orange Blossom",
-   "Black Pepper"
-  ],
-  "base": [
-   "Vetiver",
-   "Musk",
-   "Amber",
-   "Labdanum"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Mandarino di Amalfi",
   "brand": "Tom Ford",
   "role": "original",
@@ -102096,7 +101967,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Almafi Coast",
+  "name": "Amalfi Coast",
   "brand": "Just Jack",
   "role": "alternative",
   "year": 0,
@@ -102131,7 +102002,12 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Almafi Coast",
+   "Almar Coast",
+   "Just Jack Almar Coast"
+  ]
  },
  {
   "name": "Powdery Hawthorn",
@@ -107209,7 +107085,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Jorge Di Profundo",
+  "name": "Jorge di Profumo",
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 2022,
@@ -107243,7 +107119,10 @@
    "url": ""
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Jorge Di Profundo"
+  ]
  },
  {
   "name": "La Vie Est Belle Intensement",
@@ -110303,7 +110182,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Valer",
+  "name": "The Lion's Club Valer",
   "brand": "Armaf",
   "role": "alternative",
   "year": 0,
@@ -110333,7 +110212,10 @@
    "url": "https://armaf.com/products/the-lions-club-valer"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Valer"
+  ]
  },
  {
   "name": "Feroce",
@@ -114361,7 +114243,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Emir Spicy Tobacco",
+  "name": "Vibrant Spicy Tobacco Emir",
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 2022,
@@ -114393,7 +114275,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Emir Spicy Tobacco"
+  ]
  },
  {
   "name": "Intoxicated",
@@ -115953,7 +115838,12 @@
    "url": "https://lareefragrances.com/products/her-success"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Successful For Her",
+   "Her Success",
+   "La Ree Fragrances Her Success"
+  ]
  },
  {
   "name": "Bois du Portugal",
@@ -117826,7 +117716,11 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Mysterious Tobacco",
+   "Carolina Herrera Mysterious Tobacco"
+  ]
  },
  {
   "name": "Virgin Mint",
@@ -121218,7 +121112,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Unstoppable",
+  "name": "Date Night",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121251,7 +121145,10 @@
    "url": "https://bujairami.com.au/products/date-night-inspired-by-layton-parfums-de-marly"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Unstoppable"
+  ]
  },
  {
   "name": "Vanilla Dream",
@@ -121321,40 +121218,6 @@
    "Ambrox",
    "Cedarwood"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
- },
- {
-  "name": "Green Valley",
-  "brand": "Bujairami",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Green Apple",
-   "Calabrian bergamot",
-   "Orange"
-  ],
-  "heart": [
-   "Cashmeran",
-   "Pomarose",
-   "Cedar",
-   "Violet"
-  ],
-  "base": [
-   "Musk",
-   "Amberwood"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed on the official store page for Wicked Inspired by Greenley Parfums de Marly.",
-  "source": {
-   "name": "Bujairami official store (Wicked)",
-   "url": "https://bujairami.com.au/products/greenley-life-inspired-by-greenley-parfums-de-marly"
-  },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
  },
@@ -121526,7 +121389,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Golden Era",
+  "name": "Halo",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121556,7 +121419,10 @@
    "url": "https://bujairami.com.au/products/halo-inspired-by-grand-soir-maison-francis-kurkdjian"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Golden Era"
+  ]
  },
  {
   "name": "Gentle Fluidity Silver",
@@ -121602,41 +121468,6 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Savage Elixir",
-  "brand": "Bujairami",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Cinnamon",
-   "Nutmeg",
-   "Cardamom",
-   "Grapefruit"
-  ],
-  "heart": [
-   "Lavender"
-  ],
-  "base": [
-   "Licorice",
-   "Sandalwood",
-   "Amber",
-   "Patchouli",
-   "Haitian Vetive"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed on the official store page for Tip-Top Inspired by Dior Sauvage Elixir.",
-  "source": {
-   "name": "Bujairami official store (Tip-Top)",
-   "url": "https://bujairami.com.au/products/tip-top-inspired-by-dior-sauvage-elixir-1"
-  },
-  "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
- },
- {
   "name": "Intense",
   "brand": "Bujairami",
   "role": "alternative",
@@ -121668,7 +121499,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Bleu",
+  "name": "Shu Helou",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121708,7 +121539,10 @@
    "url": "https://bujairami.com.au/products/shu-helou-inspired-by-bleu-de-chanel-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Bleu"
+  ]
  },
  {
   "name": "Tux",
@@ -121785,7 +121619,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Honey",
+  "name": "Casanova",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121817,7 +121651,10 @@
    "url": "https://bujairami.com.au/products/casanova-xj-1861-naxos-xerjoff"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Honey"
+  ]
  },
  {
   "name": "Oud Wood",
@@ -121927,7 +121764,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Red Tobacco",
+  "name": "Havana",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121965,7 +121802,10 @@
    "url": "https://bujairami.com.au/products/me-n-u-inspired-by-mancera-red-tobacco"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "aliases": [
+   "Red Tobacco"
+  ]
  },
  {
   "name": "Ingenious Ginger",
@@ -125659,7 +125499,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Aromatix Platin Blanc",
+  "name": "Aromatix Platine Blanc",
   "brand": "French Avenue",
   "role": "alternative",
   "year": 2025,
@@ -125692,7 +125532,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Aromatix Platin Blanc"
+  ]
  },
  {
   "name": "Angels' Share on the Rocks",
@@ -127981,7 +127824,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Vanilla Sugared Patchouli",
+  "name": "Vanilla Royale Sugared Patchouli 64",
   "brand": "Kayali",
   "role": "alternative",
   "year": 2022,
@@ -128016,7 +127859,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Vanilla Sugared Patchouli"
+  ]
  },
  {
   "name": "Vanilla",
@@ -128039,45 +127885,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Burning Cherry 48",
-  "brand": "Kayali",
-  "role": "original",
-  "year": 2022,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Burning Cherry",
-   "Raspberry",
-   "Bergamot"
-  ],
-  "heart": [
-   "Praline",
-   "Heliotrope",
-   "Damask Rose",
-   "Jasmine Sambac"
-  ],
-  "base": [
-   "Palo Santo",
-   "Tonka Bean",
-   "Guaiac Wood",
-   "Peru Balsam",
-   "Ambrettolide",
-   "Patchouli",
-   "Haitian Vetiver"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
  },
  {
   "name": "Cherry",
@@ -128138,44 +127945,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Sparkling Lychee 39",
-  "brand": "Kayali",
-  "role": "original",
-  "year": 2023,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Litchi",
-   "Black Currant",
-   "Red Apple",
-   "Italian Lemon"
-  ],
-  "heart": [
-   "Violet",
-   "Rose",
-   "Jasmine Sambac"
-  ],
-  "base": [
-   "Sugar",
-   "Vanilla Absolute",
-   "Musk",
-   "Amber",
-   "Sandalwood",
-   "Cedar"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
  },
  {
   "name": "Hareem Al Sultan Gold",
@@ -133788,7 +133557,11 @@
    "url": "https://dossier.co/products/citrus-ginger"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Citrus Bergamot",
+   "Dossier Citrus Bergamot"
+  ]
  },
  {
   "name": "Citrus Splash",
@@ -134725,28 +134498,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Citrus Bergamot",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
- },
- {
   "name": "Floral Berries",
   "brand": "Dossier",
   "role": "alternative",
@@ -135151,7 +134902,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Ambery Oakmoss",
+  "name": "Ambery Saffron Extrait de Parfum",
   "brand": "Dossier",
   "role": "alternative",
   "year": 2024,
@@ -135183,7 +134934,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Ambery Oakmoss"
+  ]
  },
  {
   "name": "Musky Rose",
@@ -135846,7 +135600,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Madame Chérie",
+  "name": "Madame",
   "brand": "Fine'ry",
   "role": "alternative",
   "year": 0,
@@ -135865,7 +135619,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Madame Chérie"
+  ]
  },
  {
   "name": "Ultra",
@@ -140964,7 +140721,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Emir Rich Santal",
+  "name": "Rich Santal Emir Factory Edition",
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 2021,
@@ -140994,7 +140751,10 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Emir Rich Santal"
+  ]
  },
  {
   "name": "Emir Resurrection",
@@ -142118,7 +141878,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Camaro",
+  "name": "Camaro Homme Intense",
   "brand": "Pendora Scents",
   "role": "alternative",
   "year": 2023,
@@ -142146,7 +141906,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Camaro"
+  ]
  },
  {
   "name": "Saviour Elixir",
@@ -144035,7 +143798,11 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/swiss-arabian-shaghaf-oud-ahmar-edp"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "aliases": [
+   "Shaghaf Ahmar",
+   "Swiss Arabian Shaghaf Ahmar"
+  ]
  },
  {
   "name": "Shaghaf Oud Elixir",
@@ -153900,7 +153667,7 @@
   "longevity": "7–8 hours"
  },
  {
-  "name": "Dominant",
+  "name": "Dominant Pour Homme",
   "brand": "Riiffs",
   "role": "alternative",
   "year": 0,
@@ -153929,7 +153696,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Dominant"
+  ]
  },
  {
   "name": "Chrome",
@@ -156744,7 +156514,7 @@
   "longevity": "9–11 hours"
  },
  {
-  "name": "Goddess Within Her Intense",
+  "name": "Intense Goddess Within Her",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 0,
@@ -156765,7 +156535,8 @@
   "season": [],
   "notesNote": "Notes taken from the description on The Dua Brand official store, which names a trio of vanillas, vanilla wood and lavender.",
   "aliases": [
-   "Intense Goddess Within Her"
+   "Intense Goddess Within Her",
+   "Goddess Within Her Intense"
   ],
   "factsSource": {
    "name": "The Dua Brand official store",
@@ -156840,7 +156611,7 @@
   "notesNote": ""
  },
  {
-  "name": "Aldehydic Floral",
+  "name": "Floral Aldehydes",
   "brand": "Dossier",
   "role": "alternative",
   "year": 0,
@@ -156853,7 +156624,10 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "",
+  "aliases": [
+   "Aldehydic Floral"
+  ]
  },
  {
   "name": "Ambery Almond",

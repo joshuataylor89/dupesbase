@@ -1101,9 +1101,9 @@
  {
   "original": "Kayali Eden Sparkling Lychee 39",
   "clone": "Paris Corner Khair Fusion",
-  "pct": 90,
+  "pct": 92,
   "source": {
-   "name": "Listed pairing · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
+   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
    "url": ""
   }
  },
@@ -2361,10 +2361,10 @@
  {
   "original": "Parfums de Marly Greenley",
   "clone": "Bujairami Wicked",
-  "pct": null,
+  "pct": 91,
   "source": {
-   "name": "Chaos Fragrances: Parfums de Marly Greenley clones (listed as an alternative; not our testing)",
-   "url": "https://www.chaosfragrances.com/clones/parfums-de-marly-greenley-edp"
+   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -2621,7 +2621,7 @@
  },
  {
   "original": "Creed Aventus Cologne",
-  "clone": "Montagne Parfums Imaginary Pineapple",
+  "clone": "Montagne Parfums Chilly Pineapple",
   "pct": null,
   "source": {
    "name": "Chaos Fragrances: Creed Aventus Cologne clones (listed as an alternative; not our testing)",
@@ -4206,10 +4206,10 @@
  {
   "original": "Dior Sauvage Elixir",
   "clone": "Bujairami Tip-Top",
-  "pct": null,
+  "pct": 91,
   "source": {
-   "name": "Chaos Fragrances: Dior Sauvage Elixir clones (listed as an alternative; not our testing)",
-   "url": "https://www.chaosfragrances.com/clones/dior-sauvage-elixir-parfum"
+   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "url": ""
   }
  },
  {
@@ -6581,15 +6581,15 @@
  },
  {
   "original": "Xerjoff Erba Pura",
-  "clone": "Swiss Arabian Shaghaf Ahmar",
-  "pct": null,
+  "clone": "Swiss Arabian Shaghaf Oud Ahmar",
+  "pct": 89,
   "source": {
-   "name": "ScentClones fragrance clone spreadsheet (listed pairing; not our testing)",
-   "url": "https://scentclones.com/"
+   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
+   "url": ""
   }
  },
  {
-  "original": "Melanie Martinez Pink Milk",
+  "original": "Melanie Martinez Cry Baby Perfume Milk",
   "clone": "Lattafa Noble Blush",
   "pct": null,
   "source": {
@@ -7022,7 +7022,7 @@
  },
  {
   "original": "Burberry Her Elixir",
-  "clone": "La Ree Fragrances Strawberry Her Potion",
+  "clone": "La Ree Fragrances Her Strawberry Potion",
   "pct": null,
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -7201,7 +7201,7 @@
   }
  },
  {
-  "original": "Carolina Herrera Mysterious Tobacco",
+  "original": "Carolina Herrera Mystery Tobacco",
   "clone": "Paris Corner Charuto Mysterious Tobacco",
   "pct": 91,
   "source": {
@@ -7445,11 +7445,11 @@
  },
  {
   "original": "Creed Aventus for Women",
-  "clone": "La Ree Fragrances Her Success",
-  "pct": null,
+  "clone": "La Ree Fragrances Successful For Her",
+  "pct": 95,
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "FragIndex best clone (reported match; not our testing)",
+   "url": "https://www.fragindex.com/fragrance/creed-aventus-for-her"
   }
  },
  {
@@ -7561,7 +7561,7 @@
   }
  },
  {
-  "original": "Melanie Martinez Pink Milk",
+  "original": "Melanie Martinez Cry Baby Perfume Milk",
   "clone": "La Ree Fragrances Baby’s Favorite",
   "pct": null,
   "source": {
@@ -7832,7 +7832,7 @@
  },
  {
   "original": "Dolce&Gabbana Light Blue",
-  "clone": "Lattafa 24K White Gold",
+  "clone": "Lattafa 24 Carat White Gold",
   "pct": null,
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -8741,7 +8741,7 @@
  },
  {
   "original": "Tom Ford Mandarino di Amalfi",
-  "clone": "Just Jack Almar Coast",
+  "clone": "Just Jack Amalfi Coast",
   "pct": null,
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -9246,15 +9246,6 @@
  {
   "original": "Tom Ford Lost Cherry",
   "clone": "Chez Pierre Fiction",
-  "pct": null,
-  "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
-  }
- },
- {
-  "original": "Tom Ford Mandarino di Amalfi",
-  "clone": "Just Jack Almafi Coast",
   "pct": null,
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing)",
@@ -10018,7 +10009,7 @@
   }
  },
  {
-  "original": "Carolina Herrera Mysterious Tobacco",
+  "original": "Carolina Herrera Mystery Tobacco",
   "clone": "Maison Alhambra Exclusif Tabac",
   "pct": null,
   "source": {
@@ -10208,7 +10199,7 @@
  },
  {
   "original": "Giorgio Armani Acqua Di Gio Profondo",
-  "clone": "Maison Alhambra Jorge Di Profundo",
+  "clone": "Maison Alhambra Jorge di Profumo",
   "pct": null,
   "source": {
    "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
@@ -10793,7 +10784,7 @@
  },
  {
   "original": "Parfums de Marly Sedley",
-  "clone": "Armaf Valer",
+  "clone": "Armaf The Lion's Club Valer",
   "pct": 87,
   "source": {
    "name": "Dupe Archive brand dupe list (reported match; not our testing)",
@@ -11089,12 +11080,12 @@
   }
  },
  {
-  "original": "Carolina Herrera Mysterious Tobacco",
+  "original": "Carolina Herrera Mystery Tobacco",
   "clone": "Afnan Tobacco Rush",
-  "pct": null,
+  "pct": 68,
   "source": {
-   "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
-   "url": "https://dupearchive.com/perfume/afnan-tobacco-rush"
+   "name": "FragIndex best clone (reported match; not our testing)",
+   "url": "https://www.fragindex.com/fragrance/carolina-herrera-mystery-tobacco"
   }
  },
  {
@@ -11567,7 +11558,7 @@
  },
  {
   "original": "Byredo Tobacco Mandarin",
-  "clone": "Paris Corner Emir Spicy Tobacco",
+  "clone": "Paris Corner Vibrant Spicy Tobacco Emir",
   "pct": null,
   "source": {
    "name": "Dupe Archive brand dupe list (listed pairing; not our testing)",
@@ -11899,15 +11890,6 @@
   }
  },
  {
-  "original": "Creed Aventus for Women",
-  "clone": "La Ree Fragrances Successful For Her",
-  "pct": 95,
-  "source": {
-   "name": "FragIndex best clone (reported match; not our testing)",
-   "url": "https://www.fragindex.com/fragrance/creed-aventus-for-her"
-  }
- },
- {
   "original": "Creed Bois du Portugal",
   "clone": "The Dua Brand Royal Portugal",
   "pct": 82,
@@ -12202,15 +12184,6 @@
   "source": {
    "name": "FragIndex best clone (reported match; not our testing)",
    "url": "https://www.fragindex.com/fragrance/carolina-herrera-good-girl-blush"
-  }
- },
- {
-  "original": "Carolina Herrera Mystery Tobacco",
-  "clone": "Afnan Tobacco Rush",
-  "pct": 68,
-  "source": {
-   "name": "FragIndex best clone (reported match; not our testing)",
-   "url": "https://www.fragindex.com/fragrance/carolina-herrera-mystery-tobacco"
   }
  },
  {
@@ -13160,7 +13133,7 @@
  },
  {
   "original": "Parfums de Marly Layton",
-  "clone": "Bujairami Unstoppable",
+  "clone": "Bujairami Date Night",
   "pct": 92,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -13179,15 +13152,6 @@
  {
   "original": "Parfums de Marly Sedley",
   "clone": "Bujairami Breezy",
-  "pct": 91,
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-   "url": ""
-  }
- },
- {
-  "original": "Parfums de Marly Greenley",
-  "clone": "Bujairami Green Valley",
   "pct": 91,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -13241,16 +13205,7 @@
  },
  {
   "original": "Maison Francis Kurkdjian Grand Soir",
-  "clone": "Bujairami Golden Era",
-  "pct": 91,
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-   "url": ""
-  }
- },
- {
-  "original": "Dior Sauvage Elixir",
-  "clone": "Bujairami Savage Elixir",
+  "clone": "Bujairami Halo",
   "pct": 91,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -13268,7 +13223,7 @@
  },
  {
   "original": "Chanel Bleu De Chanel EDP",
-  "clone": "Bujairami Bleu",
+  "clone": "Bujairami Shu Helou",
   "pct": 89,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -13304,7 +13259,7 @@
  },
  {
   "original": "Xerjoff Naxos",
-  "clone": "Bujairami Honey",
+  "clone": "Bujairami Casanova",
   "pct": 91,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -13349,7 +13304,7 @@
  },
  {
   "original": "Mancera Red Tobacco",
-  "clone": "Bujairami Red Tobacco",
+  "clone": "Bujairami Havana",
   "pct": 90,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -14078,7 +14033,7 @@
  },
  {
   "original": "Xerjoff Torino21",
-  "clone": "French Avenue Aromatix Platin Blanc",
+  "clone": "French Avenue Aromatix Platine Blanc",
   "pct": 91,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -14843,7 +14798,7 @@
  },
  {
   "original": "Kayali Vanilla 28",
-  "clone": "Kayali Vanilla Sugared Patchouli",
+  "clone": "Kayali Vanilla Royale Sugared Patchouli 64",
   "pct": 85,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -14887,7 +14842,7 @@
   }
  },
  {
-  "original": "Kayali Burning Cherry 48",
+  "original": "Kayali Lovefest Burning Cherry 48",
   "clone": "Fragrance World Lush Cherry",
   "pct": 88,
   "source": {
@@ -14896,7 +14851,7 @@
   }
  },
  {
-  "original": "Kayali Burning Cherry 48",
+  "original": "Kayali Lovefest Burning Cherry 48",
   "clone": "Paris Corner Cherry",
   "pct": 85,
   "source": {
@@ -14905,7 +14860,7 @@
   }
  },
  {
-  "original": "Kayali Burning Cherry 48",
+  "original": "Kayali Lovefest Burning Cherry 48",
   "clone": "Oakcha Sinful",
   "pct": 85,
   "source": {
@@ -14914,16 +14869,7 @@
   }
  },
  {
-  "original": "Kayali Sparkling Lychee 39",
-  "clone": "Paris Corner Khair Fusion",
-  "pct": 92,
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-   "url": ""
-  }
- },
- {
-  "original": "Kayali Sparkling Lychee 39",
+  "original": "Kayali Eden Sparkling Lychee 39",
   "clone": "Lattafa Haya",
   "pct": 85,
   "source": {
@@ -14932,7 +14878,7 @@
   }
  },
  {
-  "original": "Kayali Sparkling Lychee 39",
+  "original": "Kayali Eden Sparkling Lychee 39",
   "clone": "Khadlaj Hareem Al Sultan Gold",
   "pct": 80,
   "source": {
@@ -17786,7 +17732,7 @@
  },
  {
   "original": "Chanel Bleu De Chanel EDP",
-  "clone": "Dossier Citrus Bergamot",
+  "clone": "Dossier Citrus Ginger",
   "pct": 84,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % set by the site owner for all Dossier clones (not our testing)",
@@ -17921,7 +17867,7 @@
  },
  {
   "original": "Maison Francis Kurkdjian Baccarat Rouge 540 Extrait",
-  "clone": "Dossier Ambery Oakmoss",
+  "clone": "Dossier Ambery Saffron Extrait de Parfum",
   "pct": 84,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing) · match % set by the site owner for all Dossier clones (not our testing)",
@@ -18128,7 +18074,7 @@
  },
  {
   "original": "Chanel Coco Mademoiselle",
-  "clone": "Fine'ry Madame Chérie",
+  "clone": "Fine'ry Madame",
   "pct": 89,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -18784,7 +18730,7 @@
   }
  },
  {
-  "original": "Melanie Martinez Pink Milk",
+  "original": "Melanie Martinez Cry Baby Perfume Milk",
   "clone": "ALT Fragrances Strawberry Milkshake",
   "pct": 83,
   "source": {
@@ -19775,7 +19721,7 @@
  },
  {
   "original": "Le Labo Santal 33",
-  "clone": "Paris Corner Emir Rich Santal",
+  "clone": "Paris Corner Rich Santal Emir Factory Edition",
   "pct": 90,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -20054,7 +20000,7 @@
  },
  {
   "original": "Dior Homme Intense",
-  "clone": "Pendora Scents Camaro",
+  "clone": "Pendora Scents Camaro Homme Intense",
   "pct": 88,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -20587,15 +20533,6 @@
   "original": "Initio Oud For Greatness",
   "clone": "Swiss Arabian Shaghaf Oud Royale",
   "pct": 88,
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
-   "url": ""
-  }
- },
- {
-  "original": "Xerjoff Erba Pura",
-  "clone": "Swiss Arabian Shaghaf Oud Ahmar",
-  "pct": 89,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
    "url": ""
@@ -21817,7 +21754,7 @@
   }
  },
  {
-  "original": "Carolina Herrera Mysterious Tobacco",
+  "original": "Carolina Herrera Mystery Tobacco",
   "clone": "Fragrance World Tobacco Myth",
   "pct": 91,
   "source": {
@@ -22726,7 +22663,7 @@
   }
  },
  {
-  "original": "Carolina Herrera Mysterious Tobacco",
+  "original": "Carolina Herrera Mystery Tobacco",
   "clone": "Banana Republic Tobacco & Tonka Bean",
   "pct": 86,
   "source": {
@@ -23411,7 +23348,7 @@
  },
  {
   "original": "Paco Rabanne Invictus",
-  "clone": "Riiffs Dominant",
+  "clone": "Riiffs Dominant Pour Homme",
   "pct": 87,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -24230,7 +24167,7 @@
  },
  {
   "original": "Burberry Goddess Intense",
-  "clone": "The Dua Brand Goddess Within Her Intense",
+  "clone": "The Dua Brand Intense Goddess Within Her",
   "pct": 93,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
@@ -24266,7 +24203,7 @@
  },
  {
   "original": "Chanel No. 5",
-  "clone": "Dossier Aldehydic Floral",
+  "clone": "Dossier Floral Aldehydes",
   "pct": 88,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
