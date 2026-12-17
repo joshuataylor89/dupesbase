@@ -24127,19 +24127,19 @@
  {
   "original": "Marc-Antoine Barrois Ganymede",
   "clone": "Scents of Pluto NEO-BARBERSHOP",
-  "pct": null,
+  "pct": 82,
   "source": {
-   "name": "Pairing supplied to DupesBase by the site owner (not our testing)",
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
  },
  {
   "original": "Parfums de Marly Althaïr Exclusif",
   "clone": "Phase Fragrances Valthair Exclusive",
-  "pct": null,
+  "pct": 85,
   "source": {
-   "name": "Inspired-by pairing stated by Phase Fragrances (not our testing)",
-   "url": "https://phasefragrances.com/blogs/fragrance-guides/inspired-by-althair-exclusif-valthair-notes"
+   "name": "Match % supplied to DupesBase by the site owner (not our testing)",
+   "url": ""
   }
  }
 ]
