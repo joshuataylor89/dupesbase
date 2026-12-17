@@ -94308,18 +94308,38 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Green apple",
+   "Bergamot",
+   "Lemon",
+   "Pink pepper",
+   "Violet"
+  ],
+  "heart": [
+   "Musk",
+   "Rose",
+   "Sandalwood",
+   "Styrax"
+  ],
+  "base": [
+   "Black currant",
+   "Peach",
+   "Amber",
+   "Lilac",
+   "Ylang-ylang"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes as listed on the La Ree Fragrances official store page for Successful For Her.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
-   "url": ""
+   "name": "La Ree Fragrances official store (Successful For Her)",
+   "url": "https://lareefragrances.com/products/her-success"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Successful For Her"
+  ]
  },
  {
   "name": "Green Ireland",
@@ -156424,12 +156444,22 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Blackcurrant Syrup Accord"
+  ],
+  "heart": [
+   "Orange Blossom Absolute"
+  ],
+  "base": [
+   "Neroli Milk Accord"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes as listed by Bujairami official store.",
+  "source": {
+   "name": "Bujairami official store",
+   "url": "https://bujairami.com.au/products/pure-chemistry-inspired-by-prada-paradoxe-sweet-chemistry"
+  }
  },
  {
   "name": "Infusion de Rhubarbe",
@@ -156466,16 +156496,32 @@
   "brand": "Oakcha",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Women",
-  "size": "",
+  "size": "50 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Green Mandarin"
+  ],
+  "heart": [
+   "Rhubarb"
+  ],
+  "base": [
+   "Citrus",
+   "Aldehydes",
+   "White Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes as listed by Oakcha official store.",
+  "source": {
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/neon-stem"
+  },
+  "factsSource": {
+   "name": "Oakcha official store",
+   "url": "https://oakcha.com/products/neon-stem"
+  }
  },
  {
   "name": "Voce Viva",
@@ -156500,14 +156546,33 @@
   "year": 0,
   "concentration": "",
   "gender": "Women",
-  "size": "",
+  "size": "60 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Watermelon",
+   "Peach",
+   "Orange"
+  ],
+  "heart": [
+   "Coconut",
+   "White Flowers"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes as listed by Lattafa USA official store.",
+  "source": {
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ana-abiyedh-coral"
+  },
+  "factsSource": {
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/ana-abiyedh-coral"
+  }
  },
  {
   "name": "Heart of Rome Intense",
@@ -156576,16 +156641,30 @@
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Plum accord"
+  ],
+  "heart": [
+   "Osmanthus accord"
+  ],
+  "base": [
+   "Vanilla extract"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes taken from the description on The Dua Brand official store.",
+  "factsSource": {
+   "name": "The Dua Brand official store",
+   "url": "https://theduabrand.com/products/heart-of-rome-purple-melancholia"
+  },
+  "source": {
+   "name": "The Dua Brand official store",
+   "url": "https://theduabrand.com/products/heart-of-rome-purple-melancholia"
+  }
  },
  {
   "name": "Powdery Peony",
@@ -156669,16 +156748,33 @@
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 0,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Vanilla"
+  ],
+  "heart": [
+   "Vanilla wood"
+  ],
+  "base": [
+   "Lavender"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes taken from the description on The Dua Brand official store, which names a trio of vanillas, vanilla wood and lavender.",
+  "aliases": [
+   "Intense Goddess Within Her"
+  ],
+  "factsSource": {
+   "name": "The Dua Brand official store",
+   "url": "https://theduabrand.com/products/intense-goddess-within-her"
+  },
+  "source": {
+   "name": "The Dua Brand official store (Intense Goddess Within Her)",
+   "url": "https://theduabrand.com/products/intense-goddess-within-her"
+  }
  },
  {
   "name": "Coco Mademoiselle Crush Absolu",
@@ -156800,12 +156896,25 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink pepper",
+   "Bergamot"
+  ],
+  "heart": [
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Sandalwood",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes taken from the product description on FragranceX.",
+  "source": {
+   "name": "FragranceX",
+   "url": "https://www.fragrancex.com/products/maison-alhambra/maison-alhambra-la-voie-perfume"
+  }
  },
  {
   "name": "La Vita Bella",
