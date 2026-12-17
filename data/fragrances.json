@@ -1315,9 +1315,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "4–6 hours",
+  "longevity": "8–9 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Strong (2–2.5 hrs)"
  },
  {
   "name": "Kismet Magic",
@@ -6294,7 +6294,7 @@
   "name": "Odyssey Homme",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 2018,
+  "year": 2019,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -6325,7 +6325,7 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "6–8 hours",
+  "longevity": "7–8 hours",
   "seasonSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)"
  },
@@ -16430,8 +16430,8 @@
    "url": "/about/"
   },
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Strong (2 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Town & Country",
@@ -23620,9 +23620,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "6–8 hours",
+  "longevity": "6–7 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate (1.5 hrs)"
  },
  {
   "name": "Hunter",
@@ -25654,97 +25654,6 @@
   "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
-  "name": "Odyssey Homme Body Mist",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 2026,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Vanilla",
-   "Amber"
-  ],
-  "heart": [
-   "Oriental Notes",
-   "Spices",
-   "Iris"
-  ],
-  "base": [
-   "Vanilla",
-   "Jasmine",
-   "Leather"
-  ],
-  "accords": [
-   "Amber",
-   "Warm Spicy",
-   "Powdery",
-   "White Floral",
-   "Vanilla",
-   "Leather",
-   "Iris",
-   "Animalic",
-   "Violet",
-   "Earthy"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Armaf Odyssey Homme Body Mist",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "12+ hours"
- },
- {
-  "name": "Odyssey Mega Body Spray",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 2026,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Orange",
-   "Lemon",
-   "Mint",
-   "Ginger"
-  ],
-  "heart": [
-   "Pineapple",
-   "Geranium",
-   "Juniper",
-   "Sage"
-  ],
-  "base": [
-   "Tonka Bean",
-   "Cedar",
-   "Vetiver",
-   "Musk"
-  ],
-  "accords": [
-   "Citrus",
-   "Fresh Spicy",
-   "Aromatic",
-   "Sweet",
-   "Fruity",
-   "Woody",
-   "Fresh",
-   "Green"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Armaf Odyssey Mega Body Spray",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Light (45 min–1 hr)",
-  "longevity": "4–6 hours"
- },
- {
   "name": "Hunter Intense",
   "brand": "Armaf",
   "role": "alternative",
@@ -25792,90 +25701,6 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)"
- },
- {
-  "name": "Odyssey Mandarin Sky Body Mist",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 2026,
-  "concentration": "",
-  "gender": "Unisex",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Mandarin Orange",
-   "Orange",
-   "Saffron",
-   "Sage"
-  ],
-  "heart": [
-   "Caramel",
-   "Tonka Bean",
-   "Marigold"
-  ],
-  "base": [
-   "Ambroxan",
-   "Vetiver",
-   "Cedar"
-  ],
-  "accords": [
-   "Citrus",
-   "Sweet",
-   "Caramel",
-   "Aromatic",
-   "Woody",
-   "Amber"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Armaf Odyssey Mandarin Sky Body Mist",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "4–6 hours"
- },
- {
-  "name": "Odyssey Aqua Body Mist",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 2026,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Orange",
-   "Grapefruit",
-   "Artemisia"
-  ],
-  "heart": [
-   "Mint",
-   "Lavender"
-  ],
-  "base": [
-   "Ambroxan",
-   "Patchouli",
-   "Cypress"
-  ],
-  "accords": [
-   "Citrus",
-   "Aromatic",
-   "Fresh Spicy",
-   "Green",
-   "Amber",
-   "Musky",
-   "Herbal",
-   "Sweet"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Armaf Odyssey Aqua Body Mist",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Light (45 min–1 hr)",
-  "longevity": "6–8 hours"
  },
  {
   "name": "Muskethanol",
@@ -30239,9 +30064,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "6–7 hours",
+  "longevity": "5–6 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate-Strong (1–1.5 hrs)"
  },
  {
   "name": "Odyssey Mandarin Sky Elixir",
@@ -30281,15 +30106,15 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "4–6 hours",
+  "longevity": "8–10+ hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Strong (2–3 hrs room-filling)"
  },
  {
   "name": "Odyssey Spectra Rainbow Edition",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 2025,
+  "year": 2024,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -30326,8 +30151,8 @@
    "Odyssey Spectra"
   ],
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (2 hrs)",
+  "longevity": "7–9 hours"
  },
  {
   "name": "Odyssey Revolution",
@@ -30370,8 +30195,8 @@
    "Odyssey Revolution Ultra Edition"
   ],
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (2 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Odyssey Candee",
@@ -30414,9 +30239,9 @@
   "aliases": [
    "Odyssey Candee Special Edition"
   ],
-  "longevity": "6–8 hours",
+  "longevity": "6–7 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5 hrs)"
  },
  {
   "name": "Odyssey Eau de Montagne",
@@ -30454,13 +30279,13 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "7–8 hours"
  },
  {
   "name": "Odyssey Homme White Edition",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 2021,
+  "year": 2020,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -30493,7 +30318,7 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "6–8 hours"
  },
  {
   "name": "Odyssey Aoud",
@@ -30530,9 +30355,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "longevity": "6–8 hours",
+  "longevity": "8–9 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Strong (2 hrs)"
  },
  {
   "name": "Odyssey Tyrant",
@@ -30615,14 +30440,14 @@
    "url": "/about/"
   },
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Odyssey Ba Ha Mas",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 2025,
+  "year": 2024,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -30652,9 +30477,9 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "projection": "Moderate",
+  "projection": "Moderate-Strong (1.5–2 hrs)",
   "seasonSource": "FragranceX",
-  "longevity": "8–10 hours"
+  "longevity": "7–8 hours"
  },
  {
   "name": "Odyssey Toffee Coffee",
@@ -30687,8 +30512,8 @@
    "name": "Armaf Odyssey line list supplied to Dupes Base (notes and \"inspired by\" as listed; not our testing)",
    "url": "/about/"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Odyssey Wild One",
@@ -30732,7 +30557,7 @@
    "url": "/about/"
   },
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)",
+  "projection": "Moderate-Strong (1.5–2 hrs)",
   "longevity": "6–8 hours"
  },
  {
@@ -30775,9 +30600,9 @@
    "name": "Armaf official store",
    "url": "https://armaf.com/products/odyssey-toffee-coffee-copy-1"
   },
-  "longevity": "6–10 hours",
+  "longevity": "7–8 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2 hrs)"
  },
  {
   "name": "Odyssey Marshmallow",
@@ -30815,7 +30640,7 @@
   },
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate (1.5 hrs)"
  },
  {
   "name": "Odyssey Femme White Edition",
@@ -30853,8 +30678,8 @@
    "name": "Fragrantica: Armaf Odyssey Femme White Edition",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "Odyssey Spectra Blue Edition",
@@ -30901,8 +30726,8 @@
    "name": "Fragrantica: Armaf Odyssey Spectra Blue Edition",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate-Strong (2 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Odyssey Dubai Chocolate",
@@ -30953,9 +30778,9 @@
   "aliases": [
    "Odyssey Dubai Chocolat"
   ],
-  "longevity": "6–8 hours",
+  "longevity": "7–8 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2 hrs)"
  },
  {
   "name": "Odyssey Mandarin Sky Vintage Edition",
@@ -30994,9 +30819,9 @@
    "name": "Fragrantica: Armaf Odyssey Mandarin Sky Vintage Edition",
    "url": "https://www.fragrantica.com/"
   },
-  "longevity": "2–4 hours",
+  "longevity": "6–7 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate (1.5 hrs)"
  },
  {
   "name": "Odyssey Li'Chi Lush EDP",
@@ -31049,8 +30874,8 @@
   "aliases": [
    "Odyssey Li'chi Lush"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "Odyssey Soda Pop",
@@ -31107,8 +30932,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate (1–1.5 hrs)",
+  "longevity": "5–7 hours"
  },
  {
   "name": "Odyssey Artisto",
@@ -31155,9 +30980,9 @@
    "name": "Fragrantica: Armaf Odyssey Artisto",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Moderate",
+  "projection": "Moderate (1.5 hrs)",
   "seasonSource": "FragranceX",
-  "longevity": "8–10 hours"
+  "longevity": "6–7 hours"
  },
  {
   "name": "Odyssey Pink Pop EDP",
@@ -31214,7 +31039,7 @@
    "Odyssey Pink Pop"
   ],
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)",
+  "projection": "Moderate (1.5 hrs)",
   "longevity": "6–8 hours"
  },
  {
@@ -31268,8 +31093,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Strong (2 hrs)",
+  "longevity": "7–8 hours"
  },
  {
   "name": "Odyssey Nexus",
@@ -31359,8 +31184,8 @@
    "name": "Fragrantica: Armaf Odyssey Ring My Bell",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate-Strong (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Odyssey Jalapeach-O",
@@ -31404,8 +31229,8 @@
    "name": "Fragrantica: Armaf Odyssey Jalapeach-O",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours"
  },
  {
   "name": "Odyssey Bloody Hot",
@@ -31450,8 +31275,8 @@
    "name": "Fragrantica: Armaf Odyssey Bloody Hot",
    "url": "https://www.fragrantica.com/"
   },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate-Strong (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Sweet Tooth Cherry Baby",
@@ -110572,8 +110397,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-odyssey-tyrant-special-edition-edp"
   },
-  "longevity": "6–8 hours",
-  "projection": "Solid",
+  "longevity": "8–10 hours",
+  "projection": "Nuclear / Very Strong (2.5–3 hrs)",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/armaf-odyssey-tyrant-special-edition-edp"
@@ -156985,5 +156810,212 @@
    "Valthair",
    "PHASE Valthair Exclusive"
   ]
+ },
+ {
+  "name": "Odyssey Aqua Elixir Limited Edition",
+  "brand": "Armaf",
+  "role": "alternative",
+  "year": 2026,
+  "concentration": "EDP",
+  "gender": "Unisex",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Grapefruit",
+   "Green Notes",
+   "Salt",
+   "Mineral Notes"
+  ],
+  "heart": [
+   "Mint",
+   "Lavender",
+   "Cypress",
+   "Coconut"
+  ],
+  "base": [
+   "Patchouli",
+   "Vanilla",
+   "Benzoin",
+   "Cedar",
+   "Moss"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes from an Armaf Odyssey spreadsheet supplied to DupesBase by the site owner.",
+  "storeHandle": "armaf-odyssey-aqua-elixir",
+  "longevity": "7–9 hours",
+  "projection": "Moderate-Strong (2 hrs)",
+  "source": {
+   "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
+ },
+ {
+  "name": "Odyssey Diam Black",
+  "brand": "Armaf",
+  "role": "alternative",
+  "year": 2026,
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Orange",
+   "Bergamot",
+   "Grapefruit",
+   "Iced Dates",
+   "Cardamom",
+   "Pistachio",
+   "Coconut"
+  ],
+  "heart": [
+   "Caramel",
+   "Ambery Rum",
+   "Plum",
+   "Orange Flower",
+   "Rose",
+   "Lavender",
+   "Candied Fruits",
+   "Cypriol"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Sandalwood",
+   "Cashmere Wood",
+   "Myrrh",
+   "Benzoin",
+   "Moss"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes from an Armaf Odyssey spreadsheet supplied to DupesBase by the site owner.",
+  "storeHandle": "odyssey-diam-black",
+  "longevity": "8–10 hours",
+  "projection": "Strong (2–2.5 hrs)",
+  "source": {
+   "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
+ },
+ {
+  "name": "Odyssey Toro",
+  "brand": "Armaf",
+  "role": "alternative",
+  "year": 2026,
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Sparkling Grapefruit",
+   "Sicilian Lemon",
+   "Blood Orange",
+   "Apple",
+   "Wild Raspberry",
+   "Pineapple",
+   "Frosted Mint",
+   "Icy Accord"
+  ],
+  "heart": [
+   "Jasmine",
+   "Lily",
+   "Cool Mint Tea",
+   "Blue Sage"
+  ],
+  "base": [
+   "Golden Amber",
+   "Peru Balsam",
+   "Patchouli",
+   "Ambroxan",
+   "Vanilla",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes from an Armaf Odyssey spreadsheet supplied to DupesBase by the site owner.",
+  "storeHandle": "odyssey-toro",
+  "longevity": "6–8 hours",
+  "projection": "Moderate-Strong (1.5–2 hrs)",
+  "source": {
+   "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
+ },
+ {
+  "name": "Odyssey Orange Soda Pop",
+  "brand": "Armaf",
+  "role": "alternative",
+  "year": 2026,
+  "concentration": "EDP",
+  "gender": "Unisex",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Citrus Fizz",
+   "Sparkling Orange",
+   "Lemon",
+   "Citron",
+   "Cooling Mint",
+   "Watery Accords",
+   "Black Currant"
+  ],
+  "heart": [
+   "May Rose",
+   "Lily of the Valley",
+   "Carrot Seed",
+   "Fig",
+   "Coriander"
+  ],
+  "base": [
+   "Dates",
+   "Soft Musk",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes from an Armaf Odyssey spreadsheet supplied to DupesBase by the site owner.",
+  "storeHandle": "odyssey-orange-soda-pop",
+  "longevity": "5–7 hours",
+  "projection": "Moderate (1.5 hrs)",
+  "source": {
+   "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
+ },
+ {
+  "name": "Odyssey Pink Venom",
+  "brand": "Armaf",
+  "role": "alternative",
+  "year": 2026,
+  "concentration": "EDP",
+  "gender": "Women",
+  "size": "100 ml",
+  "tier": "Not rated",
+  "top": [
+   "Grapefruit",
+   "Aromatic Rose",
+   "Litchi"
+  ],
+  "heart": [
+   "Warm Spices",
+   "Jasmine"
+  ],
+  "base": [
+   "Patchouli",
+   "Vetiver",
+   "Earthy Notes",
+   "Vanilla",
+   "Sandalwood"
+  ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes from an Armaf Odyssey spreadsheet supplied to DupesBase by the site owner.",
+  "storeHandle": "odyssey-pink-venom",
+  "longevity": "6–8 hours",
+  "projection": "Moderate-Strong (1.5–2 hrs)",
+  "source": {
+   "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
  }
 ]
