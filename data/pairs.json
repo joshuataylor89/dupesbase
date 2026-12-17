@@ -24371,5 +24371,23 @@
    "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match; not our testing)",
    "url": ""
   }
+ },
+ {
+  "original": "Creed Royal Oud",
+  "clone": "Afnan Highness III",
+  "pct": null,
+  "source": {
+   "name": "Fragrantica \"This perfume reminds me of\" votes (page supplied by the site owner); not our testing",
+   "url": "https://www.fragrantica.com/perfume/Creed/Royal-Oud-11198.html"
+  }
+ },
+ {
+  "original": "Creed Royal Oud",
+  "clone": "Zara Black Pepper & Cedarwood",
+  "pct": null,
+  "source": {
+   "name": "Fragrantica \"This perfume reminds me of\" votes (page supplied by the site owner); not our testing",
+   "url": "https://www.fragrantica.com/perfume/Creed/Royal-Oud-11198.html"
+  }
  }
 ]

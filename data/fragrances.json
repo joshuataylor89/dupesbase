@@ -35927,38 +35927,55 @@
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Grapefruit",
-   "Cardamom"
+   "Pink pepper",
+   "Lemon",
+   "Sicilian bergamot"
   ],
   "heart": [
+   "Cedar",
    "Angelica",
-   "Geranium"
+   "Galbanum"
   ],
   "base": [
-   "Oud",
-   "Incense Accord",
-   "Benzoin",
-   "Cedarwood"
+   "Sandalwood",
+   "Agarwood (oud)",
+   "Musk"
   ],
   "accords": [
    "Woody",
-   "Spicy",
-   "Fresh",
-   "Smoky",
-   "Resinous"
+   "Musky",
+   "Powdery",
+   "Citrus",
+   "Aromatic",
+   "Soft spicy",
+   "Green",
+   "Oud",
+   "Amber"
   ],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "season": [
+   "Fall",
+   "Winter"
+  ],
+  "notesNote": "Notes from the Fragrantica page for Royal Oud, supplied by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Creed Royal Oud",
-   "url": "https://www.chaosfragrances.com/products/creed-royal-oud"
+   "name": "Fragrantica page for Creed Royal Oud, supplied to DupesBase by the site owner",
+   "url": "https://www.fragrantica.com/perfume/Creed/Royal-Oud-11198.html"
   },
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/creed-royal-oud-eau-de-parfum-100ml"
   },
   "longevity": "6–8 hours",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Olivier Creed, Julien Rasquinet",
+  "accordsSource": {
+   "name": "Fragrantica page for Creed Royal Oud, supplied to DupesBase by the site owner",
+   "url": "https://www.fragrantica.com/perfume/Creed/Royal-Oud-11198.html"
+  },
+  "seasonSource": {
+   "name": "Fragrantica community season votes (page supplied by the site owner)",
+   "url": "https://www.fragrantica.com/perfume/Creed/Royal-Oud-11198.html"
+  }
  },
  {
   "name": "King of Oudhania",
@@ -156809,6 +156826,38 @@
   "year": 0,
   "concentration": "",
   "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Highness III",
+  "brand": "Afnan",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "notesNote": ""
+ },
+ {
+  "name": "Black Pepper & Cedarwood",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 0,
+  "concentration": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
   "top": [],
