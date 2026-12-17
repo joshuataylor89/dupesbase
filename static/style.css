@@ -463,3 +463,6 @@ nav[aria-label=Main]{background:rgba(255,255,255,.05)!important;border-color:rgb
 .fx-facts{width:100%;border-collapse:collapse;font-size:14.5px}.fx-facts th{text-align:left;color:var(--muted);font-weight:500;width:38%;padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)}.fx-facts td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.07)}
 .logo-ico{width:52px;height:52px;border-radius:0;background:none;margin:-8px -4px -8px -8px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 @media(max-width:640px){.logo-ico{width:42px;height:42px;margin:-6px -2px -6px -6px}}
+
+a.pill-link{text-decoration:none;cursor:pointer;transition:background .15s,color .15s}
+a.pill-link:hover{background:var(--accent);color:#2E151B}

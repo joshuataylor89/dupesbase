@@ -427,7 +427,7 @@ const aotcPost = ({ slug, title, orig, short, n = 10, intro, at, perf: perf0 = {
   const cards = list.map(entry).reverse().join('\n');
   const desc = `Attack of the Clones: the top ${N} ${o.full} dupes ranked from worst to best, from #${N} down to the #1 closest clone, with closeness percentages and links.`;
   const body = `<article class="aotc">
-<span class="pill">ATTACK OF THE CLONES</span>
+<a class="pill pill-link" href="/attack-of-the-clones/" title="See every Attack of the Clones deathmatch">ATTACK OF THE CLONES</a>
 <h1>${esc(title)}</h1>
 <p class="meta">Updated ${esc(cfg.updated)}</p>
 ${intro}
