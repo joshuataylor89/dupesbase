@@ -883,7 +883,7 @@ const privacyBody = `<article><h1>Privacy Policy</h1>
 <p>Contact: <a href="mailto:${esc(cfg.contactEmail)}">${esc(cfg.contactEmail)}</a>.</p></article>`;
 
 // ---------- Home ----------
-const ordered = [...posts].reverse();
+const ordered = [...posts].reverse().map((p, i) => [p, i]).sort((a, b) => (Date.parse(b[0].at || '2026-11-10T00:00:00Z') - Date.parse(a[0].at || '2026-11-10T00:00:00Z')) || a[1] - b[1]).map((x) => x[0]); // newest first by publish time
 const entryCard = (p, i) => `<article class="entry${i === 0 ? ' lead-entry' : ''}"><a class="entry-img ph" href="/${p.slug}/" aria-label="${esc(p.title)}">${p.hero ? pic(p.hero) : bottle(p.hero)}</a><div class="entry-body"><span class="pill">${esc(p.kicker)}</span><h2><a href="/${p.slug}/">${esc(p.title)}</a></h2><p>${esc(p.blurb)}</p><a class="more" href="/${p.slug}/">Read the guide →</a></div></article>`;
 const topClones = (o) => (o.pairs || []).slice(0, 3);
 const featuredCfg = fs.existsSync(path.join(root, 'data', 'featured.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data', 'featured.json'), 'utf8')) : {};
