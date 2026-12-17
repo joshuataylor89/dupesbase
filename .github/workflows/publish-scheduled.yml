@@ -1,4 +1,5 @@
-# Every 30 minutes (checks for due articles): if an article in data/article-plan.json or data/guides.json came due in the last 35 minutes,
+# Every 30 minutes (checks for due articles): if an article in data/article-plan.json, data/guides.json or data/aotc.json came due after the last commit on main,
+# (so a late or skipped GitHub cron run still publishes it),
 # push an empty commit so Cloudflare rebuilds the site (build.mjs only includes articles whose time has passed).
 name: publish-scheduled
 on:
@@ -17,8 +18,8 @@ jobs:
         run: |
           node -e '
             const fs=require("fs");const p=JSON.parse(fs.readFileSync("data/article-plan.json","utf8")).concat(fs.existsSync("data/guides.json")?JSON.parse(fs.readFileSync("data/guides.json","utf8")):[]).concat(fs.existsSync("data/aotc.json")?JSON.parse(fs.readFileSync("data/aotc.json","utf8")):[]);
-            const n=Date.now();
-            const due=p.some(a=>{const t=Date.parse(a.at);return t<=n&&t>n-35*60000});
+            const n=Date.now();const last=Number(require("child_process").execSync("git log -1 --format=%ct").toString().trim())*1000;
+            const due=p.some(a=>{const t=Date.parse(a.at);return t<=n&&t>last});
             console.log("due="+due);
             require("fs").appendFileSync(process.env.GITHUB_OUTPUT,"due="+due+"\n");
           '
