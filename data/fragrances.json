@@ -118172,8 +118172,8 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Indonesian Oud Essenza Di Parfum",
-  "brand": "Fragrance World",
+  "name": "Essenze Indonesian Oud",
+  "brand": "Ermenegildo Zegna",
   "role": "alternative",
   "year": 2019,
   "concentration": "",
@@ -118201,7 +118201,9 @@
   "projection": "Strong (2.5–3 hrs)",
   "longevity": "8–10 hours",
   "aliases": [
-   "Essenza Di Oud"
+   "Essenza Di Oud",
+   "Indonesian Oud Essenza Di Parfum",
+   "Fragrance World Indonesian Oud Essenza Di Parfum"
   ]
  },
  {
@@ -156325,34 +156327,43 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Blush Elixir of Good Girl",
+  "name": "Error 426",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 2024,
-  "concentration": "",
+  "concentration": "Extrait",
   "gender": "Women",
-  "size": "",
+  "size": "34 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "flat": [
+  "top": [
    "Bergamot",
-   "Bitter Almond",
+   "Bitter almond"
+  ],
+  "heart": [
    "Rose",
-   "Ylang-Ylang",
+   "Ylang-ylang"
+  ],
+  "base": [
    "Vanilla",
    "Patchouli"
   ],
+  "accords": [],
+  "season": [],
+  "notesNote": "Notes as described on The Dua Brand official store page for Error 426.",
   "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
+   "name": "The Dua Brand official store (Error 426)",
+   "url": "https://theduabrand.com/products/error-426"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Blush Elixir of Good Girl",
+   "The Dua Brand Blush Elixir of Good Girl"
+  ],
+  "factsSource": {
+   "name": "The Dua Brand official store (Error 426)",
+   "url": "https://theduabrand.com/products/error-426"
+  }
  },
  {
   "name": "Goddess Intense",
