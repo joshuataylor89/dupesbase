@@ -711,60 +711,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Explorer Eau de Parfum",
-  "brand": "Montblanc",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "EDP",
-  "gender": "Men",
-  "size": "30 / 60 / 100 / 200 ml",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Pink pepper",
-   "Clary sage"
-  ],
-  "heart": [
-   "Haitian vetiver",
-   "Leather"
-  ],
-  "base": [
-   "Ambroxan",
-   "Akigalawood",
-   "Indonesian patchouli leaf",
-   "Cacao pod"
-  ],
-  "accords": [
-   "Woody",
-   "Citrus",
-   "Aromatic",
-   "Amber",
-   "Musky",
-   "Fresh spicy",
-   "Soft spicy",
-   "Oud",
-   "Warm spicy",
-   "Earthy"
-  ],
-  "season": [],
-  "similarTo": "Aventus",
-  "reported": 85,
-  "pairSource": {
-   "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
-   "url": "/about/#similarity"
-  },
-  "source": {
-   "name": "Fragrantica: Montblanc Explorer",
-   "url": "https://www.fragrantica.com/perfume/Montblanc/Explorer-52002.html"
-  },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/mont-blanc-explorer-edp"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Musky Oakmoss",
   "brand": "Dossier",
   "role": "alternative",
@@ -5708,7 +5654,11 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Fabuloso Intense",
+   "Maison Alhambra Fabuloso Intense"
+  ]
  },
  {
   "name": "Jasoor",
@@ -5863,43 +5813,6 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-alhambra-jean-lowe-matiere-edp"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
-  "name": "Myself EDP",
-  "brand": "Yves Saint Laurent",
-  "role": "original",
-  "year": 2023,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Calabrian Bergamot",
-   "Bergamot"
-  ],
-  "heart": [
-   "Tunisian Orange Blossom"
-  ],
-  "base": [
-   "Ambrofix",
-   "Patchouli"
-  ],
-  "accords": [
-   "Citrus",
-   "White Floral",
-   "Patchouli",
-   "Fresh Spicy",
-   "Woody",
-   "Sweet"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Yves Saint Laurent MYSLF Eau de Parfum",
-   "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
@@ -6550,61 +6463,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Ana Abiyed Coral",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2025,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "60 ml",
-  "tier": "Not rated",
-  "top": [
-   "Watermelon",
-   "Peach",
-   "Orange"
-  ],
-  "heart": [
-   "Coconut",
-   "White Flowers"
-  ],
-  "base": [
-   "Musk",
-   "Vanilla",
-   "Amber"
-  ],
-  "accords": [
-   "Ozonic",
-   "Aquatic",
-   "Fruity",
-   "Vanilla",
-   "Sweet",
-   "Powdery",
-   "Musky",
-   "Coconut",
-   "White Floral",
-   "Amber"
-  ],
-  "season": [
-   "Spring",
-   "Summer"
-  ],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Lattafa Perfumes Ana Abiyedh Coral",
-   "url": "https://www.fragrantica.com/"
-  },
-  "aliases": [
-   "Ana Abiyedh Coral"
-  ],
-  "factsSource": {
-   "name": "Lattafa USA official store",
-   "url": "https://lattafa-usa.com/products/ana-abiyedh-coral"
-  },
-  "longevity": "4–6 hours",
-  "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Homme EDT Intense",
@@ -13216,7 +13074,11 @@
    "url": "https://www.myperfumeshop.com/products/mancera-roses-vanille-edp"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Rose Vanille",
+   "Mancera Rose Vanille"
+  ]
  },
  {
   "name": "Lahdath",
@@ -13995,7 +13857,11 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-alhambra-jean-lowe-immortel-edp"
   },
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Jean Lowe Immortal",
+   "Maison Alhambra Jean Lowe Immortal"
+  ]
  },
  {
   "name": "1 Million",
@@ -15296,44 +15162,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Ameer Al Oudh Intense",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2021,
-  "concentration": "",
-  "gender": "Unisex",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Woodsy Notes",
-   "Agarwood (Oud)"
-  ],
-  "heart": [
-   "Sugar",
-   "Vanilla"
-  ],
-  "base": [
-   "Agarwood (Oud)",
-   "Sandalwood",
-   "Herbal Notes"
-  ],
-  "accords": [
-   "Woody",
-   "Vanilla",
-   "Sweet",
-   "Oud",
-   "Powdery"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Lattafa Perfumes Ameer Al Oudh Intense Oud",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
  },
  {
   "name": "Libre Intense",
@@ -19694,9 +19522,9 @@
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 2022,
-  "concentration": "",
+  "concentration": "EDP",
   "gender": "Women",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Bergamot",
@@ -19743,7 +19571,15 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "factsSource": {
+   "name": "FragranceNet",
+   "url": ""
+  },
+  "aliases": [
+   "B.a.d. Femme",
+   "Maison Alhambra B.a.d. Femme"
+  ]
  },
  {
   "name": "Halfeti Cedar",
@@ -22252,43 +22088,6 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Prestige Ramad",
-  "brand": "Arabiyat",
-  "role": "alternative",
-  "year": 2025,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Cardamom",
-   "Bitter Orange",
-   "Lemon",
-   "Mint"
-  ],
-  "heart": [
-   "Lavender",
-   "Cinnamon",
-   "Nutmeg",
-   "Clary Sage"
-  ],
-  "base": [
-   "Tobacco",
-   "Amber",
-   "Cedarwood",
-   "Tonka Bean"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Silver Mountain Water",
   "brand": "Creed",
   "role": "original",
@@ -24199,8 +23998,8 @@
   "longevity": "5.5–7 hours"
  },
  {
-  "name": "Prestige Marwa",
-  "brand": "Arabiyat",
+  "name": "Marwa",
+  "brand": "Arabiyat Prestige",
   "role": "alternative",
   "year": 2025,
   "concentration": "EDP",
@@ -25154,57 +24953,6 @@
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
- },
- {
-  "name": "Eclair",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2024,
-  "concentration": "EDP",
-  "gender": "Women",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Caramel",
-   "Milk",
-   "Sugar"
-  ],
-  "heart": [
-   "Honey",
-   "White Flowers"
-  ],
-  "base": [
-   "Vanilla",
-   "Praline",
-   "Musk"
-  ],
-  "accords": [
-   "Sweet",
-   "Vanilla",
-   "Caramel",
-   "Lactonic",
-   "Powdery",
-   "Honey"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Lattafa Perfumes Eclaire",
-   "url": "https://www.fragrantica.com/"
-  },
-  "aliases": [
-   "Eclaire"
-  ],
-  "factsSource": {
-   "name": "Lattafa USA official store",
-   "url": "https://lattafa-usa.com/products/eclaire"
-  },
-  "longevity": "6–8 hours",
-  "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
   "name": "Oud Wonder",
@@ -33680,46 +33428,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "My Devotion Eau de Parfum Intense",
-  "brand": "Dolce&Gabbana",
-  "role": "original",
-  "year": 2025,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Pear Blossom",
-   "Blackcurrant"
-  ],
-  "heart": [
-   "Peony",
-   "Orange Blossom"
-  ],
-  "base": [
-   "Madagascar Vanilla",
-   "Ambroxan",
-   "Amberwood"
-  ],
-  "accords": [
-   "Floral",
-   "Fresh",
-   "Fruity",
-   "Vanilla",
-   "Amber",
-   "White Floral",
-   "Rose"
-  ],
-  "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
-  "source": {
-   "name": "Fragrantica: Dolce&Gabbana My Devotion Eau de Parfum Intense",
-   "url": "https://www.fragrantica.com/"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "The One Royal Night",
   "brand": "Dolce&Gabbana",
   "role": "original",
@@ -39970,7 +39678,11 @@
    "url": "https://www.chaosfragrances.com/products/fragrance-world-des-tentations-flame"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Des Tentacious Flame",
+   "Fragrance World Des Tentacious Flame"
+  ]
  },
  {
   "name": "Eros Energy",
@@ -42285,45 +41997,6 @@
   ],
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
- },
- {
-  "name": "Sheikh Shuyukh Final Edition",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2022,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Lemongrass",
-   "Sage",
-   "Lavender",
-   "Lemon"
-  ],
-  "heart": [
-   "Leather",
-   "Cardamom",
-   "Rose",
-   "Rosemary",
-   "Mimosa"
-  ],
-  "base": [
-   "Musk",
-   "Amber",
-   "Cedar",
-   "Vanilla",
-   "Oakmoss"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Lattafa Perfumes Sheikh Shuyukh Final Edition",
-   "url": "https://www.chaosfragrances.com/products/lattafa-perfumes-sheikh-shuyukh-final-edition"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
  },
  {
   "name": "Awaken Distilled",
@@ -49280,7 +48953,18 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "flat": [
+   "Bergamot",
+   "Orange blossom",
+   "Woody musks"
+  ],
+  "aliases": [
+   "MYSLF Eau de Parfum",
+   "Yves Saint Laurent MYSLF Eau de Parfum",
+   "Myself EDP",
+   "Yves Saint Laurent Myself EDP"
+  ]
  },
  {
   "name": "Ice Dive",
@@ -50052,7 +49736,11 @@
    "url": "https://www.justmylook.com/products/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "CK One Shock for Him",
+   "Calvin Klein CK One Shock for Him"
+  ]
  },
  {
   "name": "Pasha de Cartier",
@@ -60193,7 +59881,11 @@
    "name": "FragranceHub",
    "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "aliases": [
+   "Hawas for Him",
+   "Rasasi Hawas for Him"
+  ]
  },
  {
   "name": "One Billion",
@@ -61047,8 +60739,14 @@
    "Vanilla",
    "Amber"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Chypre",
+   "Floral"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Chaos Fragrances.",
   "source": {
    "name": "Chaos Fragrances: Armaf Club de Nuit Intense Woman",
@@ -61059,7 +60757,20 @@
    "url": "https://www.myperfumeshop.com/products/armaf-club-de-nuit-intense-woman-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "flat": [
+   "Saffron",
+   "Pepper",
+   "Violet",
+   "Vanilla",
+   "Agarwood"
+  ],
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX",
+  "aliases": [
+   "Club De Nuit Intense Women",
+   "Armaf Club De Nuit Intense Women"
+  ]
  },
  {
   "name": "Night Rosa",
@@ -79293,7 +79004,11 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "My Devotion Eau de Parfum Intense",
+   "Dolce&Gabbana My Devotion Eau de Parfum Intense"
+  ]
  },
  {
   "name": "Diamonds & Sapphires",
@@ -85836,47 +85551,6 @@
   "projection": "Moderate (1.5–2 hrs)"
  },
  {
-  "name": "CK One Shock for Him",
-  "brand": "Calvin Klein",
-  "role": "original",
-  "year": 2011,
-  "concentration": "EDT",
-  "gender": "Men",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Lavender",
-   "Clementine",
-   "Cucumber"
-  ],
-  "heart": [
-   "Cardamom",
-   "Pepper",
-   "Basil",
-   "Osmanthus"
-  ],
-  "base": [
-   "Tobacco",
-   "Amber",
-   "Patchouli",
-   "Woodsy Notes",
-   "Musk"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Calvin Klein CK One Shock for Him",
-   "url": "https://www.chaosfragrances.com/products/ck-one-shock-edt-2"
-  },
-  "factsSource": {
-   "name": "JustMyLook",
-   "url": "https://www.justmylook.com/products/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Woman",
   "brand": "Versace",
   "role": "original",
@@ -89411,55 +89085,6 @@
   "projection": "Moderate (1.5–2 hrs)"
  },
  {
-  "name": "B.a.d. Femme",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2020,
-  "concentration": "EDP",
-  "gender": "Women",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Almond",
-   "Coffee",
-   "Bergamot",
-   "Lemon"
-  ],
-  "heart": [
-   "Jasmine Sambac",
-   "Orange Blossom",
-   "Bulgarian Rose",
-   "Tuberose",
-   "Orris"
-  ],
-  "base": [
-   "Tonka Bean",
-   "Praline",
-   "Cacao",
-   "Cashmere Wood",
-   "Sandalwood",
-   "Vanilla",
-   "Cedar",
-   "Amber",
-   "Musk",
-   "Patchouli",
-   "Cinnamon"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Maison Alhambra B.a.d. Femme EDP",
-   "url": "https://www.chaosfragrances.com/products/maison-alhambra-b-a-d-femme-edp"
-  },
-  "factsSource": {
-   "name": "FragranceNet",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Classy Chic Girl",
   "brand": "Fragrance World",
   "role": "alternative",
@@ -90025,9 +89650,17 @@
   "gender": "Unisex",
   "size": "86 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Agarwood (Oud)"
+  ],
+  "heart": [
+   "Cedar",
+   "Guaiac Wood"
+  ],
+  "base": [
+   "Musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Notes as listed by FragranceNet.",
@@ -90047,7 +89680,11 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Lamastat Oud",
+   "Borouj Lamastat Oud"
+  ]
  },
  {
   "name": "Oud Touch",
@@ -93881,7 +93518,7 @@
  },
  {
   "name": "299",
-  "brand": "Essence Vault",
+  "brand": "The Essence Vault",
   "role": "alternative",
   "year": 0,
   "concentration": "",
@@ -94358,40 +93995,6 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Hawaiian Volcano",
-  "brand": "Alexandria",
-  "role": "alternative",
-  "year": 2017,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Lime",
-   "Coconut",
-   "Sicilian Bergamot",
-   "Sicilian Mandarin"
-  ],
-  "heart": [
-   "Ylang-Ylang",
-   "Indian Jasmine",
-   "Hibiscus"
-  ],
-  "base": [
-   "Musk",
-   "Woody Notes"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
   "name": "Secret Lagoon",
   "brand": "Oakcha",
   "role": "alternative",
@@ -94760,48 +94363,6 @@
   ],
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours"
- },
- {
-  "name": "Jadin De Paris",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2022,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Magnolia",
-   "Pear",
-   "Peach",
-   "Bergamot",
-   "Mandarin Orange"
-  ],
-  "heart": [
-   "Jasmine",
-   "Tuberose",
-   "Lily of the Valley",
-   "Freesia",
-   "Orchid",
-   "Rose",
-   "Violet",
-   "Plum"
-  ],
-  "base": [
-   "Musk",
-   "Vanilla",
-   "Cedar",
-   "Blackberry"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
  },
  {
   "name": "Bois Luxura",
@@ -97471,53 +97032,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Jean Lowe Immortal",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2023,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "With a vibrant burst of Grapefruit",
-   "Ginger",
-   "Bergamot",
-   "The scent immediately energises",
-   "Captivates. At its heart",
-   "Earthy Rosemary",
-   "Delicate Geranium",
-   "Warm Amber",
-   "Rich Labdanum",
-   "Creating a lingering trail that is bold",
-   "Elegant"
-  ],
-  "heart": [
-   "Water",
-   "Sage",
-   "Rosemary",
-   "Geranium"
-  ],
-  "base": [
-   "Ambroxan",
-   "Amber",
-   "Labdanum"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by JustMyLook.",
-  "source": {
-   "name": "JustMyLook",
-   "url": "https://www.justmylook.com/products/maison-alhambra-jean-lowe-immortal-eau-de-parfum-100ml"
-  },
-  "factsSource": {
-   "name": "JustMyLook",
-   "url": "https://www.justmylook.com/products/maison-alhambra-jean-lowe-immortal-eau-de-parfum-100ml"
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
- },
- {
   "name": "Jean Lowe Ombre",
   "brand": "Maison Alhambra",
   "role": "alternative",
@@ -97754,36 +97268,6 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
-  "name": "Rose Vanille",
-  "brand": "Mancera",
-  "role": "original",
-  "year": 2011,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Italian Lemon"
-  ],
-  "heart": [
-   "Turkish Rose"
-  ],
-  "base": [
-   "Vanilla",
-   "White Musk",
-   "Cedar"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
   "longevity": "10–12 hours"
  },
  {
@@ -98731,36 +98215,6 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
- },
- {
-  "name": "Lamastat Oud",
-  "brand": "Borouj",
-  "role": "alternative",
-  "year": 2020,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Agarwood (Oud)"
-  ],
-  "heart": [
-   "Cedar",
-   "Guaiac Wood"
-  ],
-  "base": [
-   "Musk",
-   "Patchouli"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours"
  },
  {
@@ -102722,45 +102176,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Des Tentacious Flame",
-  "brand": "Fragrance World",
-  "role": "alternative",
-  "year": 2021,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Mandarin Orange",
-   "Black Pepper",
-   "Lemon",
-   "Rosemary",
-   "Chinotto"
-  ],
-  "heart": [
-   "Pepper",
-   "Geranium",
-   "Rose"
-  ],
-  "base": [
-   "Patchouli",
-   "Vanilla",
-   "Texas Cedar",
-   "Sandalwood",
-   "Tonka Bean",
-   "Oakmoss"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
- },
- {
   "name": "Versencia Essence",
   "brand": "Maison Alhambra",
   "role": "alternative",
@@ -104989,41 +104404,6 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Fabuloso Intense",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2024,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Lavender",
-   "Clary Sage"
-  ],
-  "heart": [
-   "Bitter Almond",
-   "Vanilla",
-   "Orris Root"
-  ],
-  "base": [
-   "Leather",
-   "White Woods",
-   "Cashmeran",
-   "Tonka Bean",
-   "Amber"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
   "name": "Rose Prick",
   "brand": "Tom Ford",
   "role": "original",
@@ -106494,7 +105874,11 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Jadin De Paris",
+   "Maison Alhambra Jadin De Paris"
+  ]
  },
  {
   "name": "Floral Bloom",
@@ -107102,7 +106486,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Jorge di Profumo",
+  "name": "Jorge di Profumo Deep Blue",
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 2022,
@@ -107138,7 +106522,8 @@
   "projection": "Light-Moderate (1–1.5 hrs)",
   "longevity": "6–8 hours",
   "aliases": [
-   "Jorge Di Profundo"
+   "Jorge Di Profundo",
+   "Jorge di Profumo Deep Blue"
   ]
  },
  {
@@ -107482,7 +106867,7 @@
   "role": "original",
   "year": 2019,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Men",
   "size": "30 / 60 / 100 / 200 ml",
   "tier": "Not rated",
   "top": [
@@ -107500,7 +106885,18 @@
    "Ambrofix",
    "Akigalawood"
   ],
-  "accords": [],
+  "accords": [
+   "Woody",
+   "Citrus",
+   "Aromatic",
+   "Amber",
+   "Musky",
+   "Fresh spicy",
+   "Soft spicy",
+   "Oud",
+   "Warm spicy",
+   "Earthy"
+  ],
   "season": [],
   "notesNote": "Notes as listed by JustMyLook.",
   "source": {
@@ -107512,7 +106908,17 @@
    "url": "https://www.justmylook.com/products/montblanc-explorer-eau-de-parfum-4-5ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "similarTo": "Aventus",
+  "reported": 85,
+  "pairSource": {
+   "name": "Reported similarity figure as supplied to Dupes Base (not our testing)",
+   "url": "/about/#similarity"
+  },
+  "aliases": [
+   "Explorer Eau de Parfum",
+   "Montblanc Explorer Eau de Parfum"
+  ]
  },
  {
   "name": "Encode",
@@ -109346,9 +108752,19 @@
   "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Woodsy Notes",
+   "Agarwood (Oud)"
+  ],
+  "heart": [
+   "Sugar",
+   "Vanilla"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Sandalwood",
+   "Herbal Notes"
+  ],
   "accords": [
    "Woody"
   ],
@@ -109374,7 +108790,11 @@
   "longevity": "10–12 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "aliases": [
+   "Ameer Al Oudh Intense",
+   "Lattafa Ameer Al Oudh Intense"
+  ]
  },
  {
   "name": "Shahd",
@@ -109680,9 +109100,26 @@
   "gender": "",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemongrass",
+   "Sage",
+   "Lavender",
+   "Lemon"
+  ],
+  "heart": [
+   "Leather",
+   "Cardamom",
+   "Rose",
+   "Rosemary",
+   "Mimosa"
+  ],
+  "base": [
+   "Musk",
+   "Amber",
+   "Cedar",
+   "Vanilla",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Notes as listed by MyPerfumeShop.",
@@ -109703,6 +109140,10 @@
    "Leather",
    "Cedar",
    "Musk"
+  ],
+  "aliases": [
+   "Sheikh Shuyukh Final Edition",
+   "Lattafa Sheikh Shuyukh Final Edition"
   ]
  },
  {
@@ -109853,7 +109294,7 @@
  },
  {
   "name": "First Instinct",
-  "brand": "Abercrombie and Fitch",
+  "brand": "Abercrombie & Fitch",
   "role": "original",
   "year": 2016,
   "concentration": "",
@@ -110892,47 +110333,6 @@
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Club De Nuit Intense Women",
-  "brand": "Armaf",
-  "role": "alternative",
-  "year": 2015,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "200 ml",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [
-   "Chypre",
-   "Floral"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by FragranceNet.",
-  "source": {
-   "name": "FragranceNet",
-   "url": ""
-  },
-  "flat": [
-   "Saffron",
-   "Pepper",
-   "Violet",
-   "Vanilla",
-   "Agarwood"
-  ],
-  "factsSource": {
-   "name": "FragranceNet",
-   "url": ""
-  },
-  "longevity": "7–8 hours",
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
   "name": "Odyssey Tyrant Special Edition",
@@ -119515,46 +118915,6 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Hawas for Him",
-  "brand": "Rasasi",
-  "role": "alternative",
-  "year": 2015,
-  "concentration": "EDP",
-  "gender": "Men",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Apple",
-   "Bergamot",
-   "Lemon",
-   "& Cinnamon"
-  ],
-  "heart": [
-   "Orange Blossom",
-   "Cardamom",
-   "& Plum"
-  ],
-  "base": [
-   "Patchouli",
-   "Grey Amber",
-   "Dift Wood",
-   "& Musk"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed by FragranceHub.",
-  "source": {
-   "name": "FragranceHub",
-   "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
-  },
-  "factsSource": {
-   "name": "FragranceHub",
-   "url": "https://www.fragrancehub.co.uk/products/rasasi-hawas-eau-de-parfum-100ml"
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
- },
- {
   "name": "Imperial Valley",
   "brand": "Gissah Perfumes",
   "role": "original",
@@ -122047,44 +121407,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "MYSLF Eau de Parfum",
-  "brand": "Yves Saint Laurent",
-  "role": "original",
-  "year": 2023,
-  "concentration": "EDP",
-  "gender": "",
-  "size": "40 / 60 / 100 / 150 ml",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [
-   "Floral",
-   "Woody"
-  ],
-  "season": [
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by MyPerfumeShop.",
-  "source": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-edp"
-  },
-  "flat": [
-   "Bergamot",
-   "Orange blossom",
-   "Woody musks"
-  ],
-  "longevity": "6–8 hours",
-  "projection": "Moderate",
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-myslf-edp"
-  },
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
  },
  {
   "name": "Sì Passione",
@@ -132201,7 +131523,11 @@
    "url": "https://www.alexandriafragrances.com/products/hawaii-volcano"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Hawaiian Volcano",
+   "Alexandria Hawaiian Volcano"
+  ]
  },
  {
   "name": "Anubis Kiss",
@@ -154451,7 +153777,7 @@
  },
  {
   "name": "Miami Shake",
-  "brand": "Juliette Has a Gun",
+  "brand": "Juliette Has A Gun",
   "role": "original",
   "year": 2025,
   "concentration": "",
@@ -154483,7 +153809,7 @@
   "role": "alternative",
   "year": 2024,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Women",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
@@ -154500,15 +153826,35 @@
    "Praline",
    "Airy Musk"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Sweet",
+   "Vanilla",
+   "Caramel",
+   "Lactonic",
+   "Powdery",
+   "Honey"
+  ],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours",
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "aliases": [
+   "Eclaire",
+   "Eclair",
+   "Lattafa Eclair"
+  ],
+  "factsSource": {
+   "name": "Lattafa USA official store",
+   "url": "https://lattafa-usa.com/products/eclaire"
+  },
+  "seasonSource": "FragranceX"
  },
  {
   "name": "Impalissa",
@@ -156330,8 +155676,8 @@
   "name": "Ana Abiyedh Coral",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
-  "concentration": "",
+  "year": 2025,
+  "concentration": "EDP",
   "gender": "Women",
   "size": "60 ml",
   "tier": "Not rated",
@@ -156349,8 +155695,22 @@
    "Amber",
    "Musk"
   ],
-  "accords": [],
-  "season": [],
+  "accords": [
+   "Ozonic",
+   "Aquatic",
+   "Fruity",
+   "Vanilla",
+   "Sweet",
+   "Powdery",
+   "Musky",
+   "Coconut",
+   "White Floral",
+   "Amber"
+  ],
+  "season": [
+   "Spring",
+   "Summer"
+  ],
   "notesNote": "Notes as listed by Lattafa USA official store.",
   "source": {
    "name": "Lattafa USA official store",
@@ -156359,7 +155719,15 @@
   "factsSource": {
    "name": "Lattafa USA official store",
    "url": "https://lattafa-usa.com/products/ana-abiyedh-coral"
-  }
+  },
+  "aliases": [
+   "Ana Abiyedh Coral",
+   "Ana Abiyed Coral",
+   "Lattafa Ana Abiyed Coral"
+  ],
+  "longevity": "4–6 hours",
+  "seasonSource": "FragranceX",
+  "projection": "Moderate (1.5–2 hrs)"
  },
  {
   "name": "Heart of Rome Intense",
