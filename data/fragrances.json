@@ -151944,14 +151944,27 @@
   "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Neroli",
+   "Lily of the valley"
+  ],
+  "base": [
+   "Clearwood",
+   "Ambroxan",
+   "Patchouli",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
    "url": ""
   },
   "flat": [
@@ -156912,5 +156925,72 @@
    "name": "Armaf Odyssey spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   }
+ },
+ {
+  "name": "Modhesh Noble",
+  "brand": "Zimaya",
+  "role": "alternative",
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom",
+   "Black currant"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Lavender",
+   "Musk"
+  ],
+  "base": [
+   "Amber",
+   "Patchouli"
+  ],
+  "source": {
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
+  "projection": "Strong (2.5 hrs)",
+  "longevity": "8.5–10 hours",
+  "year": 0,
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Mosaic",
+  "brand": "Gulf Orchid",
+  "role": "alternative",
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Cardamom"
+  ],
+  "heart": [
+   "Orange blossom",
+   "Orris"
+  ],
+  "base": [
+   "Modern amber",
+   "Patchouli",
+   "Musks"
+  ],
+  "source": {
+   "name": "Clone ranking spreadsheet supplied to DupesBase",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a clone ranking spreadsheet supplied to DupesBase.",
+  "projection": "Moderate (1.5 hrs)",
+  "longevity": "6–7 hours",
+  "year": 0,
+  "accords": [],
+  "season": []
  }
 ]
