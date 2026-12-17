@@ -16,7 +16,7 @@
   Cache-Control: public, max-age=604800
 /og/*
   Cache-Control: public, max-age=604800
-/og-image.png
+/og-card.png
   Cache-Control: public, max-age=604800
 /favicon.svg
   Cache-Control: public, max-age=604800
