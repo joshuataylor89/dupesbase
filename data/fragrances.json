@@ -516,7 +516,7 @@
   "name": "Pineapple Intense",
   "brand": "Montagne Parfums",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "EDP",
   "gender": "Men",
   "size": "",
@@ -9617,7 +9617,7 @@
   "name": "Rare Tiffany",
   "brand": "Afnan",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
@@ -11332,7 +11332,7 @@
   "name": "Prive",
   "brand": "Pendora Milano",
   "role": "alternative",
-  "year": 0,
+  "year": 2022,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
@@ -19639,7 +19639,7 @@
   "name": "Mohra",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -23760,25 +23760,38 @@
   "name": "Oud Black Vanilla Reserve",
   "brand": "Perry Ellis",
   "role": "alternative",
-  "year": 0,
+  "year": 2011,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lavender",
+   "Amalfi Lemon"
+  ],
+  "heart": [
+   "African Orange Flower"
+  ],
+  "base": [
+   "Virginia Cedar",
+   "Patchouli",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
  },
  {
   "name": "Bad Lad",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -26133,7 +26146,7 @@
   "name": "Crazy Good",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26313,7 +26326,7 @@
   "name": "Torrid Day",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2007,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26437,7 +26450,7 @@
   "name": "Moira",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2012,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26490,7 +26503,7 @@
   "name": "Blue Smoke",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26542,7 +26555,7 @@
   "name": "Gypsy Beats",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26666,7 +26679,7 @@
   "name": "Dune Dance",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -26843,7 +26856,7 @@
   "name": "Excellus Woman",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "EDP",
   "gender": "Women",
   "size": "",
@@ -26894,7 +26907,7 @@
   "name": "Libra Elixir",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -27558,7 +27571,7 @@
   "name": "Sarang",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
@@ -27599,7 +27612,7 @@
   "name": "Busker Nuit",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2005,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -27749,7 +27762,7 @@
   "name": "Infinite",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "50 ml",
@@ -29382,14 +29395,35 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Green Mango",
+   "Tomato",
+   "Carrot"
+  ],
+  "heart": [
+   "Lotus",
+   "Bulrush",
+   "Orange",
+   "Hyacinth",
+   "Peony"
+  ],
+  "base": [
+   "Musk",
+   "Iris",
+   "Incense",
+   "Labdanum",
+   "Cinnamon"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
  },
  {
   "name": "Paradoxe",
@@ -29642,7 +29676,7 @@
   "name": "Spring Flower",
   "brand": "Oil Perfumery",
   "role": "alternative",
-  "year": 0,
+  "year": 1996,
   "concentration": "",
   "gender": "Women",
   "size": "",
@@ -29722,19 +29756,35 @@
   "name": "Jazz Club",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2013,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Neroli",
+   "Lemon"
+  ],
+  "heart": [
+   "Rum",
+   "Clary Sage",
+   "Java Vetiver Oil"
+  ],
+  "base": [
+   "Tobacco Leaf",
+   "Vanilla Bean",
+   "Styrax"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  }
  },
  {
   "name": "Miss Dior (2026 Edition)",
@@ -35397,7 +35447,7 @@
   "name": "Executive Parfum",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "Parfum",
   "gender": "Men",
   "size": "30 / 60 / 100 ml",
@@ -38631,7 +38681,7 @@
   "name": "Exec Cologne",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "Parfum",
   "gender": "",
   "size": "30 / 60 ml",
@@ -38755,7 +38805,7 @@
   "name": "Chilly Pineapple",
   "brand": "Montagne Parfums",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -38896,7 +38946,7 @@
   "name": "Poseidon's Casino Cologne",
   "brand": "The Dua Brand",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "Parfum",
   "gender": "",
   "size": "10 / 34 ml",
@@ -38941,7 +38991,7 @@
   "name": "Poseidon's Imagined Cologne",
   "brand": "The Dua Brand",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "Parfum",
   "gender": "Unisex",
   "size": "10 / 34 ml",
@@ -41181,7 +41231,7 @@
   "name": "Innocent",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2011,
   "concentration": "Parfum",
   "gender": "",
   "size": "60 ml",
@@ -41386,7 +41436,7 @@
   "name": "No. 341",
   "brand": "MAGYX",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -41514,7 +41564,11 @@
    "url": "https://www.chaosfragrances.com/products/dossier-musky-green-tea"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Woody Green Tea",
+   "Dossier Woody Green Tea"
+  ]
  },
  {
   "name": "Water of Arabia",
@@ -53574,7 +53628,7 @@
   "name": "Eternia Man",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2006,
   "concentration": "EDP",
   "gender": "Men",
   "size": "",
@@ -55082,7 +55136,7 @@
   "name": "Agar Gold Parfum",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "30 / 60 / 100 ml",
@@ -60241,7 +60295,7 @@
   "name": "Absolute Executive",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "Extrait",
   "gender": "",
   "size": "60 ml",
@@ -60280,7 +60334,7 @@
   "name": "Poseidon's Absolu Elixir",
   "brand": "The Dua Brand",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "Extrait",
   "gender": "",
   "size": "",
@@ -62323,7 +62377,7 @@
   "name": "California Signature",
   "brand": "Mykonos",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "Extrait",
   "gender": "",
   "size": "100 ml",
@@ -62819,7 +62873,7 @@
   "name": "Vertex Emir",
   "brand": "Paris Corner",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "EDP",
   "gender": "",
   "size": "",
@@ -79786,7 +79840,7 @@
   "name": "Tres Jour",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2011,
   "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
@@ -80659,7 +80713,7 @@
   "name": "Fruity Orange",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 1998,
   "concentration": "EDP",
   "gender": "Women",
   "size": "",
@@ -83941,7 +83995,7 @@
   "name": "Dazzle",
   "brand": "Al Haramain",
   "role": "alternative",
-  "year": 0,
+  "year": 2013,
   "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
@@ -89810,7 +89864,11 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Aquatica",
+   "Fine'ry Aquatica"
+  ]
  },
  {
   "name": "Virgin Island Water",
@@ -93233,7 +93291,7 @@
   "name": "Velvet Rose",
   "brand": "Aldi",
   "role": "alternative",
-  "year": 0,
+  "year": 2012,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -93299,7 +93357,7 @@
   "name": "Allusion Eau Sport Extreme",
   "brand": "Pendora Scents",
   "role": "alternative",
-  "year": 0,
+  "year": 2012,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -93372,14 +93430,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Mint",
+   "Cypress",
+   "Sage"
+  ],
+  "heart": [
+   "Pepper"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Musk",
+   "Sandalwood",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -93422,19 +93492,30 @@
   "name": "La Muse Chance",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Quince",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Hyacinth",
+   "Jasmine"
+  ],
+  "base": [
+   "Musk",
+   "Iris",
+   "Virginia Cedar",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -93520,7 +93601,7 @@
   "name": "299",
   "brand": "The Essence Vault",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -93642,7 +93723,7 @@
   "name": "Hawai",
   "brand": "Milton Lloyd",
   "role": "alternative",
-  "year": 0,
+  "year": 1975,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -93779,14 +93860,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Black Currant",
+   "Apple",
+   "Lemon",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Pineapple",
+   "Patchouli",
+   "Moroccan Jasmine"
+  ],
+  "base": [
+   "Birch",
+   "Musk",
+   "Oak Moss",
+   "Ambroxan",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -93832,7 +93929,7 @@
   "name": "Successful Cologne",
   "brand": "La Ree Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "20 / 35 / 60 ml",
@@ -94043,14 +94140,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lime",
+   "Bergamot",
+   "Melon",
+   "Green Notes",
+   "Lemon",
+   "Violet",
+   "Caraway"
+  ],
+  "heart": [
+   "Herbal Notes",
+   "Pine Tree",
+   "Ginger",
+   "Jasmine",
+   "Pepper"
+  ],
+  "base": [
+   "Ambergris",
+   "Musk",
+   "Sandalwood",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -94305,7 +94421,7 @@
   "name": "Baby’s Favorite",
   "brand": "La Ree Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "",
   "gender": "",
   "size": "20 / 35 / 60 ml",
@@ -94792,7 +94908,7 @@
   "name": "Fusion Girl",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -94970,14 +95086,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Calabrian Bergamot",
+   "Pepper"
+  ],
+  "heart": [
+   "Sichuan Pepper",
+   "Lavender",
+   "Pink Pepper",
+   "Vetiver",
+   "Patchouli",
+   "Geranium",
+   "Elemi"
+  ],
+  "base": [
+   "Ambroxan",
+   "Cedar",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -95234,7 +95365,7 @@
   "name": "Shades of Blue",
   "brand": "La Ree Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2001,
   "concentration": "",
   "gender": "",
   "size": "20 / 35 / 60 ml",
@@ -95477,7 +95608,7 @@
   "name": "Nuit Royale Exclusive Edition",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -96669,7 +96800,7 @@
   "name": "Independent Princess",
   "brand": "La Ree Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "",
   "gender": "",
   "size": "20 / 35 / 60 ml",
@@ -97818,26 +97949,41 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Flower Bouquet",
+  "name": "La Fleur Bouquet",
   "brand": "Afnan",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange Blossom",
+   "Jasmine",
+   "Peony"
+  ],
+  "heart": [
+   "Lychee",
+   "Peach",
+   "Bergamot"
+  ],
+  "base": [
+   "Musk",
+   "Moss",
+   "Petalia"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Flower Bouquet"
+  ]
  },
  {
   "name": "Ansaam Gold",
@@ -98177,19 +98323,35 @@
   "name": "Zaffiro Crafted Oud",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2022,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cypriol Oil",
+   "Cypress",
+   "Cardamom",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Oud",
+   "Cedar",
+   "Iris",
+   "Patchouli"
+  ],
+  "base": [
+   "Amber",
+   "Sandalwood",
+   "Vetiver",
+   "Musk",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -98199,19 +98361,34 @@
   "name": "Zaffiro Regale Thameen",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2022,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon"
+  ],
+  "heart": [
+   "Saffron",
+   "Rose",
+   "Cardamom",
+   "Jasmine"
+  ],
+  "base": [
+   "Animal notes",
+   "Vanilla",
+   "Cedar",
+   "Musk",
+   "Gurjan balsam",
+   "Patchouli",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -98252,7 +98429,7 @@
   "name": "Stars",
   "brand": "Milton Lloyd",
   "role": "alternative",
-  "year": 0,
+  "year": 2009,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -99172,14 +99349,29 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Whiskey"
+  ],
+  "heart": [
+   "Spicy Notes",
+   "Cinnamon",
+   "Coriander"
+  ],
+  "base": [
+   "Tobacco",
+   "Agarwood (Oud)",
+   "Incense",
+   "Sandalwood",
+   "Patchouli",
+   "Benzoin",
+   "Vanilla",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Community dupe list supplied to DupesBase (not our testing)",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -100498,7 +100690,7 @@
   "name": "Octavia Demure",
   "brand": "Pendora Scents",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -103750,7 +103942,7 @@
   "name": "Yeah!",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -103821,7 +104013,7 @@
   "name": "F Le Parfum",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -108708,15 +108900,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Allspice",
+   "Purple Freesia"
+  ],
+  "heart": [
+   "Heliotrope",
+   "Jasmine",
+   "Hibiscus Flower",
+   "Bulgarian Rose"
+  ],
+  "base": [
+   "Himalayan Cedar",
+   "Sandalwood",
+   "Incense"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-shams-al-shampoos-rose-taifi"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
@@ -109252,20 +109456,35 @@
   "name": "The Ruler",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Cinnamon",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Myrrh",
+   "Incense",
+   "Labdanum",
+   "Jasmine",
+   "Leather"
+  ],
+  "base": [
+   "Musk",
+   "Myrrh",
+   "Vanilla",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Dupe Archive brand dupe list",
-   "url": "https://dupearchive.com/perfume/lattafa-the-ruler"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
@@ -109621,7 +109840,7 @@
   "name": "The Lion's Club Valer",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -115195,7 +115414,7 @@
   "name": "Successful For Her",
   "brand": "La Ree Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "",
   "gender": "Women",
   "size": "20 / 35 / 60 ml",
@@ -116434,7 +116653,7 @@
   "name": "956",
   "brand": "The Essence Vault",
   "role": "alternative",
-  "year": 0,
+  "year": 1996,
   "concentration": "EDP",
   "gender": "Women",
   "size": "",
@@ -117953,7 +118172,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Essenza Di Oud",
+  "name": "Indonesian Oud Essenza Di Parfum",
   "brand": "Fragrance World",
   "role": "alternative",
   "year": 0,
@@ -117961,36 +118180,60 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot"
+  ],
+  "heart": [
+   "Agarwood (Oud)",
+   "Rose",
+   "Amber"
+  ],
+  "base": [
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Essenza Di Oud"
+  ]
  },
  {
   "name": "Pure White",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2011,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Lemon",
+   "Sicilian Bergamot"
+  ],
+  "heart": [
+   "Pear",
+   "Neroli",
+   "Galbanum"
+  ],
+  "base": [
+   "Rice",
+   "White Musk",
+   "Powdery Notes",
+   "Ambergris"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118000,7 +118243,7 @@
   "name": "Mohra Silky Rose",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "EDP",
   "gender": "Women",
   "size": "100 ml",
@@ -118116,14 +118359,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "African Orange Flower",
+   "Rose",
+   "Iris"
+  ],
+  "heart": [
+   "Tuberose",
+   "Jasmine",
+   "Marine Accord"
+  ],
+  "base": [
+   "Benzoin",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118209,19 +118463,31 @@
   "name": "Gentleman",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Cardamom",
+   "Pineapple"
+  ],
+  "heart": [
+   "Iris",
+   "Lavender",
+   "Geranium"
+  ],
+  "base": [
+   "Leather",
+   "Black Vanilla Husk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -118321,14 +118587,31 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Aldehydes",
+   "Mandarin Orange",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Vanilla Absolute",
+   "Rose",
+   "Geranium",
+   "Freesia",
+   "Marshmallow"
+  ],
+  "base": [
+   "Vanilla",
+   "Akigalawood",
+   "Tonka Bean",
+   "Patchouli",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -118348,13 +118631,24 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "flat": [
+   "Bergamot",
+   "Vetiver",
+   "Grapefruit",
+   "Orange Blossom",
+   "Petitgrain",
+   "Musk",
+   "Cedar",
+   "Vanilla",
+   "Amber"
+  ]
  },
  {
   "name": "Rose 31",
@@ -118365,14 +118659,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rose",
+   "Cumin"
+  ],
+  "heart": [
+   "Rose",
+   "Vetiver",
+   "Cedar"
+  ],
+  "base": [
+   "Musk",
+   "Guaiac Wood",
+   "Agarwood (Oud)",
+   "Olibanum",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118387,14 +118694,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Violet Accord",
+   "Cardamom"
+  ],
+  "heart": [
+   "Iris",
+   "Papyrus",
+   "Ambrox"
+  ],
+  "base": [
+   "Cedar",
+   "Sandalwood",
+   "Leather"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -118409,14 +118727,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Fig",
+   "Bay Leaf",
+   "Bergamot"
+  ],
+  "heart": [
+   "Cedar",
+   "Vetiver",
+   "Musk"
+  ],
+  "base": [
+   "Tobacco",
+   "Hay"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118426,19 +118755,28 @@
   "name": "La Rose",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit"
+  ],
+  "heart": [
+   "May Rose",
+   "Damask Rose",
+   "Sage"
+  ],
+  "base": [
+   "Amberwood",
+   "Spanish Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118492,14 +118830,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Agarwood (Oud)",
+   "Black Pepper",
+   "Saffron",
+   "Cardamom"
+  ],
+  "heart": [
+   "Floral Notes"
+  ],
+  "base": [
+   "Madagascar Vanilla",
+   "Guaiac Wood",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -118514,14 +118863,23 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Roasted Coffee Beans"
+  ],
+  "heart": [
+   "Praline",
+   "Rose"
+  ],
+  "base": [
+   "Oakmoss",
+   "Amber",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -118536,14 +118894,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Frankincense",
+   "Bitter Orange"
+  ],
+  "heart": [
+   "Iris",
+   "Cashmeran",
+   "Orange Blossom"
+  ],
+  "base": [
+   "White Musk",
+   "Amber",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118558,14 +118927,27 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Currant",
+   "Floral Notes",
+   "Bulgarian Rose"
+  ],
+  "heart": [
+   "Plum",
+   "Mimosa",
+   "Frangipani",
+   "Petalia"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118611,14 +118993,25 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Orange"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Ylang-Ylang",
+   "Iris"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -118696,19 +119089,40 @@
   "name": "Danger",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2011,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Grapefruit",
+   "Lemon",
+   "Mandarin Orange",
+   "Lemon Verbena"
+  ],
+  "heart": [
+   "Jasmine",
+   "Gardenia",
+   "Ylang-Ylang",
+   "Rose",
+   "Violet",
+   "Peach"
+  ],
+  "base": [
+   "Musk",
+   "Sandalwood",
+   "Patchouli",
+   "Cloves",
+   "Tonka Bean",
+   "Vanilla",
+   "Orris Root"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -120404,19 +120818,35 @@
   "name": "Absolu Kingsman",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Black Currant",
+   "Apple",
+   "Lemon",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Pineapple",
+   "Patchouli",
+   "Moroccan Jasmine"
+  ],
+  "base": [
+   "Birch",
+   "Musk",
+   "Oakmoss",
+   "Ambroxan",
+   "Cedarwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -120426,7 +120856,7 @@
   "name": "Date Night",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -120503,7 +120933,7 @@
   "name": "Breezy",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "EDP",
   "gender": "Men",
   "size": "100 ml",
@@ -120602,7 +121032,7 @@
   "name": "Crave",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2009,
   "concentration": "",
   "gender": "Men",
   "size": "100 ml",
@@ -120669,7 +121099,7 @@
   "name": "Extrait Velvet",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "EDP",
   "gender": "",
   "size": "",
@@ -120779,7 +121209,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Intense",
+  "name": "Billionaires Club Intense",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -120807,7 +121237,10 @@
    "url": "https://bujairami.com.au/products/iris-intense-inspired-by-dior-homme-intense"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Intense"
+  ]
  },
  {
   "name": "Shu Helou",
@@ -120933,7 +121366,7 @@
   "name": "Casanova",
   "brand": "Bujairami",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -120981,13 +121414,23 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "flat": [
+   "Agarwood (Oud)",
+   "Brazilian Rosewood",
+   "Cardamom",
+   "Sandalwood",
+   "Vanilla",
+   "Vetiver",
+   "Tonka Bean",
+   "Amber"
+  ]
  },
  {
   "name": "Tobacco Vanille",
@@ -121023,7 +121466,7 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Neroli",
+  "name": "Magic Neroli",
   "brand": "Bujairami",
   "role": "alternative",
   "year": 0,
@@ -121038,7 +121481,10 @@
   "top": [],
   "heart": [],
   "base": [],
-  "notesNote": ""
+  "notesNote": "",
+  "aliases": [
+   "Neroli"
+  ]
  },
  {
   "name": "Royal Oud",
@@ -121424,14 +121870,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Coriander",
+   "Basil"
+  ],
+  "heart": [
+   "Ginger",
+   "Cardamom",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Amber",
+   "Tobacco",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -126408,7 +126866,7 @@
   "name": "Ser Al Khulood",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -126445,7 +126903,7 @@
   "name": "Washwashah",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2012,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
@@ -126746,26 +127204,38 @@
   "name": "Gentille",
   "brand": "Reyane Tradition",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pepper"
+  ],
+  "heart": [
+   "Lavender",
+   "Soil Tincture",
+   "Watery Notes",
+   "Metallic Notes",
+   "Coal"
+  ],
+  "base": [
+   "Patchouli",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours"
  },
  {
-  "name": "Pour Femme",
+  "name": "Daarej Pour Femme",
   "brand": "Rasasi",
   "role": "alternative",
   "year": 0,
@@ -126794,7 +127264,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Pour Femme"
+  ]
  },
  {
   "name": "Red Temptation Elixir",
@@ -126838,14 +127311,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Calabrian Bergamot",
+   "Litchi",
+   "Pear"
+  ],
+  "heart": [
+   "Bulgarian Rose",
+   "Grasse Rose",
+   "Violet",
+   "Sweet Pea"
+  ],
+  "base": [
+   "Musk",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -126855,7 +127340,7 @@
   "name": "Citrus Rose",
   "brand": "Montagne Parfums",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -127037,32 +127522,10 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Woody Green Tea",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Secret Duchess",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "Extrait",
   "gender": "",
   "size": "50 ml",
@@ -127138,7 +127601,7 @@
   ]
  },
  {
-  "name": "Vanilla",
+  "name": "Eshal Vanilla",
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 0,
@@ -127157,10 +127620,13 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Vanilla"
+  ]
  },
  {
-  "name": "Cherry",
+  "name": "Emir Cherry Cola",
   "brand": "Paris Corner",
   "role": "alternative",
   "year": 0,
@@ -127179,7 +127645,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Cherry"
+  ]
  },
  {
   "name": "Sinful",
@@ -127311,7 +127780,7 @@
   "name": "Soft",
   "brand": "Al Rehab",
   "role": "alternative",
-  "year": 0,
+  "year": 2004,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "34 ml",
@@ -127679,10 +128148,10 @@
   "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
-  "name": "Rose",
+  "name": "T'Rose",
   "brand": "Just Jack",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -127710,25 +128179,39 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "aliases": [
+   "Rose"
+  ]
  },
  {
   "name": "Vanilla",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Jasmine",
+   "Vanilla Orchid"
+  ],
+  "heart": [
+   "Brown Sugar",
+   "Tonka Bean"
+  ],
+  "base": [
+   "Amber",
+   "Amberwood",
+   "Musk",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -128117,7 +128600,7 @@
  },
  {
   "name": "Dirty Rose",
-  "brand": "Alexandria",
+  "brand": "Heretic Parfum",
   "role": "alternative",
   "year": 0,
   "concentration": "",
@@ -128135,7 +128618,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Alexandria Dirty Rose"
+  ]
  },
  {
   "name": "Philosykos",
@@ -128642,7 +129128,7 @@
   "name": "Tag Her Prestige",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2014,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -128671,7 +129157,7 @@
   "name": "Hawaii",
   "brand": "Milton Lloyd",
   "role": "alternative",
-  "year": 0,
+  "year": 1975,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -129088,14 +129574,28 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Magnolia",
+   "Bergamot",
+   "Carrot Seeds"
+  ],
+  "heart": [
+   "Frangipani",
+   "Tuberose",
+   "Ylang-Ylang",
+   "Iris",
+   "Spices"
+  ],
+  "base": [
+   "Beeswax",
+   "Vanilla",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -129317,14 +129817,33 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Raspberry",
+   "Blackberry",
+   "Sour Cherry",
+   "Blackcurrant",
+   "Mandarin Orange",
+   "Lemon"
+  ],
+  "heart": [
+   "Violet",
+   "Jasmine"
+  ],
+  "base": [
+   "Musk",
+   "Vanilla",
+   "Cashmeran",
+   "Woody Notes",
+   "Amber",
+   "Oakmoss",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -129365,7 +129884,7 @@
   "name": "Nebulas",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -129752,7 +130271,7 @@
   "name": "32",
   "brand": "Miim Miic",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -130254,7 +130773,11 @@
    "url": "https://dossier.co/products/fruity-honey"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Fruity Honeydew",
+   "Dossier Fruity Honeydew"
+  ]
  },
  {
   "name": "Peony & Blush Suede",
@@ -130447,14 +130970,22 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lemon"
+  ],
+  "heart": [
+   "Turkish Rose"
+  ],
+  "base": [
+   "Vanilla",
+   "White Musk",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
@@ -131220,26 +131751,37 @@
   "name": "Royal Night",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Basil"
+  ],
+  "heart": [
+   "Nutmeg",
+   "Pear Wood"
+  ],
+  "base": [
+   "Amber",
+   "Sandalwood",
+   "Cedar",
+   "Labdanum"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours"
  },
  {
-  "name": "Titan",
+  "name": "Titan Series Bourbon",
   "brand": "Lucianno",
   "role": "alternative",
   "year": 0,
@@ -131258,7 +131800,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Titan"
+  ]
  },
  {
   "name": "Midori",
@@ -131637,7 +132182,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Fabled",
+  "name": "Fanta Fab",
   "brand": "Just Jack",
   "role": "alternative",
   "year": 0,
@@ -131645,18 +132190,34 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bitter Almond",
+   "Leather"
+  ],
+  "heart": [
+   "Clary Sage",
+   "Lavender",
+   "Tonka Bean"
+  ],
+  "base": [
+   "Amber",
+   "Cashmeran",
+   "Orris Root",
+   "Vanilla",
+   "White Woods"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Fabled"
+  ]
  },
  {
   "name": "Spectre Wraith",
@@ -131887,7 +132448,7 @@
   "name": "Red Line",
   "brand": "La Rive",
   "role": "alternative",
-  "year": 0,
+  "year": 2004,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -131951,14 +132512,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Spices",
+   "Rum",
+   "Tobacco"
+  ],
+  "heart": [
+   "Leather",
+   "Iris",
+   "Tuberose"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Guaiac Wood",
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -132029,19 +132602,29 @@
   "name": "Bleu Noir",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Nutmeg"
+  ],
+  "heart": [
+   "Musk"
+  ],
+  "base": [
+   "Vetiver",
+   "Cedar",
+   "Ebony Wood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -132132,14 +132715,30 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Calabrian Bergamot",
+   "Citruses",
+   "Lemon",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Grass",
+   "Hedione",
+   "Nutmeg",
+   "Cardamom"
+  ],
+  "base": [
+   "Leather",
+   "Cedar",
+   "Peru Balsam",
+   "Patchouli",
+   "Iso E Super"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
@@ -132223,19 +132822,31 @@
   "name": "Royal Oud",
   "brand": "Alexandria",
   "role": "alternative",
-  "year": 0,
+  "year": 2018,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Bergamot",
+   "Lemon"
+  ],
+  "heart": [
+   "Cedar",
+   "Galbanum",
+   "Angelica"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Musk",
+   "Sandalwood"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -132391,7 +133002,7 @@
   "name": "Game Time",
   "brand": "Alexandria",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "Extrait",
   "gender": "",
   "size": "10 / 30 / 55 / 60 / 100 ml",
@@ -132509,7 +133120,7 @@
   "longevity": "6–8 hours"
  },
  {
-  "name": "Celestial",
+  "name": "Celestial Cologne",
   "brand": "The Dua Brand",
   "role": "alternative",
   "year": 0,
@@ -132528,7 +133139,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Celestial"
+  ]
  },
  {
   "name": "Rehab",
@@ -132579,7 +133193,7 @@
   "name": "Musk Mood",
   "brand": "Lattafa",
   "role": "alternative",
-  "year": 0,
+  "year": 2023,
   "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
@@ -132701,14 +133315,26 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Saffron",
+   "Juniper Berry",
+   "Honey Pomelo"
+  ],
+  "heart": [
+   "Leather",
+   "Black Violet",
+   "Rose"
+  ],
+  "base": [
+   "Raspberry",
+   "Blond Woods",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -133215,10 +133841,10 @@
   "projection": "Light (45 min–1 hr)"
  },
  {
-  "name": "Citrus Green Tea",
+  "name": "Citrus Green Apple",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2001,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133245,7 +133871,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Citrus Green Tea"
+  ]
  },
  {
   "name": "Ambery Cedarwood",
@@ -133486,9 +134115,9 @@
   "name": "Floral Peony",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2008,
   "concentration": "",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
   "top": [
@@ -133514,7 +134143,11 @@
    "url": "https://dossier.co/products/floral-peony"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Powdery Peony",
+   "Dossier Powdery Peony"
+  ]
  },
  {
   "name": "Gourmand Orange Blossom",
@@ -133622,7 +134255,7 @@
   "name": "Citrus Peony",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2014,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133752,7 +134385,7 @@
   "name": "Woody Hyacinth",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2003,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133786,7 +134419,7 @@
   "name": "Fruity Oakmoss",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133821,7 +134454,7 @@
   "name": "Green Fig",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133888,7 +134521,7 @@
   "name": "Gourmand Patchouli",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 1992,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -133922,7 +134555,7 @@
   "name": "Ambery Tuberose",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2005,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -134166,7 +134799,7 @@
   "name": "Aquatic Peony",
   "brand": "Dossier",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -134197,7 +134830,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Ambery Ylang-Ylang",
+  "name": "Floral Ylang Ylang",
   "brand": "Dossier",
   "role": "alternative",
   "year": 0,
@@ -134216,7 +134849,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Ambery Ylang-Ylang"
+  ]
  },
  {
   "name": "Powdery Coconut",
@@ -134288,37 +134924,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours"
- },
- {
-  "name": "Fruity Honeydew",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Blackcurrant",
-   "Green Leaves"
-  ],
-  "heart": [
-   "Honey",
-   "Nectarine"
-  ],
-  "base": [
-   "Peach",
-   "Vetiver"
-  ],
-  "accords": [],
-  "season": [],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
  },
  {
   "name": "Sweet on the Outside",
@@ -134653,7 +135258,11 @@
    "Milk"
   ],
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "aliases": [
+   "Petal Please",
+   "Fine'ry Petal Please"
+  ]
  },
  {
   "name": "No Prince Required",
@@ -134770,7 +135379,7 @@
   "name": "Madame",
   "brand": "Fine'ry",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -134780,15 +135389,22 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours",
   "aliases": [
    "Madame Chérie"
+  ],
+  "flat": [
+   "Velvet",
+   "Custard",
+   "Cassis",
+   "Orris",
+   "Patchouli"
   ]
  },
  {
@@ -134874,28 +135490,6 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Aquatica",
-  "brand": "Fine'ry",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Mystic Fig'ures",
   "brand": "Fine'ry",
   "role": "alternative",
@@ -134923,32 +135517,10 @@
   "longevity": "4–6 hours"
  },
  {
-  "name": "Petal Please",
-  "brand": "Fine'ry",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": "Published notes have not been added yet.",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
- },
- {
   "name": "Crystal Intense",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "30 / 60 / 100 ml",
@@ -135091,7 +135663,7 @@
   "name": "Just Porto",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "30 / 60 ml",
@@ -135577,7 +136149,7 @@
   "name": "Strawberry Milkshake",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "Parfum",
   "gender": "",
   "size": "30 / 60 ml",
@@ -135684,7 +136256,7 @@
   "name": "Bleau",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "Parfum",
   "gender": "",
   "size": "60 ml",
@@ -135933,7 +136505,7 @@
   "name": "Splash",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2001,
   "concentration": "",
   "gender": "",
   "size": "60 / 100 ml",
@@ -136355,7 +136927,7 @@
   "name": "Señorita",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "Extrait",
   "gender": "",
   "size": "30 / 60 ml",
@@ -137522,7 +138094,7 @@
   "name": "Miami Nights",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "30 / 60 ml",
@@ -138369,7 +138941,7 @@
   "name": "Noir Varnish",
   "brand": "ALT Fragrances",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "Extrait",
   "gender": "Unisex",
   "size": "30 / 60 ml",
@@ -139377,7 +139949,7 @@
   "name": "Cloud Nine",
   "brand": "ALT Fragrances",
   "role": "original",
-  "year": 0,
+  "year": 2018,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -139387,13 +139959,27 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Designer alternative pairing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "flat": [
+   "Lemon",
+   "Bergamot",
+   "Pineapple",
+   "Red Fruits",
+   "Rose",
+   "Gardenia",
+   "Cardamom",
+   "Chocolate",
+   "Sandalwood",
+   "Vanilla",
+   "Musk",
+   "Amber"
+  ]
  },
  {
   "name": "Office for Men",
@@ -141134,7 +141720,7 @@
   "name": "Enchantment Intense",
   "brand": "Pendora Scents",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -141236,7 +141822,7 @@
  },
  {
   "name": "Marjaan",
-  "brand": "Ahmed Al Maghribi",
+  "brand": "Al Wataniah",
   "role": "alternative",
   "year": 0,
   "concentration": "",
@@ -141254,7 +141840,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Ahmed Al Maghribi Marjaan"
+  ]
  },
  {
   "name": "Rose Noir",
@@ -141927,26 +142516,41 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Bomb",
+  "name": "Bombay Oud",
   "brand": "Ahmed Al Maghribi",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Sicilian Orange",
+   "Rose"
+  ],
+  "heart": [
+   "Sandalwood",
+   "Pear",
+   "Leather"
+  ],
+  "base": [
+   "Musk",
+   "Amber",
+   "Benzoin",
+   "Oud Accords"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Bomb"
+  ]
  },
  {
   "name": "Oud Lavender",
@@ -143009,7 +143613,7 @@
   "name": "Shaghaf Men",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2005,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -143206,7 +143810,7 @@
   "name": "Amaali",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "Women",
   "size": "",
@@ -143254,7 +143858,7 @@
   "name": "Valencia",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -143297,7 +143901,7 @@
   "name": "Florence",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2016,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -143576,7 +144180,7 @@
   "name": "Raaqi",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -143698,7 +144302,7 @@
   "name": "Yulali",
   "brand": "Swiss Arabian",
   "role": "alternative",
-  "year": 0,
+  "year": 2021,
   "concentration": "",
   "gender": "Unisex",
   "size": "",
@@ -144315,7 +144919,7 @@
   "name": "Sheikh",
   "brand": "Al Haramain",
   "role": "alternative",
-  "year": 0,
+  "year": 1982,
   "concentration": "EDP",
   "gender": "Men",
   "size": "83 ml",
@@ -144349,7 +144953,7 @@
   "name": "Night Dreams",
   "brand": "Al Haramain",
   "role": "alternative",
-  "year": 0,
+  "year": 2010,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -146472,7 +147076,7 @@
   "name": "Special Oud",
   "brand": "Al Wataniah",
   "role": "alternative",
-  "year": 0,
+  "year": 2014,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -146558,7 +147162,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "Andalus",
+  "name": "Al Andalus Granada",
   "brand": "Al Wataniah",
   "role": "alternative",
   "year": 0,
@@ -146577,7 +147181,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Andalus"
+  ]
  },
  {
   "name": "Hayat",
@@ -146984,7 +147591,7 @@
   "name": "Eclat",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2002,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -147549,14 +148156,20 @@
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Blackcurrant"
+  ],
+  "heart": [
+   "Jasmine Absolute"
+  ],
+  "base": [
+   "Bourbon Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Published notes have not been added yet.",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
@@ -147643,7 +148256,7 @@
   "name": "Madinah",
   "brand": "Al Haramain",
   "role": "alternative",
-  "year": 0,
+  "year": 2015,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -148215,7 +148828,7 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "La Fede Celeste",
+  "name": "La Fede Celeste Toffee",
   "brand": "Khadlaj",
   "role": "alternative",
   "year": 2025,
@@ -148234,13 +148847,16 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "La Fede Celeste"
+  ]
  },
  {
   "name": "Blu",
   "brand": "Khadlaj",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -148299,10 +148915,10 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Valor",
+  "name": "Valor Chivalry",
   "brand": "Khadlaj",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -148318,7 +148934,10 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Valor"
+  ]
  },
  {
   "name": "Fashionably London",
@@ -149621,7 +150240,7 @@
   "name": "Magnificent Pour Homme",
   "brand": "Armaf",
   "role": "alternative",
-  "year": 0,
+  "year": 2017,
   "concentration": "EDP",
   "gender": "Men",
   "size": "",
@@ -150758,7 +151377,7 @@
   "name": "Mousuf",
   "brand": "Ard Al Zaafaran",
   "role": "alternative",
-  "year": 0,
+  "year": 2008,
   "concentration": "EDP",
   "gender": "Unisex",
   "size": "100 ml",
@@ -151022,7 +151641,7 @@
   "name": "Rose Paris",
   "brand": "Ard Al Zaafaran",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -151206,7 +151825,7 @@
   "name": "I Am The Queen",
   "brand": "Ard Al Zaafaran",
   "role": "alternative",
-  "year": 0,
+  "year": 2019,
   "concentration": "",
   "gender": "",
   "size": "",
@@ -154152,7 +154771,7 @@
   "name": "Lush Loyal",
   "brand": "Aroma Concepts",
   "role": "alternative",
-  "year": 0,
+  "year": 2026,
   "concentration": "EDP",
   "gender": "",
   "size": "100 ml",
@@ -154696,7 +155315,7 @@
  },
  {
   "name": "Fierce",
-  "brand": "Dumont",
+  "brand": "Dumax",
   "role": "alternative",
   "year": 0,
   "concentration": "EDP",
@@ -154727,7 +155346,10 @@
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase",
    "url": ""
-  }
+  },
+  "aliases": [
+   "Dumont Fierce"
+  ]
  },
  {
   "name": "Taj 2",
@@ -155276,12 +155898,25 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cherry Accord",
+   "Coffee"
+  ],
+  "heart": [
+   "Jasmine"
+  ],
+  "base": [
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Mon Parisis",
@@ -155292,12 +155927,35 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Strawberry",
+   "Raspberry",
+   "Orange",
+   "Pear",
+   "Tangerine",
+   "Bergamot"
+  ],
+  "heart": [
+   "Jasmine",
+   "Jasmine Sambac",
+   "Orange Blossom",
+   "Datura"
+  ],
+  "base": [
+   "Patchouli Leaf",
+   "Vanilla",
+   "Cedar",
+   "Moss"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Enigmox Intense",
@@ -155308,12 +155966,32 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Neroli",
+   "Pear",
+   "Bergamot"
+  ],
+  "heart": [
+   "Jasmine",
+   "Neroli Essence",
+   "Moss"
+  ],
+  "base": [
+   "Bourbon Vanilla",
+   "Vanilla",
+   "Amber",
+   "Ambrofix",
+   "Serenolide"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Pure Chemistry",
@@ -155339,7 +156017,9 @@
   "source": {
    "name": "Bujairami official store",
    "url": "https://bujairami.com.au/products/pure-chemistry-inspired-by-prada-paradoxe-sweet-chemistry"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Infusion de Rhubarbe",
@@ -155375,7 +156055,7 @@
   "name": "Neon Stem",
   "brand": "Oakcha",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "Extrait",
   "gender": "Women",
   "size": "50 ml",
@@ -155401,23 +156081,43 @@
   "factsSource": {
    "name": "Oakcha official store",
    "url": "https://oakcha.com/products/neon-stem"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Voce Viva",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Bergamot",
+   "Ginger"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Gardenia"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean",
+   "Sandalwood",
+   "Oakmoss"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Ana Abiyedh Coral",
@@ -155485,28 +156185,61 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bourbon Vanilla",
+   "Amber"
+  ],
+  "heart": [
+   "Jasmine"
+  ],
+  "base": [
+   "Benzoin"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Mia Dolcezza Verde",
   "brand": "Fragrance World",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Blackcurrant",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Jasmine",
+   "Tuberose",
+   "Orange Blossom",
+   "Ylang Ylang"
+  ],
+  "base": [
+   "Cashmere Wood",
+   "Vanilla",
+   "Guaiac Wood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Donna Born in Roma Purple Melancholia",
@@ -155566,26 +156299,12 @@
   "source": {
    "name": "The Dua Brand official store",
    "url": "https://theduabrand.com/products/heart-of-rome-purple-melancholia"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
-  "name": "Powdery Peony",
-  "brand": "Dossier",
-  "role": "alternative",
-  "year": 0,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": [],
-  "notesNote": ""
- },
- {
-  "name": "Blush",
+  "name": "Blush Creme",
   "brand": "Oakcha",
   "role": "alternative",
   "year": 0,
@@ -155598,7 +156317,12 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "",
+  "aliases": [
+   "Blush"
+  ],
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Blush Elixir of Good Girl",
@@ -155614,7 +156338,21 @@
   "base": [],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "flat": [
+   "Bergamot",
+   "Bitter Almond",
+   "Rose",
+   "Ylang-Ylang",
+   "Vanilla",
+   "Patchouli"
+  ],
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Goddess Intense",
@@ -155649,7 +156387,7 @@
   "name": "Intense Goddess Within Her",
   "brand": "The Dua Brand",
   "role": "alternative",
-  "year": 0,
+  "year": 2025,
   "concentration": "Extrait",
   "gender": "Women",
   "size": "",
@@ -155677,7 +156415,9 @@
   "source": {
    "name": "The Dua Brand official store (Intense Goddess Within Her)",
    "url": "https://theduabrand.com/products/intense-goddess-within-her"
-  }
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Coco Mademoiselle Crush Absolu",
@@ -155719,28 +156459,61 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Lychee",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine"
+  ],
+  "base": [
+   "Amber",
+   "Patchouli",
+   "Vanilla",
+   "Woody Notes",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Bondage",
   "brand": "Milton Lloyd",
   "role": "alternative",
-  "year": 0,
+  "year": 1993,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Orange Blossom"
+  ],
+  "heart": [
+   "Jasmine",
+   "Ginger"
+  ],
+  "base": [
+   "Amber",
+   "Vanilla",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Floral Aldehydes",
@@ -155751,15 +156524,33 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Aldehydes",
+   "Orange Blossom",
+   "Bergamot"
+  ],
+  "heart": [
+   "Ylang-Ylang",
+   "Jasmine",
+   "May Rose"
+  ],
+  "base": [
+   "Vetiver",
+   "Sandalwood",
+   "Orris"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "",
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
   "aliases": [
    "Aldehydic Floral"
-  ]
+  ],
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Gorgeous Jasmine",
@@ -155770,18 +156561,37 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Italian Mandarin",
+   "Bergamot",
+   "Black Pepper"
+  ],
+  "heart": [
+   "Jasmine",
+   "Jasmine Sambac",
+   "Magnolia",
+   "Damask Rose"
+  ],
+  "base": [
+   "Benzoin",
+   "Australian Sandalwood",
+   "Patchouli"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "La Voie",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2022,
   "concentration": "",
   "gender": "Women",
   "size": "",
@@ -155804,23 +156614,44 @@
   "source": {
    "name": "FragranceX",
    "url": "https://www.fragrancex.com/products/maison-alhambra/maison-alhambra-la-voie-perfume"
-  }
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "La Vita Bella",
   "brand": "Maison Alhambra",
   "role": "alternative",
-  "year": 0,
+  "year": 2024,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pear",
+   "Bitter Orange",
+   "Blackcurrant",
+   "Raspberry"
+  ],
+  "heart": [
+   "Jasmine Sambac",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Cedar",
+   "Tonka Bean",
+   "Patchouli",
+   "Praline"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Power of You",
@@ -155863,12 +156694,32 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Passionfruit",
+   "Grapefruit",
+   "Lemon",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "White Flowers",
+   "Benzoin"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk",
+   "Sandalwood",
+   "Ambroxan",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Floral Musk",
@@ -155879,12 +156730,29 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pear",
+   "Lychee"
+  ],
+  "heart": [
+   "Jasmine",
+   "Rose"
+  ],
+  "base": [
+   "Musk",
+   "Patchouli",
+   "Vanilla"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "La Belle",
@@ -155895,12 +156763,29 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Pear"
+  ],
+  "heart": [
+   "Floral Notes",
+   "Leather"
+  ],
+  "base": [
+   "Amber",
+   "Musk",
+   "Vanilla",
+   "Vetiver"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "10–12 hours"
  },
  {
   "name": "Nil",
@@ -155911,43 +156796,97 @@
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Grapefruit",
+   "Green Mango",
+   "Tomato",
+   "Carrot"
+  ],
+  "heart": [
+   "Lotus",
+   "Bulrush",
+   "Orange",
+   "Hyacinth",
+   "Peony"
+  ],
+  "base": [
+   "Musk",
+   "Iris",
+   "Incense",
+   "Labdanum",
+   "Cinnamon"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "Highness III",
   "brand": "Afnan",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cypress",
+   "Bergamot",
+   "Lavender"
+  ],
+  "heart": [
+   "Black Pepper",
+   "Cedar",
+   "Galbanum",
+   "Petitgrain"
+  ],
+  "base": [
+   "Agarwood (Oud)",
+   "Oakmoss",
+   "Leather"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Strong (2.5–3 hrs)",
+  "longevity": "12+ hours"
  },
  {
   "name": "Black Pepper & Cedarwood",
   "brand": "Zara",
   "role": "alternative",
-  "year": 0,
+  "year": 2020,
   "concentration": "",
   "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Black Pepper"
+  ],
+  "heart": [
+   "Rose"
+  ],
+  "base": [
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": ""
+  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "6–8 hours"
  }
 ]
