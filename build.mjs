@@ -168,7 +168,7 @@ function page({ title, desc, url, body, type = 'website', datePublished, wide = 
   const graph = [];
   if (faq && faq.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
   if (type === 'article') {
-    graph.push({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: `${cfg.domain}/og-card.png`, datePublished, dateModified: datePublished, mainEntityOfPage: full, author: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain }, publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain } });
+    graph.push({ '@context': 'https://schema.org', '@type': 'Article', headline: title, description: desc, image: `${cfg.domain}/og-card.jpg`, datePublished, dateModified: datePublished, mainEntityOfPage: full, author: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain }, publisher: { '@type': 'Organization', name: cfg.siteName, url: cfg.domain } });
     const faqs = [...String(body).matchAll(/<details><summary>([\s\S]*?)<\/summary><p>([\s\S]*?)<\/p><\/details>/g)].map((m) => ({ '@type': 'Question', name: m[1].replace(/<[^>]+>/g, ''), acceptedAnswer: { '@type': 'Answer', text: m[2].replace(/<[^>]+>/g, '') } }));
     if (faqs.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs });
   }
@@ -178,7 +178,7 @@ function page({ title, desc, url, body, type = 'website', datePublished, wide = 
   if (crumbs) graph.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map(([n, u], k) => ({ '@type': 'ListItem', position: k + 1, name: n, item: cfg.domain + u })) });
   if (product) graph.push({ '@context': 'https://schema.org', '@type': 'Product', ...product, url: full });
   const ld = graph.map((g) => `<script type="application/ld+json">${JSON.stringify(g)}</script>`).join('\n');
-  const og = image ? cfg.domain + image : cfg.domain + '/og-card.png';
+  const og = image ? cfg.domain + image : cfg.domain + '/og-card.jpg';
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -1266,6 +1266,6 @@ fs.writeFileSync(path.join(root, 'tools', 'og-cards.json'), JSON.stringify(OG_SP
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${cfg.domain}${u}</loc><lastmod>${published}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n# Filtered and pre-filled tool views are the same page as /database/ and /compare/\nDisallow: /database/?\nDisallow: /compare/?\nSitemap: ${cfg.domain}/sitemap.xml\n`);
 const longCache = ['/style.css', '/compare.js', '/dupes.js', '/data.js', '/fonts/*'].map((u) => `${u}\n  Cache-Control: public, max-age=31536000, immutable\n`).join('');
-const imgCache = ['/img/*', '/og/*', '/og-card.png', '/favicon.svg', '/apple-touch-icon.png'].map((u) => `${u}\n  Cache-Control: public, max-age=604800\n`).join('');
+const imgCache = ['/img/*', '/og/*', '/og-card.jpg', '/favicon.svg', '/apple-touch-icon.png'].map((u) => `${u}\n  Cache-Control: public, max-age=604800\n`).join('');
 fs.writeFileSync(path.join(out, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n  X-Frame-Options: DENY\n${longCache}${imgCache}`);
 console.log(`Built ${urls.length} pages into ${out} (affiliate tag: ${cfg.amazonTag})`);
