@@ -24132,5 +24132,14 @@
    "name": "Pairing supplied to DupesBase by the site owner (not our testing)",
    "url": ""
   }
+ },
+ {
+  "original": "Parfums de Marly Althaïr Exclusif",
+  "clone": "Phase Fragrances Valthair Exclusive",
+  "pct": null,
+  "source": {
+   "name": "Inspired-by pairing stated by Phase Fragrances (not our testing)",
+   "url": "https://phasefragrances.com/blogs/fragrance-guides/inspired-by-althair-exclusif-valthair-notes"
+  }
  }
 ]
