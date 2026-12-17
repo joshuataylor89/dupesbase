@@ -21208,7 +21208,10 @@
    "Floral",
    "Fruity"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Spring"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Marc-Antoine Barrois Ganymede",
@@ -21219,7 +21222,12 @@
    "url": "https://www.justmylook.com/products/marc-antoine-barrois-ganymede-eau-de-parfum-100ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Quentin Bisch",
+  "seasonSource": {
+   "name": "Fragrantica community season votes (page supplied by the site owner)",
+   "url": "https://www.fragrantica.com/perfume/Marc-Antoine-Barrois/Ganymede-55399.html"
+  }
  },
  {
   "name": "Royale Flair",
@@ -31590,9 +31598,9 @@
   "brand": "Maison Margiela",
   "role": "original",
   "year": 2013,
-  "concentration": "",
+  "concentration": "EDT",
   "gender": "Men",
-  "size": "",
+  "size": "100 ml",
   "tier": "Not rated",
   "top": [
    "Pink Pepper",
@@ -31621,14 +31629,27 @@
    "Powdery",
    "Warm Spicy"
   ],
-  "season": [],
+  "season": [
+   "Fall",
+   "Winter"
+  ],
   "notesNote": "Notes as listed by Fragrantica.",
   "source": {
    "name": "Fragrantica: Maison Martin Margiela Jazz Club",
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "seasonSource": "FragranceX",
+  "accordsSource": "FragranceX",
+  "factsSource": {
+   "name": "FragranceX",
+   "url": ""
+  },
+  "aliases": [
+   "Replica Jazz Club",
+   "Maison Margiela Replica Jazz Club"
+  ]
  },
  {
   "name": "Ramad",
@@ -111934,51 +111955,6 @@
   "longevity": "12+ hours"
  },
  {
-  "name": "Replica Jazz Club",
-  "brand": "Maison Margiela",
-  "role": "original",
-  "year": 2013,
-  "concentration": "EDT",
-  "gender": "Men",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Pink Pepper Essence",
-   "Primofiore Lemon Oil",
-   "Neroli Oil"
-  ],
-  "heart": [
-   "Rum Absolute: Clary Sage Oil",
-   "Java Vetiver Oil"
-  ],
-  "base": [
-   "Styrax Resin",
-   "Tobacco Leaf Absolute",
-   "Vanilla Bean CO2"
-  ],
-  "accords": [
-   "Amber",
-   "Woody"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by JustMyLook.",
-  "source": {
-   "name": "JustMyLook",
-   "url": "https://www.justmylook.com/products/maison-margiela-replica-jazz-club-eau-de-toilette-100ml"
-  },
-  "longevity": "6–8 hours",
-  "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX",
-  "factsSource": {
-   "name": "FragranceX",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
- },
- {
   "name": "Scorpio",
   "brand": "French Avenue",
   "role": "alternative",
@@ -156899,5 +156875,56 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours"
+ },
+ {
+  "name": "NEO-BARBERSHOP",
+  "brand": "Scents of Pluto",
+  "role": "alternative",
+  "year": 2025,
+  "concentration": "EDP",
+  "gender": "Unisex",
+  "size": "50 ml",
+  "tier": "Not rated",
+  "top": [
+   "Mandarin",
+   "Saffron"
+  ],
+  "heart": [
+   "Violet",
+   "Suede",
+   "Barbershop accord"
+  ],
+  "base": [
+   "Osmanthus",
+   "Akigalawood"
+  ],
+  "accords": [
+   "Aromatic",
+   "Suede"
+  ],
+  "accordsSource": {
+   "name": "Scents of Pluto official store (NEO-BARBERSHOP)",
+   "url": "https://scentsofplto.com/product/scents-of-plto-fragrance-di-bawah-pohon-edp-50-ml/"
+  },
+  "season": [],
+  "source": {
+   "name": "Scents of Pluto official store (NEO-BARBERSHOP)",
+   "url": "https://scentsofplto.com/product/scents-of-plto-fragrance-di-bawah-pohon-edp-50-ml/"
+  },
+  "notesNote": "Notes as listed on the Scents of Pluto official store.",
+  "factsSource": {
+   "name": "Scents of Pluto official store (NEO-BARBERSHOP)",
+   "url": "https://scentsofplto.com/product/scents-of-plto-fragrance-di-bawah-pohon-edp-50-ml/"
+  },
+  "longevity": "5–8 hours",
+  "perfSource": {
+   "name": "Scents of Pluto official store (NEO-BARBERSHOP)",
+   "url": "https://scentsofplto.com/product/scents-of-plto-fragrance-di-bawah-pohon-edp-50-ml/"
+  },
+  "aliases": [
+   "Di Bawah Pohon",
+   "Scents of Pluto x Di Bawah Pohon"
+  ],
+  "about": "A collaboration between Indonesian house Scents of Pluto and the Di Bawah Pohon barbershop, sold as Di Bawah Pohon before being renamed NEO-BARBERSHOP."
  }
 ]
