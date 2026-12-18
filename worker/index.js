@@ -103,6 +103,11 @@ function page(r, days, c, ev) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    // One canonical address: https://dupesbase.com (no www, no http)
+    if (/(^|\.)dupesbase\.com$/.test(url.hostname) && (url.hostname !== 'dupesbase.com' || url.protocol === 'http:')) {
+      url.hostname = 'dupesbase.com'; url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
     if (url.pathname === '/api/search' && req.method === 'POST') {
       const origin = req.headers.get('origin') || '';
       if (origin && origin !== url.origin && !/^https:\/\/(www\.)?dupesbase\.com$/.test(origin)) return new Response(null, { status: 204 });
