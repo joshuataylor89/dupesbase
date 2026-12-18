@@ -1,29 +1,29 @@
-# Daily Perfumania price sync from the CJ Product Search API.
+# Daily store price sync (Perfumania, eCosmetics) from the CJ Product Search API.
 # Needs repository secret CJ_API_TOKEN (CJ personal access token from developers.cj.com).
-name: perfumania-sync
+name: cj-price-sync
 on:
   schedule:
     - cron: '23 9 * * *'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: perfumania-sync
+concurrency: cj-price-sync
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     env:
       CJ_API_TOKEN: ${{ secrets.CJ_API_TOKEN }}
     steps:
       - uses: actions/checkout@v5
       - name: Sync prices
-        run: python3 tools/perfumania.py
+        run: python3 tools/cj_prices.py
       - name: Commit
         run: |
           git config user.name "dupesbase-bot"
           git config user.email "bot@dupesbase.com"
-          git add data/perfumania.json
+          git add data/perfumania.json data/ecosmetics.json
           git diff --cached --quiet && exit 0
-          git commit -m "Perfumania price sync"
+          git commit -m "Store price sync (Perfumania, eCosmetics)"
           git pull --rebase
           git push

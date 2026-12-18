@@ -517,3 +517,5 @@ a.pill-link:hover{background:var(--accent);color:#2E151B}
 .buy a[href*="perfumania.com"]{background:#111827;border-color:#111827;color:#fff}
 .buy a[href*="perfumania.com"]:hover{background:#000;border-color:#000;color:#fff}
 .pm-size{opacity:.75;font-weight:500;margin-left:2px}
+.buy a[href*="ecosmetics.com"]{background:#9d174d;border-color:#9d174d;color:#fff}
+.buy a[href*="ecosmetics.com"]:hover{background:#831843;border-color:#831843;color:#fff}
