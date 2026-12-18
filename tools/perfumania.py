@@ -82,10 +82,15 @@ def main():
         mm = re.match(r'(.+?)-by-(.+?)-for-(men|women|unisex)-(.+)$', s)
         if not mm: continue
         name, brand, rest = mm.group(1), mm.group(2), mm.group(4)
+        title = p.get('title') or ''
+        if '(' in title: continue  # editions / variants like "(Gold Edition)"
+        core = slugify(re.split(r'\s+(perfume|cologne|eau|-)\b', title, flags=re.I)[0])
         conc = next((v for k, v in CONC if k in rest), None)
         for f in idx.get(name, []):
             b = slugify(f['brand'])
             if not (b == brand or brand.endswith('-' + b) or b.endswith('-' + brand) or brand.startswith(b + '-')): continue
+            nm = slugify(f['name'])
+            if core and not (core == nm or core.endswith('-' + nm) or core == nm.replace(b + '-', '')): continue
             cand.setdefault(f['slug'] if 'slug' in f else slugify(f['brand'] + ' ' + f['name']), []).append((f, p, conc))
     out = {}
     today = datetime.date.today().isoformat()
@@ -98,7 +103,7 @@ def main():
         size = oz(f.get('size') or '')
         def score(x):
             o = oz(x[1].get('title') or '') or 0
-            return (0 if size and abs(o - size) < 0.15 else 1, 0 if abs(o - 3.4) < 0.15 else 1, -o)
+            return (0 if size and abs(o - size) < 0.15 else 1, abs(o - 3.4), -o)
         f, p, conc = sorted(lst, key=score)[0]
         price, was = amount(p.get('salePrice')) or amount(p.get('price')), amount(p.get('price'))
         if not price: continue
