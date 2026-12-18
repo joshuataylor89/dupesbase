@@ -17,17 +17,29 @@ def slugify(s):
     s = re.sub(r"['’]", '', s)
     return re.sub(r'[^a-z0-9]+', '-', s).strip('-')
 
-QUERY = '''query($cid: ID!, $pids: [ID!], $limit: Int, $offset: Int) {
-  products(companyId: $cid, partnerIds: $pids, limit: $limit, offset: $offset) {
+QUERY = '''query($cid: ID!, $pids: [ID!], $limit: Int, $offset: Int, $kw: [String!]) {
+  products(companyId: $cid, partnerIds: $pids, limit: $limit, offset: $offset, keywords: $kw) {
     totalCount count
     resultList { title link brand price { amount currency } salePrice { amount currency } }
   }
 }'''
 
-def fetch_all(pid):
+def fetch_all(pid, kw=None):
+    if kw:  # CJ caps paging at 10,000 records per query, so big feeds are read one keyword at a time
+        seen, out = set(), []
+        for k in kw:
+            for p in _fetch(pid, [k]):
+                if p['link'] not in seen:
+                    seen.add(p['link']); out.append(p)
+        return out
+    return _fetch(pid, None)
+
+def _fetch(pid, kw):
     out, offset = [], 0
     while True:
-        body = json.dumps({'query': QUERY, 'variables': {'cid': CID, 'pids': [pid], 'limit': 1000, 'offset': offset}}).encode()
+        v = {'cid': CID, 'pids': [pid], 'limit': 1000, 'offset': offset}
+        if kw: v['kw'] = kw
+        body = json.dumps({'query': QUERY, 'variables': v}).encode()
         req = urllib.request.Request('https://ads.api.cj.com/query', data=body, headers={'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
         try:
             r = json.load(urllib.request.urlopen(req, timeout=180))
@@ -37,8 +49,8 @@ def fetch_all(pid):
             sys.exit('CJ API errors: ' + json.dumps(r['errors'])[:1500])
         p = r['data']['products']
         out += p['resultList']
-        if not p['resultList'] or len(out) >= p['totalCount']:
-            print(f'  fetched {len(out)} / {p["totalCount"]}')
+        if not p['resultList'] or len(out) >= p['totalCount'] or offset + 2 * 1000 > 10000:
+            print(f'  fetched {len(out)} / {p["totalCount"]}' + (f' for {kw}' if kw else ''))
             return out
         offset += len(p['resultList'])
 
@@ -91,16 +103,17 @@ def parse_ecosmetics(p):
     return slugify(name), slugify(brand), None, conc, None
 
 STORES = {
-    'perfumania': ('904674', parse_perfumania),
-    'ecosmetics': ('5384937', parse_ecosmetics),
+    'perfumania': ('904674', parse_perfumania, None),
+    'ecosmetics': ('5384937', parse_ecosmetics, ['Eau De Parfum', 'Eau De Toilette', 'Eau De Cologne', 'Extrait', 'Parfum', 'Cologne']),
 }
 
 def brand_ok(b, brand):
     return b == brand or brand.endswith('-' + b) or b.endswith('-' + brand) or brand.startswith(b + '-') or b.startswith(brand + '-')
 
-def sync(store, pid, parse, F, idx):
+def sync(store, pid, parse, kw, F, idx):
     print(store)
-    products = fetch_all(pid)
+    products = fetch_all(pid, kw)
+    print(f'  {len(products)} products')
     cand = {}
     for p in products:
         r = parse(p)
