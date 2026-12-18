@@ -1,0 +1,47 @@
+name: IndexNow
+# Tells Bing, Yandex, Seznam, Naver and other IndexNow engines about new or changed pages after each deploy.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Submit every URL in the sitemap
+        type: boolean
+        default: true
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Wait for Cloudflare deploy
+        run: sleep 240
+      - name: Submit URLs
+        env:
+          KEY: 23f849f19715c2e2f757dd7d2dc49717
+          ALL: ${{ github.event_name == 'workflow_dispatch' && inputs.all }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, subprocess, urllib.request
+          host = 'dupesbase.com'
+          if os.environ.get('ALL') == 'true':
+              urls = re.findall(r'<loc>([^<]+)</loc>', open('public/sitemap.xml').read())
+          else:
+              files = subprocess.run(['git', 'diff', '--name-only', 'HEAD~1', 'HEAD', '--', 'public'], capture_output=True, text=True).stdout.split()
+              urls = []
+              for f in files:
+                  if f.endswith('index.html') and os.path.exists(f):
+                      p = f[len('public'):-len('index.html')]
+                      urls.append(f'https://{host}{p}')
+          urls = sorted(set(urls))
+          print(len(urls), 'urls')
+          for i in range(0, len(urls), 10000):
+              body = json.dumps({'host': host, 'key': os.environ['KEY'], 'keyLocation': f"https://{host}/{os.environ['KEY']}.txt", 'urlList': urls[i:i+10000]}).encode()
+              req = urllib.request.Request('https://api.indexnow.org/indexnow', data=body, headers={'Content-Type': 'application/json; charset=utf-8'})
+              try:
+                  print(urllib.request.urlopen(req, timeout=60).status)
+              except urllib.error.HTTPError as e:
+                  print('HTTP', e.code, e.read()[:300])
+          PY
