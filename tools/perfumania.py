@@ -8,7 +8,7 @@ Only full-size sprays are matched, by product URL slug "<name>-by-<brand>-for-..
 import json, os, re, sys, unicodedata, urllib.request, datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CID = os.environ.get('CJ_CID', '7818008')
+CID = os.environ.get('CJ_CID', '8124651')
 PERFUMANIA = '904674'
 TOKEN = os.environ.get('CJ_API_TOKEN', '')
 
