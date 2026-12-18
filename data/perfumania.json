@@ -3,33 +3,25 @@
   "checked": "2026-12-18",
   "price": 33.95,
   "size": "2.5 oz",
-  "title": "Aristocrat Perfume - 2.5  oz.",
-  "url": "https://perfumania.com/products/aristocrat-by-ajmal-for-women-eau-de-parfum-spray?variant=34611011649669",
-  "was": 41.0
+  "title": "Aristocrat Cologne - 2.5  oz.",
+  "url": "https://perfumania.com/products/aristocrat-by-ajmal-for-men-eau-de-parfum-spray?variant=34611011584133",
+  "was": 42.0
  },
- "ajmal-evoke-silver-edition": {
+ "ajmal-kuro": {
+  "checked": "2026-12-18",
+  "price": 24.99,
+  "size": "3 oz",
+  "title": "Kuro Cologne - 3  oz.",
+  "url": "https://perfumania.com/products/kuro-by-ajmal-for-men-eau-de-parfum-spray?variant=34611002245253",
+  "was": 80.0
+ },
+ "ajmal-shadow-noir": {
   "checked": "2026-12-18",
   "price": 29.95,
   "size": "2.5 oz",
-  "title": "Evoke Silver Edition Perfume - 2.5  oz.",
-  "url": "https://perfumania.com/products/evoke-silver-edition-by-ajmal-for-women-eau-de-parfum-spray?variant=34611003293829",
+  "title": "Shadow Noir Perfume - 2.5  oz.",
+  "url": "https://perfumania.com/products/shadow-noir-by-ajmal-for-women-eau-de-parfum-spray?variant=34611011420293",
   "was": 36.0
- },
- "ajmal-raindrops": {
-  "checked": "2026-12-18",
-  "price": 16.95,
-  "size": "1.7 oz",
-  "title": "Raindrops Perfume - 1.7  oz.",
-  "url": "https://perfumania.com/products/raindrops-by-ajmal-for-women-eau-de-parfum-spray?variant=34805520367749",
-  "was": 25.0
- },
- "ajmal-wisal": {
-  "checked": "2026-12-18",
-  "price": 26.95,
-  "size": "1.7 oz",
-  "title": "Wisal Perfume - 1.7  oz.",
-  "url": "https://perfumania.com/products/wisal-by-ajmal-for-women-eau-de-parfum-spray?variant=34611011485829",
-  "was": 33.0
  },
  "al-haramain-dazzle": {
   "checked": "2026-12-18",
@@ -49,11 +41,11 @@
  },
  "al-haramain-laventure-blanche": {
   "checked": "2026-12-18",
-  "price": 54.95,
-  "size": "6.76 oz",
-  "title": "Laventure Blanche Cologne - 6.76 oz.",
-  "url": "https://perfumania.com/products/laventure-blanche-by-al-haramain-for-men-eau-de-parfum-spray?variant=34849164984453",
-  "was": 62.0
+  "price": 45.45,
+  "size": "3.4 oz",
+  "title": "Laventure Blanche Cologne - 3.4 oz.",
+  "url": "https://perfumania.com/products/laventure-blanche-by-al-haramain-for-men-eau-de-parfum-spray?variant=31839675940997",
+  "was": 59.99
  },
  "al-haramain-laventure-femme": {
   "checked": "2026-12-18",
@@ -71,14 +63,6 @@
   "url": "https://perfumania.com/products/laventure-knight-by-al-haramain-for-men-eau-de-parfum-spray?variant=31839676006533",
   "was": 89.0
  },
- "antonio-banderas-her-secret-temptation": {
-  "checked": "2026-12-18",
-  "price": 16.95,
-  "size": "2.7 oz",
-  "title": "Her Secret Temptation Perfume - 2.7  oz.",
-  "url": "https://perfumania.com/products/her-secret-temptation-by-antonio-banderas-for-women-eau-de-toilette-spray?variant=34611009355909",
-  "was": 23.0
- },
  "antonio-banderas-king-of-seduction": {
   "checked": "2026-12-18",
   "price": 19.95,
@@ -89,19 +73,19 @@
  },
  "antonio-banderas-the-golden-secret": {
   "checked": "2026-12-18",
-  "price": 20.4,
-  "size": "3.4 oz",
-  "title": "The Golden Secret Cologne - 3.4 oz.",
-  "url": "https://perfumania.com/products/the-golden-secret-by-antonio-banderas-for-men-eau-de-toilette-spray?variant=31839764349061",
-  "was": 40.5
+  "price": 61.75,
+  "size": "6.75 oz",
+  "title": "The Golden Secret Cologne - 6.75 oz.",
+  "url": "https://perfumania.com/products/the-golden-secret-by-antonio-banderas-for-men-eau-de-toilette-spray?variant=31839764381829",
+  "was": 65.0
  },
- "armaf-craze": {
+ "armaf-aura": {
   "checked": "2026-12-18",
-  "price": 26.95,
+  "price": 28.95,
   "size": "3.4 oz",
-  "title": "Craze Cologne - 3.4  oz.",
-  "url": "https://perfumania.com/products/craze-by-armaf-for-men-eau-de-parfum-spray?variant=34805520564357",
-  "was": 80.0
+  "title": "Aura Cologne - 3.4 oz.",
+  "url": "https://perfumania.com/products/aura-by-armaf-for-men-eau-de-parfum-spray?variant=39557894701189",
+  "was": 95.0
  },
  "azzaro-wanted-girl": {
   "checked": "2026-12-18",
@@ -183,6 +167,14 @@
   "url": "https://perfumania.com/products/rose-goldea-by-bvlgari-for-women-eau-de-parfum-spray?variant=34610996740229",
   "was": 107.0
  },
+ "cacharel-yes-i-am": {
+  "checked": "2026-12-18",
+  "price": 55.1,
+  "size": "1.7 oz",
+  "title": "Yes I Am Perfume - 1.7 oz.",
+  "url": "https://perfumania.com/products/yes-i-am-by-cacharel-for-women-eau-de-parfum-spray?variant=31839793578117",
+  "was": 58.0
+ },
  "chloe-roses-de-chloe": {
   "checked": "2026-12-18",
   "price": 84.95,
@@ -198,6 +190,14 @@
   "title": "Casmir Perfume - 3.4 oz.",
   "url": "https://perfumania.com/products/casmir-by-chopard-for-women-eau-de-parfum-spray?variant=39557891915909",
   "was": 100.0
+ },
+ "clean-air": {
+  "checked": "2026-12-18",
+  "price": 50.08,
+  "size": "2.14 oz",
+  "title": "Air Perfume - 2.14 oz.",
+  "url": "https://perfumania.com/products/air-by-clean-for-women-eau-de-parfum-spray?variant=31839805964421",
+  "was": 72.0
  },
  "cristiano-ronaldo-cr7-game-on": {
   "checked": "2026-12-18",
@@ -217,27 +217,19 @@
  },
  "diesel-spirit-of-the-brave": {
   "checked": "2026-12-18",
-  "price": 54.95,
-  "size": "6.7 oz",
-  "title": "Spirit Of The Brave Cologne - 6.7  oz.",
-  "url": "https://perfumania.com/products/spirit-of-the-brave-by-diesel-for-men-eau-de-toilette-spray?variant=34805521842309",
-  "was": 68.0
+  "price": 43.95,
+  "size": "4.2 oz",
+  "title": "Spirit Of The Brave Cologne - 4.2  oz.",
+  "url": "https://perfumania.com/products/spirit-of-the-brave-by-diesel-for-men-eau-de-toilette-spray?variant=34805521809541",
+  "was": 55.0
  },
- "dior-joy": {
+ "dior-eau-sauvage": {
   "checked": "2026-12-18",
-  "price": 144.95,
+  "price": 99.95,
   "size": "1.7 oz",
-  "title": "Joy Perfume - 1.7 oz.",
-  "url": "https://perfumania.com/products/joy-by-christian-dior-for-women-eau-de-parfum-spray?variant=31839517081733",
-  "was": 149.0
- },
- "diptyque-do-son": {
-  "checked": "2026-12-18",
-  "price": 125.95,
-  "size": "1.7 oz",
-  "title": "Do Son Perfume - 1.7  oz.",
-  "url": "https://perfumania.com/products/do-son-by-diptyque-for-women-eau-de-toilette-spray?variant=34610989236357",
-  "was": null
+  "title": "Eau Sauvage Cologne - 1.7 oz.",
+  "url": "https://perfumania.com/products/eau-sauvage-by-christian-dior-for-men-eau-de-toilette-spray?variant=31839600181381",
+  "was": 205.0
  },
  "dsquared2-wood": {
   "checked": "2026-12-18",
@@ -249,11 +241,11 @@
  },
  "elie-saab-girl-of-now-forever": {
   "checked": "2026-12-18",
-  "price": 80.95,
-  "size": "3 oz",
-  "title": "Girl Of Now Forever Perfume - 3.0 oz.",
-  "url": "https://perfumania.com/products/girl-of-now-forever-by-elie-saab-for-women-eau-de-parfum-spray?variant=41282680029317",
-  "was": 87.16
+  "price": 55.95,
+  "size": "1.6 oz",
+  "title": "Girl Of Now Forever Perfume - 1.6  oz.",
+  "url": "https://perfumania.com/products/girl-of-now-forever-by-elie-saab-for-women-eau-de-parfum-spray?variant=34611022692485",
+  "was": 68.0
  },
  "elie-saab-le-parfum-in-white": {
   "checked": "2026-12-18",
@@ -289,11 +281,11 @@
  },
  "guerlain-mon-guerlain": {
   "checked": "2026-12-18",
-  "price": 106.95,
-  "size": "1.6 oz",
-  "title": "Mon Guerlain Perfume - 1.6 oz.",
-  "url": "https://perfumania.com/products/mon-guerlain-by-guerlain-for-women-eau-de-parfum-spray?variant=31839695110277",
-  "was": 145.0
+  "price": 132.95,
+  "size": "3.3 oz",
+  "title": "Mon Guerlain Perfume - 3.3 oz.",
+  "url": "https://perfumania.com/products/mon-guerlain-by-guerlain-for-women-eau-de-parfum-spray?variant=31839695143045",
+  "was": 180.0
  },
  "guerlain-samsara": {
   "checked": "2026-12-18",
@@ -319,22 +311,6 @@
   "url": "https://perfumania.com/products/un-jardin-sur-le-toit-by-hermes-for-women-eau-de-toilette-spray?variant=31839772049541",
   "was": 92.0
  },
- "hollister-wave": {
-  "checked": "2026-12-18",
-  "price": 35.0,
-  "size": "3.4 oz",
-  "title": "Wave Perfume - 3.4 oz.",
-  "url": "https://perfumania.com/products/wave-by-hollister-for-women-eau-de-parfum-spray?variant=31839787909253",
-  "was": 65.0
- },
- "jennifer-lopez-live-luxe": {
-  "checked": "2026-12-18",
-  "price": 38.95,
-  "size": "3.4 oz",
-  "title": "Live Luxe Perfume - 3.4 oz.",
-  "url": "https://perfumania.com/products/live-luxe-by-jennifer-lopez-for-women-eau-de-parfum-spray?variant=34639719235717",
-  "was": 59.5
- },
  "jessica-simpson-i-fancy-you": {
   "checked": "2026-12-18",
   "price": 59.95,
@@ -353,11 +329,11 @@
  },
  "jo-malone-blackberry-and-bay": {
   "checked": "2026-12-18",
-  "price": 77.95,
-  "size": "1 oz",
-  "title": "Blackberry And Bay Perfume - 1.0 oz.",
-  "url": "https://perfumania.com/products/blackberry-and-bay-by-jo-malone-for-women-cologne-spray?variant=39488380240005",
-  "was": 85.0
+  "price": 139.99,
+  "size": "3.4 oz",
+  "title": "Blackberry And Bay Perfume - 3.4 oz.",
+  "url": "https://perfumania.com/products/blackberry-and-bay-by-jo-malone-for-women-cologne-spray?variant=41021429383301",
+  "was": 175.0
  },
  "juliette-has-a-gun-miss-charming": {
   "checked": "2026-12-18",
@@ -399,14 +375,6 @@
   "url": "https://perfumania.com/products/pure-musc-by-narciso-rodriguez-for-women-eau-de-parfum-spray?variant=34611019317381",
   "was": 88.0
  },
- "nikos-sculpture": {
-  "checked": "2026-12-18",
-  "price": 21.8,
-  "size": "3.4 oz",
-  "title": "Sculpture Cologne - 3.4 oz.",
-  "url": "https://perfumania.com/products/sculpture-by-nikos-for-men-eau-de-toilette-spray?variant=31839747211397",
-  "was": 65.0
- },
  "nina-ricci-premier-jour": {
   "checked": "2026-12-18",
   "price": 53.95,
@@ -439,6 +407,14 @@
   "url": "https://perfumania.com/products/cabotine-by-gres-for-women-eau-de-parfum-spray?variant=31839556796549",
   "was": 69.0
  },
+ "philosophy-pure-grace-nude-rose": {
+  "checked": "2026-12-18",
+  "price": 37.95,
+  "size": "2 oz",
+  "title": "Pure Grace Nude Rose Perfume - 2  oz.",
+  "url": "https://perfumania.com/products/pure-grace-nude-rose-by-philosophy-for-women-eau-de-toilette-spray?variant=34610996838533",
+  "was": 46.0
+ },
  "prada-lhomme-intense": {
   "checked": "2026-12-18",
   "price": 79.95,
@@ -462,14 +438,6 @@
   "title": "Cigar Black Wood Cologne - 3.3 oz.",
   "url": "https://perfumania.com/products/cigar-black-wood-by-remy-latour-for-men-eau-de-toilette-spray?variant=31839565381765",
   "was": 35.0
- },
- "reyane-tradition-insurrection": {
-  "checked": "2026-12-18",
-  "price": 23.95,
-  "size": "3.3 oz",
-  "title": "Insurrection Cologne - 3.3 oz.",
-  "url": "https://perfumania.com/products/insurrection-by-reyane-tradition-for-men-eau-de-toilette-spray?variant=31839654641797",
-  "was": 50.0
  },
  "roberto-cavalli-just-cavalli": {
   "checked": "2026-12-18",
@@ -503,20 +471,12 @@
   "url": "https://perfumania.com/products/riflesso-by-trussardi-for-men-eau-de-toilette-spray?variant=34611015057541",
   "was": 55.0
  },
- "yves-saint-laurent-black-opium-neon": {
-  "checked": "2026-12-18",
-  "price": 108.0,
-  "size": "2.5 oz",
-  "title": "Black Opium Neon Perfume - 2.5 oz.",
-  "url": "https://perfumania.com/products/black-opium-neon-by-yves-saint-laurent-for-women-eau-de-parfum-spray?variant=39488380534917",
-  "was": 120.0
- },
  "yves-saint-laurent-cinema": {
   "checked": "2026-12-18",
-  "price": 74.95,
-  "size": "1.6 oz",
-  "title": "Cinema Perfume - 1.6 oz.",
-  "url": "https://perfumania.com/products/cinema-by-yves-saint-laurent-for-women-eau-de-parfum-spray?variant=39451106738309",
-  "was": 85.0
+  "price": 124.95,
+  "size": "3 oz",
+  "title": "Cinema Perfume - 3 oz.",
+  "url": "https://perfumania.com/products/cinema-by-yves-saint-laurent-for-women-eau-de-parfum-spray?variant=31839526879365",
+  "was": 150.0
  }
 }
