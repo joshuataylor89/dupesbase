@@ -186,6 +186,7 @@ function page({ title, desc, url, body, type = 'website', datePublished, wide = 
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="theme-color" content="#14222c">
+<meta name="msvalidate.01" content="17C3F5AF0D4EA3C4416E544B33DB5272">
 ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
