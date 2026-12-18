@@ -21,7 +21,7 @@ def slugify(s):
 QUERY = '''query($cid: ID!, $pids: [ID!], $limit: Int, $offset: Int) {
   products(companyId: $cid, partnerIds: $pids, limit: $limit, offset: $offset) {
     totalCount count
-    resultList { title link brand availability price { amount currency } salePrice { amount currency } }
+    resultList { title link brand price { amount currency } salePrice { amount currency } }
   }
 }'''
 
