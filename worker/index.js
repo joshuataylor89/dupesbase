@@ -6,7 +6,7 @@ import { DurableObject } from 'cloudflare:workers';
 
 const MAX_LEN = 80;
 const WHERE = new Set(['home', 'database', 'compare']);
-const STORES = new Set(['amazon', 'jomashop']);
+const STORES = new Set(['amazon', 'jomashop', 'perfumania']);
 const clean = (s) => String(s || '').normalize('NFKC').replace(/[\u0000-\u001f\u007f]/g, ' ').replace(/\s+/g, ' ').trim().toLowerCase().slice(0, MAX_LEN);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
