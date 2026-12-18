@@ -81,7 +81,7 @@ def main():
         if p.get('availability') and 'out' in str(p['availability']).lower(): continue
         mm = re.match(r'(.+?)-by-(.+?)-for-(men|women|unisex)-(.+)$', s)
         if not mm: continue
-        name, brand, rest = mm.group(1), mm.group(2), mm.group(4)
+        name, brand, sex, rest = mm.group(1), mm.group(2), mm.group(3), mm.group(4)
         title = p.get('title') or ''
         if '(' in title: continue  # editions / variants like "(Gold Edition)"
         core = slugify(re.split(r'\s+(perfume|cologne|eau|-)\b', title, flags=re.I)[0])
@@ -89,6 +89,8 @@ def main():
         for f in idx.get(name, []):
             b = slugify(f['brand'])
             if not (b == brand or brand.endswith('-' + b) or b.endswith('-' + brand) or brand.startswith(b + '-')): continue
+            g = (f.get('gender') or '').lower()
+            if g and not (g.startswith(sex) or (g.startswith('unisex') and sex == 'unisex') or (sex == 'unisex')): continue
             nm = slugify(f['name'])
             if core and not (core == nm or core.endswith('-' + nm) or core == nm.replace(b + '-', '')): continue
             cand.setdefault(f['slug'] if 'slug' in f else slugify(f['brand'] + ' ' + f['name']), []).append((f, p, conc))
