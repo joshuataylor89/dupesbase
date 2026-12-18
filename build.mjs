@@ -14,8 +14,41 @@ const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</
 const FZ_SRC = fs.readFileSync(path.join(root, 'tools', 'fz.js'), 'utf8');
 const slugify = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/&/g, 'and').replace(/['’]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const DISCLOSURE = 'As an Amazon Associate I earn from qualifying purchases.';
-const disclosureBox = `<div class="disclosure"><b>Affiliate disclosure:</b> ${DISCLOSURE} Links to Amazon on this page may earn us a commission at no extra cost to you. <a href="/affiliate-disclosure/">Details</a>.</div>`;
+const disclosureBox = '';
 const TIER_ORDER = ['Under $50', '$50 to $150', '$150 and up'];
+
+// One place for credits: strip per-section disclaimers, move source credits to the footer under the affiliate line.
+const DISCLAIM = [
+  /\s*We have not (?:lab |yet )?tested[^.<]*\./g,
+  /\s*We have not smelled or tested[^.<]*\./g,
+  /,? and we have not (?:lab )?tested[^.<]*/g,
+  /\s*The similarity figure was supplied to us and is not our own testing\./g,
+  /\s*The reported similarity is a community-style rating[^.<]*\./g,
+  /\s*\((?:reported match; )?not our testing\)/g,
+  /;\s*not our testing\)/g,
+  /,? not (?:our testing|lab test(?:ing|s)?|lab measurements|a test result)/g,
+  /\s*Figures and pairings come from the sources named on each page\./g,
+  /\s*Note lists differ between sources\./g,
+];
+const DROP = /(we have not|not lab|not our|not a measure|is not a test|will change (?:them|both)|change them\.|differ between sources|rough comparison|check the listing|won't smell identical)/i;
+const stripDisclaim = (t) => DISCLAIM.reduce((x, r) => x.replace(r, ''), String(t)).replace(/ {2,}/g, ' ');
+const noteCredit = (t) => String(t).split(/(?<=\.)\s+(?=[A-Z<])/).filter((x) => !DROP.test(x)).map(stripDisclaim).join(' ').trim();
+function tidyNotes(body, faq, sources) {
+  const src = [...(sources || [])];
+  body = String(body).replace(/<div class="disclosure">[\s\S]*?<\/div>/g, '');
+  body = body.replace(/<p class="hh-note">([\s\S]*?)<\/p>/g, (m, t) => {
+    const k = noteCredit(t).replace(/^(?:\.\s*)+/, '');
+    if (!k || /^[\s.]*$/.test(k.replace(/<[^>]+>/g, ''))) return '';
+    if (/^<a [^>]*>[^<]*<\/a>\.?$/.test(k)) return `<p>${k}</p>`;
+    const links = k.match(/<a [^>]*>Compare[^<]*<\/a>\.?/g);
+    const rest = k.replace(/<a [^>]*>Compare[^<]*<\/a>\.?/g, '').trim();
+    if (rest && !src.some((x) => x.includes(rest.replace(/^Source: /, '').replace(/\.$/, '')))) src.push(rest);
+    return links ? `<p>${links.join(' ')}</p>` : '';
+  });
+  body = body.split(/(<script[\s\S]*?<\/script>)/).map((part, i) => (i % 2 ? part : stripDisclaim(part))).join('');
+  faq = faq ? faq.map(([q, a]) => [q, stripDisclaim(a).trim()]) : faq;
+  return { body, faq, sources: [...new Set(src)] };
+}
 
 // ---------- Data ----------
 const F = JSON.parse(fs.readFileSync(path.join(root, 'data/fragrances.json'), 'utf8'));
@@ -163,7 +196,8 @@ ${ids.map((f) => { const p = pairOf(f); return `<tr><td><a href="#${f.slug}">${e
 // ---------- Page shell ----------
 const NAV = [['/', 'Database'], ['/compare/', 'Compare'], ['/guides/', 'Latest'], ['/about/', 'About']];
 const CF_TOKEN = (process.env.CF_BEACON_TOKEN || cfg.cfBeaconToken || '').trim();
-function page({ title, desc, url, body, type = 'website', datePublished, wide = false, scripts = '', crumbs = null, product = null, image = null, faq = null }) {
+function page({ title, desc, url, body, type = 'website', datePublished, wide = false, scripts = '', crumbs = null, product = null, image = null, faq = null, sources = [] }) {
+  ({ body, faq, sources } = tidyNotes(body, faq, sources));
   const full = cfg.domain + url;
   const graph = [];
   if (faq && faq.length) graph.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) });
@@ -220,7 +254,7 @@ ${body}
 </main>
 <footer class="site"><div class="wrap">
   <p>${DISCLOSURE} Links to Jomashop may also earn us a commission.</p>
-  <p><a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Suggest%20a%20dupe">Suggest a dupe</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Report%20an%20issue">Report an issue</a> · © ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
+${sources.length ? `  <p class="src-line"><b>Sources:</b> ${sources.join(' · ')}</p>\n` : ''}  <p><a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Suggest%20a%20dupe">Suggest a dupe</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Report%20an%20issue">Report an issue</a> · © ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
   <p>Brand names and trademarks belong to their owners and are used only to identify products. ${esc(cfg.siteName)} is not affiliated with any fragrance house. Prices and availability change; check Amazon for current details.</p>
 </div></footer>
 ${scripts}
@@ -1269,11 +1303,11 @@ for (const f of F) {
   ${qa ? qa.html : ''}
   ${topThree(f)}
   ${reviewBox(f)}
-  ${f.projection || f.longevity ? `<section class="dv-panel"><h2>Projection and longevity</h2><div class="aotc-perf"><span><small>Projection</small>${esc(f.projection || 'Not rated yet')}</span><span><small>Longevity (how long it lasts)</small>${esc(f.longevity || 'Not rated yet')}</span></div><p class="hh-note">${f.perfSource ? `As described by ${esc(f.perfSource)} on its product page, not our testing.` : 'Wear estimates supplied to DupesBase by the site owner, not lab measurements.'} Your skin, climate and number of sprays will change them.</p></section>` : ''}
-  <section class="dv-panel"><h2>Published notes</h2>${f.allNotes.length ? pyramid(f) : '<p class="meta">Not added yet.</p>'}<p class="hh-note">${f.source ? `${f.allNotes.length ? 'Notes as published by ' : 'Brand page: '}${f.source.url ? `<a href="${esc(f.source.url)}" rel="noopener nofollow" target="_blank">${esc(f.source.name)}</a>` : esc(f.source.name)}. ` : ''}We have not tested this fragrance. ${esc(f.notesNote || 'Note lists differ between sources.')}</p></section>
-  ${f.accords.length ? `<section class="dv-panel"><h2>Main accords (as listed)</h2><div class="hh-tags">${f.accords.map((t) => tagA('accord', t)).join('')}</div>${f.accordsSource ? `<p class="hh-note">Based on the fragrance family listed by ${esc(f.accordsSource)}.</p>` : ''}</section>` : ''}
-  ${f.season.length ? `<section class="dv-panel"><h2>Season</h2><div class="hh-tags">${f.season.map((t) => tagA('season', t)).join('')}</div><p class="hh-note">${f.seasonSource ? `Season as suggested by ${esc(f.seasonSource)}, not our testing.` : 'Our editorial read of the published accords, not a test result.'}</p></section>` : ''}
-  ${other ? `<section class="dv-panel"><h2>${p.asClone ? 'The original it is compared to' : 'Alternative people compare it to'}</h2><p><a href="/fragrance/${other.slug}/">${esc(other.full)}</a> ${p.main != null ? `· ${esc(mainTxt(p))}${p.rep == null && p.common.length ? ` (${esc(p.common.join(', '))})` : ''}` : ''}.</p><p class="hh-note">Pairing as described by ${p.source.url ? `<a href="${esc(p.source.url)}" rel="noopener nofollow" target="_blank">${esc(p.source.name)}</a>` : esc(p.source.name)}. ${p.rep != null ? 'The reported similarity is a community-style rating supplied to us. We have not tested either fragrance and it is not our measurement.' : 'The overlap is a rough comparison of two published note lists, not a measure of how alike they smell.'} <a href="/compare/${pairSlug(p.asClone ? other : f, p.asClone ? f : other)}/">Compare side by side</a>.</p></section>` : ''}
+  ${f.projection || f.longevity ? `<section class="dv-panel"><h2>Projection and longevity</h2><div class="aotc-perf"><span><small>Projection</small>${esc(f.projection || 'Not rated yet')}</span><span><small>Longevity (how long it lasts)</small>${esc(f.longevity || 'Not rated yet')}</span></div></section>` : ''}
+  <section class="dv-panel"><h2>Published notes</h2>${f.allNotes.length ? pyramid(f) : '<p class="meta">Not added yet.</p>'}</section>
+  ${f.accords.length ? `<section class="dv-panel"><h2>Main accords (as listed)</h2><div class="hh-tags">${f.accords.map((t) => tagA('accord', t)).join('')}</div></section>` : ''}
+  ${f.season.length ? `<section class="dv-panel"><h2>Season</h2><div class="hh-tags">${f.season.map((t) => tagA('season', t)).join('')}</div></section>` : ''}
+  ${other ? `<section class="dv-panel"><h2>${p.asClone ? 'The original it is compared to' : 'Alternative people compare it to'}</h2><p><a href="/fragrance/${other.slug}/">${esc(other.full)}</a> ${p.main != null ? `· ${esc(mainTxt(p))}${p.rep == null && p.common.length ? ` (${esc(p.common.join(', '))})` : ''}` : ''}. <a href="/compare/${pairSlug(p.asClone ? other : f, p.asClone ? f : other)}/">Compare side by side</a>.</p></section>` : ''}
   ${fx.faqHtml ? `<section class="dv-panel">${fx.faqHtml}</section>` : ''}
   <section class="dv-panel"><h2>Tags</h2><div class="hh-tags">${[tagA('brand', f.brand), f.gender && tagA('gender', f.gender), f.concentration && tagA('conc', f.concentration), tagA('tier', f.tier), tagA('role', roleLabel(f))].filter(Boolean).join('')}</div></section>
   ${disclosureBox}
@@ -1281,7 +1315,15 @@ for (const f of F) {
 </div>`;
   const product = { '@type': 'Product', name: f.full, brand: { '@type': 'Brand', name: f.brand }, description: `${f.full}${f.concentration ? ' ' + f.concentration : ''} for ${f.gender || 'everyone'}. Published notes: ${f.allNotes.join(', ')}.`, ...(f.img ? { image: `${cfg.domain}/img/f/${f.slug}/icon.webp` } : f.imageUrl ? { image: f.imageUrl } : {}) };
   delete product['@type']; const productLd = { ...product };
-  write(`fragrance/${f.slug}`, page({ faq: qa || fx.faq.length ? [...(qa ? qa.faq : []), ...fx.faq] : null, title: fragTitle(f), desc: (qa && (qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.').length <= 160 ? qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.' : qa ? qa.lead : null) || ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
+  const srcName = (x) => { const n = esc(String(x.name).split(' (')[0]); return x.url ? '<a href="' + esc(x.url) + '" rel="noopener nofollow" target="_blank">' + n + '</a>' : n; };
+  const sources = [
+    f.source && `${f.allNotes.length ? 'Notes' : 'Brand page'}: ${srcName(f.source)}`,
+    f.accordsSource && `Accords: ${esc(f.accordsSource)}`,
+    f.season.length && `Season: ${f.seasonSource ? esc(f.seasonSource) : 'DupesBase editorial'}`,
+    (f.projection || f.longevity) && `Wear: ${f.perfSource ? esc(f.perfSource) : 'DupesBase owner estimates'}`,
+    other && `Pairing: ${srcName(p.source)}${p.rep != null ? ' (reported match)' : ' (note overlap)'}`,
+  ].filter(Boolean);
+  write(`fragrance/${f.slug}`, page({ sources, faq: qa || fx.faq.length ? [...(qa ? qa.faq : []), ...fx.faq] : null, title: fragTitle(f), desc: (qa && (qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.').length <= 160 ? qa.lead + ' Published notes, similar fragrances and where to find it on Amazon.' : qa ? qa.lead : null) || ogDesc(sp, f) || `${f.full}${f.concentration ? ' ' + f.concentration : ''}: published notes (${f.allNotes.slice(0, 5).join(', ')}), ${other ? `commonly compared to ${other.full}, ` : ''}and where to find it on Amazon.`, url: `/fragrance/${f.slug}/`, body, product: null, image: ogFile(f.slug) || (f.img ? `/img/f/${f.slug}/icon.webp` : null), crumbs: [['Home', '/'], ['Database', '/database/'], [f.full, `/fragrance/${f.slug}/`]] }));
 }
 
 // ---- house pages ----

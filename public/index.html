@@ -57,7 +57,7 @@ em.hidden=n>0;em.textContent=n?'':(w.length?'No match yet. Try the advanced filt
 Array.prototype.forEach.call(tabs,function(b){b.addEventListener('click',function(){g=b.getAttribute('data-g');Array.prototype.forEach.call(tabs,function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-selected',on);});run();});});
 q.addEventListener('input',function(){run();});document.getElementById('tq-form').addEventListener('submit',function(e){e.preventDefault();run();});
 try{var p=new URLSearchParams(location.search).get('q');if(p)q.value=p;}catch(e){}run();})();</script>
-<div class="disclosure"><b>Affiliate disclosure:</b> As an Amazon Associate I earn from qualifying purchases. Links to Amazon on this page may earn us a commission at no extra cost to you. <a href="/affiliate-disclosure/">Details</a>.</div>
+
 </main>
 <footer class="site"><div class="wrap">
   <p>As an Amazon Associate I earn from qualifying purchases. Links to Jomashop may also earn us a commission.</p>
