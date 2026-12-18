@@ -134,6 +134,8 @@ def sync(store, pid, parse, kw, F, idx):
         if want:
             lst = [x for x in lst if x[2] == want]
             if not lst: continue
+        lst = [x for x in lst if (oz(x[1].get('title')) or 1) >= 1]  # skip minis and travel sizes
+        if not lst: continue
         size = oz(f.get('size'))
         def score(x):
             o = oz(x[1].get('title')) or 0
