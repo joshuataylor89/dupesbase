@@ -516,3 +516,4 @@ a.pill-link:hover{background:var(--accent);color:#2E151B}
 @media (max-width:640px){.brand-bio{grid-template-columns:1fr}.brand-logo{width:96px;height:96px}}
 .buy a[href*="perfumania.com"]{background:#111827;border-color:#111827;color:#fff}
 .buy a[href*="perfumania.com"]:hover{background:#000;border-color:#000;color:#fff}
+.pm-size{opacity:.75;font-weight:500;margin-left:2px}

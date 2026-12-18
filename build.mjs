@@ -133,11 +133,14 @@ const pairOf = (f) => (f.pair ? { ...f.pair, asClone: true } : f.pairs ? f.pairs
 const withTag = (u) => (/^https?:\/\/(www\.)?amazon\.com\//i.test(u) && !/[?&]tag=/.test(u) ? u + (u.includes('?') ? '&' : '?') + 'tag=' + cfg.amazonTag : u);
 const amazonLink = (f) =>
   f.link ? withTag(f.link) : f.asin ? `https://www.amazon.com/dp/${f.asin}?smid=ATVPDKIKX0DER&tag=${cfg.amazonTag}` : `https://www.amazon.com/s?k=${encodeURIComponent(f.full + ' perfume')}&tag=${cfg.amazonTag}`;
+// Jomashop is hidden until the CJ application is approved (set "jomashop": true in config.json).
+const PM = fs.existsSync(path.join(root, 'data', 'perfumania.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data', 'perfumania.json'), 'utf8')) : {};
+const pmMoney = (n) => '$' + (Number.isInteger(n) ? n : n.toFixed(2));
 const storeLinks = (f) => [
-  ['Jomashop', `https://www.jomashop.com/search?q=${encodeURIComponent(f.full)}${cfg.jomashopParams || ''}`],
-  ['Perfumania', `https://perfumania.com/search?q=${encodeURIComponent(f.full)}`],
+  ...(cfg.jomashop ? [['Jomashop', `https://www.jomashop.com/search?q=${encodeURIComponent(f.full)}${cfg.jomashopParams || ''}`]] : []),
+  PM[f.slug] ? ['Perfumania', PM[f.slug].url, `Perfumania ${pmMoney(PM[f.slug].price)}${PM[f.slug].size ? ` <small class="pm-size">${esc(PM[f.slug].size)}</small>` : ''}`, `Perfumania price checked ${PM[f.slug].checked}; prices can change`] : ['Perfumania', `https://perfumania.com/search?q=${encodeURIComponent(f.full)}`],
 ];
-const buyBtn = (f, cls = '') => `<span class="buy">${storeLinks(f).map(([n, u]) => `<a class="btn btn2 ${cls}" href="${esc(u)}" target="_blank" rel="sponsored nofollow noopener">Find on ${n} <small>→</small></a>`).join('')}<a class="btn ${cls}" href="${esc(amazonLink(f))}" target="_blank" rel="sponsored nofollow noopener">${f.asin || f.link ? 'View on Amazon' : 'Check price on Amazon'} <small>→</small></a></span>`;
+const buyBtn = (f, cls = '') => `<span class="buy">${storeLinks(f).map(([n, u, label, title]) => `<a class="btn btn2 ${cls}" href="${esc(u)}"${title ? ` title="${esc(title)}"` : ''} target="_blank" rel="sponsored nofollow noopener">${label || `Find on ${n}`} <small>→</small></a>`).join('')}<a class="btn ${cls}" href="${esc(amazonLink(f))}" target="_blank" rel="sponsored nofollow noopener">${f.asin || f.link ? 'View on Amazon' : 'Check price on Amazon'} <small>→</small></a></span>`;
 
 // ---------- Placeholder bottle art ----------
 const bottle = (f) => {
@@ -254,7 +257,7 @@ ${ld}
 ${body}
 </main>
 <footer class="site"><div class="wrap">
-  <p>${DISCLOSURE} Links to Jomashop and Perfumania may also earn us a commission. Every purchase through our links helps keep the site running smoothly.</p>
+  <p>${DISCLOSURE} Links to Perfumania may also earn us a commission. Every purchase through our links helps keep the site running smoothly.</p>
   <p><a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Suggest%20a%20dupe">Suggest a dupe</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Report%20an%20issue">Report an issue</a> · © ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
   <p>Brand names and trademarks belong to their owners and are used only to identify products.</p>
 </div></footer>
@@ -1006,12 +1009,12 @@ ${disclosureBox}</article>`;
 const disclosureBody = `<article><h1>Affiliate Disclosure</h1>
 <p><b>${DISCLOSURE}</b></p>
 <p>${esc(cfg.siteName)} is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com. When you click a link to Amazon on this site and make a qualifying purchase, we may earn a commission at no extra cost to you.</p>
-<p>Commissions do not change what we list or how we describe it. Prices and availability on Amazon change at any time, so please check the Amazon listing for current information.</p><p>Our "Find on Jomashop" and "Find on Perfumania" buttons are links to search results on those stores. We take part in CJ Affiliate programs for these retailers, so when you click one of these links and make a qualifying purchase, we may earn a commission at no extra cost to you. Each store sets its own prices, stock and sellers, so check the listing before you buy.</p></article>`;
+<p>Commissions do not change what we list or how we describe it. Prices and availability on Amazon change at any time, so please check the Amazon listing for current information.</p><p>Our Perfumania buttons link to Perfumania product pages or search results. Where we show a Perfumania price, it comes from Perfumania's product feed, is checked daily and can change at any time. We take part in the CJ Affiliate program for Perfumania, so when you click one of these links and make a qualifying purchase, we may earn a commission at no extra cost to you. Perfumania sets its own prices and stock, so check the listing before you buy.</p></article>`;
 const privacyBody = `<article><h1>Privacy Policy</h1>
 <p>Last updated ${esc(cfg.updated)}.</p>
 <p>${esc(cfg.siteName)} is a static website. We do not ask you to create an account, and we do not collect personal information through forms. If you email us, we use your address only to reply.</p>
 <p><b>Hosting and analytics.</b> The site is delivered through Cloudflare, which may process technical data such as IP addresses to deliver pages and protect the site. We use Cloudflare Web Analytics, which counts page views without cookies and without storing your IP address.</p>
-<p><b>Shop link clicks.</b> When you click a link to Amazon, Jomashop or Perfumania, we record the store, the page you clicked on, the product search the link leads to and the date. With each click we also record your IP address, your approximate country (worked out by Cloudflare from the IP address) and your device type, operating system and browser (read from the information your browser sends with every request). We use this only to understand which fragrances interest visitors and how they reach the shops, and to spot fake or automated clicks. We do not sell it or share it with anyone, and each click record is deleted automatically after 90 days. To ask about or delete data about you, email us.</p>
+<p><b>Shop link clicks.</b> When you click a link to Amazon or Perfumania, we record the store, the page you clicked on, the product search the link leads to and the date. With each click we also record your IP address, your approximate country (worked out by Cloudflare from the IP address) and your device type, operating system and browser (read from the information your browser sends with every request). We use this only to understand which fragrances interest visitors and how they reach the shops, and to spot fake or automated clicks. We do not sell it or share it with anyone, and each click record is deleted automatically after 90 days. To ask about or delete data about you, email us.</p>
 <p><b>Third-party links.</b> Links to Amazon and other sites are governed by those sites' own privacy policies. Amazon may use cookies to attribute purchases to our affiliate account. We also load a script from CJ Affiliate (anrdoezrs.net) that can tag links to Jomashop when you click them, and CJ and Jomashop may set cookies to attribute purchases to our account. We do not send CJ anything you type into the site.</p>
 <p><b>Your searches.</b> The database search and filters run in your browser. We do not send what you type to a server.</p>
 <p><b>Site search.</b> When you type in one of our search boxes, we record the words you searched for, the page you searched on, the date and whether anything was found. We do not store your IP address or any identifier with it, so a search cannot be linked to you. We use this only to see which fragrances people are looking for.</p>
