@@ -90,7 +90,7 @@ def main():
             b = slugify(f['brand'])
             if not (b == brand or brand.endswith('-' + b) or b.endswith('-' + brand) or brand.startswith(b + '-')): continue
             g = (f.get('gender') or '').lower()
-            if g and not (g.startswith(sex) or (g.startswith('unisex') and sex == 'unisex') or (sex == 'unisex')): continue
+            if g and not (g.startswith(sex) or g.startswith('unisex') or sex == 'unisex'): continue
             nm = slugify(f['name'])
             if core and not (core == nm or core.endswith('-' + nm) or core == nm.replace(b + '-', '')): continue
             cand.setdefault(f['slug'] if 'slug' in f else slugify(f['brand'] + ' ' + f['name']), []).append((f, p, conc))
