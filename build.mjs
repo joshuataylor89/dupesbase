@@ -253,9 +253,9 @@ ${ld}
 ${body}
 </main>
 <footer class="site"><div class="wrap">
-  <p>${DISCLOSURE} Links to Jomashop may also earn us a commission.</p>
-${sources.length ? `  <p class="src-line"><b>Sources:</b> ${sources.join(' · ')}</p>\n` : ''}  <p><a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Suggest%20a%20dupe">Suggest a dupe</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Report%20an%20issue">Report an issue</a> · © ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
-  <p>Brand names and trademarks belong to their owners and are used only to identify products. ${esc(cfg.siteName)} is not affiliated with any fragrance house. Prices and availability change; check Amazon for current details.</p>
+  <p>${DISCLOSURE} Links to Jomashop may also earn us a commission. Every purchase through our links helps keep the site running smoothly.</p>
+  <p><a href="/affiliate-disclosure/">Affiliate Disclosure</a> · <a href="/privacy/">Privacy</a> · <a href="/about/">About</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Suggest%20a%20dupe">Suggest a dupe</a> · <a href="mailto:${esc(cfg.contactEmail)}?subject=Report%20an%20issue">Report an issue</a> · © ${new Date().getFullYear()} ${esc(cfg.siteName)}</p>
+  <p>Brand names and trademarks belong to their owners and are used only to identify products.</p>
 </div></footer>
 ${scripts}
 <script>(function(){var P={tq:'home','hh-q':'database','cmp-a':'compare','cmp-b':'compare'},T={},L={};function cnt(id){if(id==='tq')return document.querySelectorAll('#tiles .tile:not([hidden])').length;if(id==='hh-q'){var c=document.getElementById('hh-count'),m=c&&c.textContent.replace(/,/g,'').match(/\\d+/);return m?+m[0]:-1}var l=document.getElementById(id+'-list');return l?l.querySelectorAll('li').length:-1}function send(el){var v=(el.value||'').trim();if(v.length<2||L[el.id]===v.toLowerCase())return;L[el.id]=v.toLowerCase();var b=JSON.stringify({q:v,w:P[el.id],n:cnt(el.id)});try{navigator.sendBeacon('/api/search',new Blob([b],{type:'application/json'}))}catch(e){}}document.addEventListener('input',function(e){var el=e.target;if(!el||!P[el.id])return;clearTimeout(T[el.id]);T[el.id]=setTimeout(function(){send(el)},1500)});document.addEventListener('keydown',function(e){var el=e.target;if(e.key==='Enter'&&el&&P[el.id]){clearTimeout(T[el.id]);setTimeout(function(){send(el)},300)}})})();</script>
