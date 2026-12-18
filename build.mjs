@@ -1327,12 +1327,18 @@ for (const f of F) {
 }
 
 // ---- house pages ----
+const BRANDS = fs.existsSync(path.join(root, 'data', 'brands.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data', 'brands.json'), 'utf8')) : {};
+const brandBio = (b) => {
+  const x = BRANDS[b]; if (!x) return '';
+  return `<section class="brand-bio">${x.logo ? `<img class="brand-logo" src="${esc(x.logo)}" width="120" height="120" alt="${esc(x.name || b)} logo">` : ''}<div class="brand-bio-txt">${x.tagline ? `<p class="brand-tag">${esc(x.tagline)}</p>` : ''}${(x.facts || []).length ? `<ul class="brand-facts">${x.facts.map(([k, v]) => `<li><b>${esc(v)}</b><span>${esc(k)}</span></li>`).join('')}</ul>` : ''}${(x.bio || []).map((p) => `<p>${esc(p)}</p>`).join('')}${x.url ? `<p><a href="${esc(x.url)}" rel="noopener" target="_blank">Visit the official ${esc(x.name || b)} site →</a></p>` : ''}</div></section>`;
+};
 const houses = Object.keys(houseCount).filter((b) => houseCount[b] > 1).sort();
 const houseRow = (f) => `<a class="hh-row" href="/fragrance/${f.slug}/"><span class="hh-rimg">${pic(f)}</span><span class="hh-rmain"><b>${esc(f.full)}</b><span class="hh-rtags">${[roleLabel(f), f.gender, f.concentration].filter(Boolean).map((t) => `<span class="hh-tag">${esc(t)}</span>`).join('')}</span></span><span class="hh-rside"><b>${esc(f.tier)}</b><span>${f.year || ''}</span></span></a>`;
 for (const b of houses) {
   const list = F.filter((f) => f.brand === b);
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/database/">Database</a> / ${esc(b)}</nav>
 <span class="pill">HOUSE</span><h1>${esc(b)} Fragrances</h1>
+${brandBio(b)}
 <p class="lead">${esc(b)} has ${list.length} fragrances in our database. Notes are as published by the sources named on each page, and we have not tested them.</p>
 <p><a class="btn" href="/database/?brand=${encodeURIComponent(b)}" rel="nofollow">Filter ${esc(b)} in the database</a></p>
 <div class="hh-list hh-preview brand-list">${list.map(houseRow).join('\n')}</div>
