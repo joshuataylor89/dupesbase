@@ -1114,7 +1114,12 @@ write('database', page({ title: `Fragrance Dupes Database: Search and Filter | $
 // ---- detail pages ----
 const houseCount = {}; for (const f of F) houseCount[f.brand] = (houseCount[f.brand] || 0) + 1;
 const houseHref = (b) => (houseCount[b] > 1 ? `/house/${slugify(b)}/` : `/database/?brand=${encodeURIComponent(b)}`);
-const kv = (rows) => `<dl class="hh-kv">${rows.filter((r) => r[1] && r[1] !== '?').map((r) => `<div><dt>${esc(r[0])}</dt><dd>${esc(r[1])}</dd></div>`).join('')}</dl>`;
+const kv = (rows) => `<dl class="hh-kv">${rows.filter((r) => r[1] && r[1] !== '?').map((r) => `<div><dt>${esc(r[0])}</dt><dd>${r[2] === 'html' ? r[1] : esc(r[1])}</dd></div>`).join('')}</dl>`;
+// ---- perfumers ----
+const NOT_PERSON = /in-house|^(banana republic|al-rehab|clean beauty collective|gold star fragrances.*)$/i;
+const perfumerNames = (f) => (!f.perfumer || NOT_PERSON.test(f.perfumer)) ? [] : f.perfumer.replace(/\(([^)]+)\)/g, ', $1').split(/\s*(?:,|&|\band\b)\s*/).map((x) => x.trim()).filter((x) => x && !NOT_PERSON.test(x));
+const PERFUMERS = {}; for (const f of F) for (const n of perfumerNames(f)) (PERFUMERS[n] = PERFUMERS[n] || []).push(f);
+const perfumerHtml = (f) => { const ns = perfumerNames(f); if (!ns.length) return f.perfumer ? esc(f.perfumer) : ''; return ns.map((n) => `<a href="/perfumer/${slugify(n)}/">${esc(n)}</a>`).join(', '); };
 const carousel = (f) => {
   if (!f.n) return `<div class="hh-img dv-img">${pic(f, 'fetchpriority="high" decoding="async"')}</div>`;
   const slides = [`<div class="car-s on"><img src="/img/f/${f.slug}/icon.webp" alt="${esc(f.full)} bottle" width="480" height="360" fetchpriority="high" decoding="async"></div>`, ...Array.from({ length: f.n }, (_, i) => `<div class="car-s"><img src="/img/f/${f.slug}/${i + 1}.webp" alt="${esc(f.full)} photo ${i + 1}" width="640" height="640" loading="lazy" decoding="async"></div>`)];
@@ -1301,7 +1306,7 @@ for (const f of F) {
   ${carousel(f)}
   <div class="buy-top">${buyBtn(f, 'hh-buy dv-buy')}</div>
   <a class="btn dv-cmp" href="/compare/?a=${f.slug}" rel="nofollow">Compare with another fragrance</a>
-  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ...((f.perfumer || EXTRAS.has(f.slug)) ? [['Perfumer', f.perfumer || 'Not listed']] : []), ...(EXTRAS.has(f.slug) ? [['Status', f.status || 'No discontinuation reported']] : []), ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
+  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ...((f.perfumer || EXTRAS.has(f.slug)) ? [f.perfumer ? ['Perfumer', perfumerHtml(f), 'html'] : ['Perfumer', 'Not listed']] : []), ...(EXTRAS.has(f.slug) ? [['Status', f.status || 'No discontinuation reported']] : []), ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
   ${similarList(f) ? `<h2 class="dv-sim">${f.role === 'original' ? 'Commonly compared alternatives' : 'Commonly compared to'}</h2>${similarList(f)}` : ''}
   <div class="buy-m">${buyBtn(f, 'hh-buy dv-buy')}</div>
 </aside>
@@ -1351,6 +1356,26 @@ ${brandBio(b)}
 <div class="hh-list hh-preview brand-list">${list.map(houseRow).join('\n')}</div>
 ${disclosureBox}`;
   write(`house/${slugify(b)}`, page({ title: `${b} Fragrances: Notes and Dupes | ${cfg.siteName}`, desc: `Every ${b} fragrance in our dupes database, with published notes and Amazon links.`, url: `/house/${slugify(b)}/`, body, crumbs: [['Home', '/'], ['Database', '/database/'], [b, `/house/${slugify(b)}/`]] }));
+}
+
+const perfumerList = Object.keys(PERFUMERS).sort((a, b) => a.localeCompare(b));
+for (const n of perfumerList) {
+  const list = PERFUMERS[n].slice().sort((a, b) => (b.year || 0) - (a.year || 0) || a.full.localeCompare(b.full));
+  const houses_ = [...new Set(list.map((f) => f.brand))];
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/perfumers/">Perfumers</a> / ${esc(n)}</nav>
+<span class="pill">PERFUMER</span><h1>${esc(n)}</h1>
+<p class="lead">${list.length} fragrance${list.length > 1 ? 's' : ''} by ${esc(n)} in our database, for ${houses_.map(esc).join(', ')}.</p>
+<div class="hh-list hh-preview brand-list">${list.map(houseRow).join('\n')}</div>
+${disclosureBox}`;
+  write(`perfumer/${slugify(n)}`, page({ title: `${n}: Perfumer, Fragrances and Dupes | ${cfg.siteName}`, desc: `Fragrances created by perfumer ${n} in the DupesBase dupes database, with notes and clones.`, url: `/perfumer/${slugify(n)}/`, body, crumbs: [['Home', '/'], ['Perfumers', '/perfumers/'], [n, `/perfumer/${slugify(n)}/`]] }));
+}
+{
+  const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / Perfumers</nav>
+<span class="pill">PERFUMERS</span><h1>Perfumers</h1>
+<p class="lead">The noses behind the fragrances in our database. Pick a perfumer to see everything they made.</p>
+<ul class="perf-index">${perfumerList.map((n) => `<li><a href="/perfumer/${slugify(n)}/">${esc(n)}</a> <span>${PERFUMERS[n].length}</span></li>`).join('')}</ul>
+${disclosureBox}`;
+  write('perfumers', page({ title: `Perfumers | ${cfg.siteName}`, desc: 'Browse fragrances by the perfumer who created them.', url: '/perfumers/', body, crumbs: [['Home', '/'], ['Perfumers', '/perfumers/']] }));
 }
 
 // ---- compare pages ----
@@ -1417,7 +1442,7 @@ ${disclosureBox}`;
   write('attack-of-the-clones', page({ title: `Attack of the Clones: Fragrance Dupe Deathmatches | ${cfg.siteName}`, desc: 'Attack of the Clones: famous fragrances and their top clones, ranked from worst to best with closeness percentages.', url: '/attack-of-the-clones/', body, crumbs: [['Home', '/'], ['Latest', '/guides/'], ['Attack of the Clones', '/attack-of-the-clones/']] }));
 }
 // ---- sitemap, robots, headers ----
-const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/attack-of-the-clones/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/notes/', ...NOTE_PAGES.map(([k]) => `/note/${noteSlug(k)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
+const urls = ['/', ...posts.map((p) => `/${p.slug}/`), '/guides/', '/attack-of-the-clones/', '/database/', ...F.map((f) => `/fragrance/${f.slug}/`), ...houses.map((b) => `/house/${slugify(b)}/`), '/perfumers/', ...perfumerList.map((n) => `/perfumer/${slugify(n)}/`), '/notes/', ...NOTE_PAGES.map(([k]) => `/note/${noteSlug(k)}/`), '/compare/', ...PAIRS.map((p) => `/compare/${pairSlug(BY[p.a], BY[p.b])}/`), '/about/', '/affiliate-disclosure/', '/privacy/'];
 fs.writeFileSync(path.join(root, 'tools', 'og-cards.json'), JSON.stringify(OG_SPECS));
 fs.writeFileSync(path.join(out, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${cfg.domain}${u}</loc><lastmod>${published}</lastmod></url>`).join('\n')}\n</urlset>\n`);
 fs.writeFileSync(path.join(out, 'robots.txt'), `User-agent: *\nAllow: /\n# Filtered and pre-filled tool views are the same page as /database/ and /compare/\nDisallow: /database/?\nDisallow: /compare/?\nSitemap: ${cfg.domain}/sitemap.xml\n`);

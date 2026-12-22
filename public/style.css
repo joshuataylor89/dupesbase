@@ -519,3 +519,6 @@ a.pill-link:hover{background:var(--accent);color:#2E151B}
 .pm-size{opacity:.75;font-weight:500;margin-left:2px}
 .buy a[href*="ecosmetics.com"]{background:#9d174d;border-color:#9d174d;color:#fff}
 .buy a[href*="ecosmetics.com"]:hover{background:#831843;border-color:#831843;color:#fff}
+.perf-index{list-style:none;padding:0;columns:3 220px;gap:24px;margin:20px 0}
+.perf-index li{break-inside:avoid;padding:6px 0;border-bottom:1px solid rgba(0,0,0,.08)}
+.perf-index li span{color:#888;font-size:.85em;margin-left:4px}
