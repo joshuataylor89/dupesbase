@@ -7,7 +7,7 @@
  {
   "original": "Jean Paul Gaultier Ultra Male",
   "clone": "Afnan 9PM",
-  "pct": 93
+  "pct": 92
  },
  {
   "original": "Paco Rabanne 1 Million Elixir",
@@ -2124,7 +2124,7 @@
  },
  {
   "original": "Jean Paul Gaultier Le Male Elixir Absolu",
-  "clone": "Afnan 9pm Elixir",
+  "clone": "Afnan 9PM Elixir",
   "pct": 88,
   "source": {
    "name": "Chaos Fragrances: Jean Paul Gaultier Le Male Elixir Absolu clones (estimated scent match, Dec 2026; not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
@@ -3258,7 +3258,7 @@
  },
  {
   "original": "Yves Saint Laurent Y EDP",
-  "clone": "Afnan 9am Dive",
+  "clone": "Afnan 9AM Dive",
   "pct": 70,
   "source": {
    "name": "Chaos Fragrances: Yves Saint Laurent Y EDP clones (estimated scent match, Dec 2026; not our testing)",
@@ -4500,7 +4500,7 @@
  },
  {
   "original": "Carolina Herrera Bad Boy Cobalt",
-  "clone": "Afnan 9am Dive",
+  "clone": "Afnan 9AM Dive",
   "pct": 30,
   "source": {
    "name": "Chaos Fragrances: Carolina Herrera Bad Boy Cobalt clones (estimated scent match, Dec 2026; not our testing)",
@@ -5202,7 +5202,7 @@
  },
  {
   "original": "Giorgio Armani Stronger With You Absolutely",
-  "clone": "Afnan 9pm Elixir",
+  "clone": "Afnan 9PM Elixir",
   "pct": 72,
   "source": {
    "name": "Chaos Fragrances: Giorgio Armani Stronger With You Absolutely clones (estimated scent match, Dec 2026; not our testing)",
@@ -7353,8 +7353,8 @@
  },
  {
   "original": "Chanel Bleu De Chanel EDP",
-  "clone": "Afnan 9am Dive",
-  "pct": 86,
+  "clone": "Afnan 9AM Dive",
+  "pct": 82,
   "source": {
    "name": "Community dupe list supplied to DupesBase (not our testing) · match % from a clone spreadsheet supplied to DupesBase (not our testing)",
    "url": ""
@@ -12096,8 +12096,8 @@
  },
  {
   "original": "Yves Saint Laurent Y EDT",
-  "clone": "Afnan 9am Dive",
-  "pct": null,
+  "clone": "Afnan 9AM Dive",
+  "pct": 82,
   "source": {
    "name": "Parfumo community \"smells similar\" (top suggestion; not our testing)",
    "url": ""
@@ -20025,7 +20025,7 @@
  },
  {
   "original": "Maison Francis Kurkdjian Aqua Universalis",
-  "clone": "Afnan 9am",
+  "clone": "Afnan 9AM",
   "pct": 85,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase (reported match; not our testing)",
@@ -24464,6 +24464,348 @@
   "original": "Sabrina Carpenter Sweet Tooth Lemon Pie",
   "clone": "Lattafa Victoria",
   "pct": 78,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Viktor & Rolf Bonbon",
+  "clone": "Armaf Bon Bon",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Viktor & Rolf Bonbon",
+  "clone": "Oil Perfumery Impression of Viktor & Rolf - Bonbon",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Viktor & Rolf Bonbon",
+  "clone": "FM World 440",
+  "pct": 85,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Viktor & Rolf Bonbon",
+  "clone": "The Essence Vault Ref 143",
+  "pct": 80,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Viktor & Rolf Bonbon",
+  "clone": "Escada Magnetism",
+  "pct": 76,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme La Nuit Trésor",
+  "clone": "Lancôme La Nuit Trésor à la Folie",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme La Nuit Trésor à la Folie",
+  "clone": "Armaf Mystique",
+  "pct": 85,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme La Nuit Trésor à la Folie",
+  "clone": "The Dua Brand Midnight Rendezvous à la Folie",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lancôme La Nuit Trésor à la Folie",
+  "clone": "Oil Perfumery Impression of Lancôme - La Nuit Trésor à la Folie",
+  "pct": 88,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Akro Bake",
+  "clone": "Lattafa Victoria",
+  "pct": 86,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Akro Bake",
+  "clone": "Dolce&Gabbana Devotion",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Akro Bake",
+  "clone": "Oil Perfumery Impression of Akro - Bake",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lush Chelsea Morning",
+  "clone": "Akro Bake",
+  "pct": 76,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Lush Chelsea Morning",
+  "clone": "Theodoros Kalotinis Lemon Tart",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Britney Spears Private Show",
+  "clone": "Sabrina Carpenter Sweet Tooth Me Espresso",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Britney Spears Private Show",
+  "clone": "Bath & Body Works Midnight Amber Glow",
+  "pct": 76,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Victoria's Secret Bare Vanilla",
+  "clone": "Phlur Vanilla Skin",
+  "pct": 84,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Victoria's Secret Bare Vanilla",
+  "clone": "Khadlaj Empire Victor",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Victoria's Secret Bare Vanilla",
+  "clone": "Bath & Body Works Bonfire Bash",
+  "pct": 78,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Victoria's Secret Bare Vanilla",
+  "clone": "Sabrina Carpenter Sweet Tooth",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Tom Ford Lost Cherry",
+  "clone": "Snif Tart Deco",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Snif Tart Deco",
+  "clone": "Fine'ry Not Another Cherry",
+  "pct": 85,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Snif Tart Deco",
+  "clone": "Maison Alhambra Lovely Cherie",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Snif Tart Deco",
+  "clone": "Bath & Body Works Sweetheart Cherry",
+  "pct": 76,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Clean Reserve Whipped Cherry",
+  "clone": "Ariana Grande Cloud Pink",
+  "pct": 76,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Clean Reserve Whipped Cherry",
+  "clone": "Fine'ry Not Another Cherry",
+  "pct": 74,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Gold Star Fragrances STME# Perfume Oil",
+  "clone": "Al Rehab French Coffee",
+  "pct": 78,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Gold Star Fragrances STME# Perfume Oil",
+  "clone": "Theodoros Kalotinis Coffee Addict",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Al Rehab French Coffee",
+  "clone": "Theodoros Kalotinis Coffee Addict",
+  "pct": 82,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Al Rehab French Coffee",
+  "clone": "Lattafa Khamrah Qahwa",
+  "pct": 72,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Theodoros Kalotinis Coffee Addict",
+  "clone": "Oil Perfumery Impression of Theodoros Kalotinis - Coffee Addict",
+  "pct": 90,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Maison Francis Kurkdjian Aqua Vitae Forte",
+  "clone": "Afnan 9AM",
+  "pct": 75,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Giorgio Armani My Way",
+  "clone": "Afnan 9AM Pour Femme",
+  "pct": 78,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Ramon Monegal Flamenco",
+  "clone": "Afnan 9PM Pour Femme",
+  "pct": 85,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Creed Aventus Absolu",
+  "clone": "Afnan 9PM Rebel",
+  "pct": 80,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Maison Francis Kurkdjian Baccarat Rouge 540",
+  "clone": "Afnan 9PM Rebel",
+  "pct": 80,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Azzaro Forever Wanted Elixir",
+  "clone": "Afnan 9PM Night Out",
+  "pct": 70,
+  "source": {
+   "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
+   "url": ""
+  }
+ },
+ {
+  "original": "Jean Paul Gaultier Le Beau",
+  "clone": "Afnan 9PM Night Out",
+  "pct": 70,
   "source": {
    "name": "Clone spreadsheet supplied to DupesBase by the site owner (reported match)",
    "url": ""

@@ -377,17 +377,17 @@
   "tier": "Under $50",
   "top": [
    "Apple",
-   "Bergamot",
    "Cinnamon",
-   "Wild lavender"
+   "Wild Lavender",
+   "Bergamot"
   ],
   "heart": [
-   "Orange blossom",
-   "Carnation"
+   "Orange Blossom",
+   "Lily-of-the-Valley"
   ],
   "base": [
    "Vanilla",
-   "Tonka bean",
+   "Tonka Bean",
    "Amber",
    "Patchouli"
   ],
@@ -411,8 +411,8 @@
    "url": "https://www.dubai-aroma.co.za/blogs/news/9pm-by-afnan-review-south-africa"
   },
   "source": {
-   "name": "Vivir: Afnan 9PM",
-   "url": "https://vivir.com/article/afnan-9pm"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "aliases": [
    "Afnan 9 PM",
@@ -422,8 +422,9 @@
    "name": "Afnan official store",
    "url": "https://afnan.com/products/9-pm"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (2–3h)",
+  "longevity": "8–10+ hours",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
  },
  {
   "name": "Asad",
@@ -36314,29 +36315,29 @@
   "projection": "Moderate-Strong (2–2.5 hrs)"
  },
  {
-  "name": "9pm Elixir",
+  "name": "9PM Elixir",
   "brand": "Afnan",
   "role": "alternative",
   "year": 2025,
   "concentration": "Extrait",
-  "gender": "Unisex",
+  "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
+   "Cardamom",
    "Nutmeg",
-   "Elemi",
-   "Cardamom"
+   "Elemi"
   ],
   "heart": [
-   "Pimento",
    "Lavandin",
-   "Leather"
+   "Leather",
+   "Pimento"
   ],
   "base": [
-   "Cistus",
+   "Vanilla",
    "Labdanum",
    "Patchouli",
-   "Vanilla"
+   "Cistus"
   ],
   "accords": [
    "Sweet",
@@ -36346,17 +36347,17 @@
    "Gourmand"
   ],
   "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Afnan Perfumes 9pm Elixir",
-   "url": "https://www.chaosfragrances.com/products/9pm-elixir"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "FragranceHub",
    "url": "https://www.fragrancehub.co.uk/products/afnan-9pm-elixir-extrait-de-parfum-100ml"
   },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "projection": "Strong",
+  "longevity": "9–11 hours"
  },
  {
   "name": "Absolute Power",
@@ -41565,29 +41566,29 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "9am Dive",
+  "name": "9AM Dive",
   "brand": "Afnan",
   "role": "alternative",
   "year": 2022,
   "concentration": "EDP",
-  "gender": "Unisex",
+  "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Mint",
-   "Blackcurrant",
    "Lemon",
+   "Mint",
+   "Black Currant",
    "Pink Pepper"
   ],
   "heart": [
    "Apple",
-   "Cedar",
-   "Frankincense"
+   "Incense",
+   "Cedar"
   ],
   "base": [
-   "Patchouli",
    "Ginger",
    "Sandalwood",
+   "Patchouli",
    "Jasmine"
   ],
   "accords": [
@@ -41601,9 +41602,9 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed on Parfumo, where it is part of the 9am / 9pm collection and is marked as appearing to be discontinued.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Parfumo: 9am Dive by Afnan Perfumes",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "seasonSource": "FragranceX",
@@ -41611,8 +41612,8 @@
    "name": "FragranceHub",
    "url": "https://www.fragrancehub.co.uk/products/afnan-9am-dive-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate–Strong",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Chroma",
@@ -42947,12 +42948,12 @@
   "longevity": "8–10 hours"
  },
  {
-  "name": "9pm Night Out",
+  "name": "9PM Night Out",
   "brand": "Afnan",
   "role": "alternative",
   "year": 2026,
   "concentration": "Extrait",
-  "gender": "Men",
+  "gender": "Unisex",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
@@ -42963,31 +42964,31 @@
    "Lavender"
   ],
   "heart": [
-   "Cardamom",
-   "Mahonial",
-   "Cedar",
    "Toffee",
-   "Suede"
+   "Cardamom",
+   "Suede",
+   "Cedar",
+   "Mahonial"
   ],
   "base": [
+   "Tonka Bean",
    "Akigalawood",
    "Ambrofix",
-   "Patchouli",
-   "Tonka Bean"
+   "Patchouli"
   ],
   "accords": [],
   "season": [],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Afnan Perfumes 9pm Night Out",
-   "url": "https://www.chaosfragrances.com/products/afnan-9pm-night-out"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/afnan-9pm-night-out-extrait-parfum"
   },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "projection": "Strong",
+  "longevity": "8–12 hours"
  },
  {
   "name": "H24",
@@ -53115,7 +53116,7 @@
   "projection": "Moderate (1.5–2 hrs)"
  },
  {
-  "name": "9am",
+  "name": "9AM",
   "brand": "Afnan",
   "role": "alternative",
   "year": 2019,
@@ -53124,8 +53125,8 @@
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Lemon",
    "Mandarin Orange",
+   "Citron",
    "Cardamom",
    "Pink Pepper"
   ],
@@ -53136,10 +53137,10 @@
    "Rose"
   ],
   "base": [
-   "Musk",
-   "Moss",
    "Cedar",
-   "Patchouli"
+   "Moss",
+   "Patchouli",
+   "Musk"
   ],
   "accords": [
    "Citrus",
@@ -53149,19 +53150,19 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Afnan 9 Am EDP",
-   "url": "https://www.chaosfragrances.com/products/afnan-9-am-edp"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "longevity": "6–8 hours",
+  "longevity": "5–6 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1–2h)"
  },
  {
   "name": "Amber Arabia Oud",
@@ -131279,22 +131280,24 @@
   "role": "alternative",
   "year": 2024,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Apple",
-   "Mandarin",
-   "Bergamot"
+   "Pineapple",
+   "Granny Smith Apple",
+   "Mandarin"
   ],
   "heart": [
-   "Nutmeg",
-   "Cinnamon"
+   "Cedarwood",
+   "Oakmoss",
+   "Vanilla"
   ],
   "base": [
-   "Amber",
-   "Vanilla",
-   "Cedarwood"
+   "Caramel",
+   "Dry Woods",
+   "Ambergris",
+   "Musk"
   ],
   "accords": [
    "Amber",
@@ -131304,19 +131307,19 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "6–8 hours",
+  "longevity": "10–12 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/afnan-9pm-rebel-edp"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Beast Mode"
  },
  {
   "name": "Nuke 2.0",
@@ -142340,22 +142343,18 @@
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Orange",
-   "Raspberry",
-   "Apple",
-   "Violet"
+   "Mandarin Orange",
+   "Bergamot",
+   "Grapefruit"
   ],
   "heart": [
-   "Rose",
-   "Peony",
-   "Iris",
-   "Jasmine"
+   "Raspberry",
+   "Black Currant"
   ],
   "base": [
-   "Cypress",
+   "Musk",
    "Amber",
-   "Cedar",
-   "Pine"
+   "Orange"
   ],
   "accords": [
    "Amber",
@@ -142365,19 +142364,19 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "6–8 hours",
+  "longevity": "6–7 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/afnan-9am-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate"
  },
  {
   "name": "Supremacy Purple",
@@ -157003,35 +157002,387 @@
   "name": "Bonbon",
   "brand": "Viktor & Rolf",
   "role": "original",
-  "year": "",
-  "concentration": "",
+  "year": 2014,
+  "concentration": "EDP",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Orange",
+   "Peach"
+  ],
+  "heart": [
+   "Caramel",
+   "Orange Blossom",
+   "Jasmine"
+  ],
+  "base": [
+   "Amber",
+   "Sandalwood",
+   "Cedar",
+   "Guaiac Wood"
+  ],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Cécile Matton & Serge Majoullier",
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
  },
  {
   "name": "La Nuit Trésor à la Folie",
   "brand": "Lancôme",
   "role": "original",
-  "year": "",
-  "concentration": "",
+  "year": 2018,
+  "concentration": "EDP",
   "gender": "",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Red Currant",
+   "Pink Pepper",
+   "Pear",
+   "Bergamot"
+  ],
+  "heart": [
+   "Damask Rose",
+   "Violet",
+   "Peony",
+   "Jasmine"
+  ],
+  "base": [
+   "Bourbon Vanilla",
+   "Benzoin",
+   "Tonka Bean",
+   "Patchouli",
+   "Woody Notes",
+   "Ambroxan",
+   "Nutmeg"
+  ],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Christophe Raynaud, Amandine Clerc-Marie & Honorine Blanc",
+  "projection": "Strong (2–3 hrs)",
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
  },
  {
   "name": "Bake",
   "brand": "Akro",
+  "role": "original",
+  "year": 2023,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Italian Lemon Zest",
+   "Caribbean Rum"
+  ],
+  "heart": [
+   "Chantilly Cream",
+   "Praliné"
+  ],
+  "base": [
+   "Bourbon Vanilla",
+   "Brown Sugar"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Olivier Cresp",
+  "projection": "Moderate (1–2 hrs)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Chelsea Morning",
+  "brand": "Lush",
+  "role": "original",
+  "year": 2024,
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Lemon Myrtle",
+   "Bergamot",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Butterscotch",
+   "Caramel",
+   "Fenugreek"
+  ],
+  "base": [
+   "Tonka Bean Absolute",
+   "Vanilla Absolute",
+   "Musk",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Emma Vincent",
+  "projection": "Moderate to Strong (2–4 hrs)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Private Show",
+  "brand": "Britney Spears",
+  "role": "alternative",
+  "year": 2016,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Whipped Cream",
+   "Coffee",
+   "Nectarine",
+   "Clementine"
+  ],
+  "heart": [
+   "Dulce de Leche",
+   "Jasmine Sambac",
+   "Orange Blossom"
+  ],
+  "base": [
+   "Amber",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Caroline Sabas",
+  "projection": "Soft to Moderate (~1 hr)",
+  "longevity": "4–6 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Bare Vanilla",
+  "brand": "Victoria's Secret",
+  "role": "alternative",
+  "year": 2018,
+  "concentration": "Body Mist",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Whipped Vanilla"
+  ],
+  "heart": [
+   "Soft Cashmere (Cashmeran)"
+  ],
+  "base": [
+   "Amber",
+   "Soft Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Victoria's Secret In-House",
+  "projection": "Soft to Moderate (1–2 hrs)",
+  "longevity": "4–6 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Tart Deco",
+  "brand": "Snif",
+  "role": "alternative",
+  "year": 2022,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Black Cherry",
+   "Raspberry"
+  ],
+  "heart": [
+   "Rose",
+   "Jasmine",
+   "Mimosa"
+  ],
+  "base": [
+   "Birchwood",
+   "Vanilla",
+   "Vetiver"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Patricia Choux",
+  "projection": "Intimate to Moderate (1–2 hrs)",
+  "longevity": "3–5 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Whipped Cherry",
+  "brand": "Clean Reserve",
+  "role": "alternative",
+  "year": 2024,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Wild Cherry",
+   "Pineapple",
+   "Coconut Water",
+   "Orange Zest"
+  ],
+  "heart": [
+   "Almond Blossom",
+   "Praliné",
+   "Mimosa",
+   "Osmanthus"
+  ],
+  "base": [
+   "Vanilla Cream",
+   "Cedarwood",
+   "Musk",
+   "Sandalwood"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Clean Beauty Collective",
+  "projection": "Soft to Moderate (1–2 hrs)",
+  "longevity": "4–6 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "STME# Perfume Oil",
+  "brand": "Gold Star Fragrances",
+  "role": "alternative",
+  "year": 2024,
+  "concentration": "Perfume Oil",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Espresso Bean",
+   "Cocoa Powder",
+   "Night-Blooming Jasmine",
+   "Cappuccino"
+  ],
+  "heart": [
+   "Biscotti",
+   "Whipped Cream",
+   "Vanilla Orchid"
+  ],
+  "base": [
+   "Caramel Drizzle",
+   "Sugared Amber",
+   "Madagascar Vanilla"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Gold Star Fragrances (NY)",
+  "projection": "Soft to Moderate",
+  "longevity": "7–10 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "French Coffee",
+  "brand": "Al Rehab",
+  "role": "alternative",
+  "year": 2018,
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Roasted Coffee",
+   "Caramel"
+  ],
+  "heart": [
+   "Milk",
+   "Cappuccino Foam",
+   "Cocoa"
+  ],
+  "base": [
+   "Vanilla",
+   "Musk",
+   "Hint of Cinnamon"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Al-Rehab",
+  "projection": "Strong (2–3 hours)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Coffee Addict",
+  "brand": "Theodoros Kalotinis",
+  "role": "alternative",
+  "year": 2021,
+  "concentration": "EDP",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Freshly Roasted Arabica Coffee"
+  ],
+  "heart": [
+   "Caramel",
+   "Cocoa"
+  ],
+  "base": [
+   "Vanilla"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Theodoros Kalotinis",
+  "projection": "Moderate",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Bon Bon",
+  "brand": "Armaf",
   "role": "alternative",
   "year": "",
   "concentration": "",
@@ -157045,8 +157396,229 @@
   "season": []
  },
  {
-  "name": "Chelsea Morning",
-  "brand": "Lush",
+  "name": "Impression of Viktor & Rolf - Bonbon",
+  "brand": "Oil Perfumery",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "440",
+  "brand": "FM World",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": [],
+  "aliases": [
+   "Pure Royal 829",
+   "FM World #440"
+  ]
+ },
+ {
+  "name": "Ref 143",
+  "brand": "The Essence Vault",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Midnight Rendezvous à la Folie",
+  "brand": "The Dua Brand",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Impression of Lancôme - La Nuit Trésor à la Folie",
+  "brand": "Oil Perfumery",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Impression of Akro - Bake",
+  "brand": "Oil Perfumery",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Lemon Tart",
+  "brand": "Theodoros Kalotinis",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Midnight Amber Glow",
+  "brand": "Bath & Body Works",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Vanilla Skin",
+  "brand": "Phlur",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Bonfire Bash",
+  "brand": "Bath & Body Works",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Sweetheart Cherry",
+  "brand": "Bath & Body Works",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Impression of Theodoros Kalotinis - Coffee Addict",
+  "brand": "Oil Perfumery",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "9PM Pour Femme",
+  "brand": "Afnan",
+  "role": "alternative",
+  "year": "",
+  "concentration": "EDP",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Raspberry",
+   "Violet",
+   "Apple",
+   "Orange"
+  ],
+  "heart": [
+   "Rose",
+   "Peony",
+   "Iris",
+   "Jasmine"
+  ],
+  "base": [
+   "Pine",
+   "Cypress",
+   "Amber",
+   "Cedar"
+  ],
+  "accords": [],
+  "season": [],
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
+  "projection": "Strong",
+  "longevity": "8–10 hours"
+ },
+ {
+  "name": "Aqua Vitae Forte",
+  "brand": "Maison Francis Kurkdjian",
   "role": "original",
   "year": "",
   "concentration": "",
@@ -157060,99 +157632,9 @@
   "season": []
  },
  {
-  "name": "Private Show",
-  "brand": "Britney Spears",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "Bare Vanilla",
-  "brand": "Victoria's Secret",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "Tart Deco",
-  "brand": "Snif",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "Whipped Cherry",
-  "brand": "Clean Reserve",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "STME# Perfume Oil",
-  "brand": "Gold Star Fragrances",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "French Coffee",
-  "brand": "Al Rehab",
-  "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "Coffee Addict",
-  "brand": "Theodoros Kalotinis",
-  "role": "alternative",
+  "name": "Flamenco",
+  "brand": "Ramon Monegal",
+  "role": "original",
   "year": "",
   "concentration": "",
   "gender": "",
