@@ -28934,19 +28934,19 @@
   "tier": "Not rated",
   "top": [
    "Apple",
-   "Pink grapefruit",
-   "Orange"
+   "Orange",
+   "Pink Grapefruit"
   ],
   "heart": [
+   "Rose",
    "Violet",
-   "Jasmine",
    "Peony",
-   "Rose"
+   "Jasmine"
   ],
   "base": [
    "Musk",
-   "Sandalwood",
-   "Cedar"
+   "Cedar",
+   "Sandalwood"
   ],
   "accords": [
    "Fresh",
@@ -28956,13 +28956,13 @@
    "Sweet"
   ],
   "season": [],
-  "notesNote": "Notes as listed on Parfumo.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Parfumo: Applejuice Zara Day Collection: 05 - Applejuice Zara 2012 Eau de Toilette",
-   "url": "https://www.parfumo.com/Perfumes/Zara/applejuice-zara-day-collection-05-applejuice-eau-de-toilette"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "3–4 hours"
+  "projection": "Soft (1–2 hrs)",
+  "longevity": "3–5 hours"
  },
  {
   "name": "Un Jardin Sur Le Nil",
@@ -29130,13 +29130,13 @@
    "Bergamot"
   ],
   "heart": [
-   "Orange blossom",
    "Tuberose",
-   "Jasmine"
+   "Jasmine",
+   "Orange Blossom"
   ],
   "base": [
    "Vanilla",
-   "Cedarwood"
+   "Cedar"
   ],
   "accords": [
    "Floral",
@@ -29146,13 +29146,13 @@
    "Citrus"
   ],
   "season": [],
-  "notesNote": "Notes as listed on Parfumo.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Parfumo: Sublime Epoque Zara 2021",
-   "url": "https://www.parfumo.com/Perfumes/Zara/sublime-epoque"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "6–8 hours"
  },
  {
   "name": "Cheirosa '68",
@@ -29463,14 +29463,26 @@
   "name": "Nude Bouquet",
   "brand": "Zara",
   "role": "alternative",
-  "year": 2025,
+  "year": 2017,
   "concentration": "",
   "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cherry",
+   "Bergamot",
+   "Lotus",
+   "Mandarin"
+  ],
+  "heart": [
+   "Peony",
+   "Honeysuckle"
+  ],
+  "base": [
+   "Vanilla",
+   "Sandalwood",
+   "White Musk"
+  ],
   "accords": [
    "Floral",
    "Fresh",
@@ -29478,7 +29490,7 @@
    "Aquatic"
   ],
   "season": [],
-  "notesNote": "Parfumo lists these notes without top, heart and base layers, so they are shown as one list.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "flat": [
    "Bergamot",
    "Cardamom",
@@ -29487,11 +29499,11 @@
    "Sandalwood"
   ],
   "source": {
-   "name": "Parfumo: Nude Bouquet Zara",
-   "url": "https://www.parfumo.com/Perfumes/Zara/nude-bouquet"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (1.5 hrs)",
+  "longevity": "4–5 hours"
  },
  {
   "name": "Rosie",
@@ -95575,19 +95587,23 @@
   "name": "Lisboa",
   "brand": "Zara",
   "role": "alternative",
-  "year": 2022,
+  "year": 2014,
   "concentration": "",
-  "gender": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
   "top": [
-   "Lemon"
+   "Lemon",
+   "Grapefruit",
+   "Orange"
   ],
   "heart": [
-   "Jasmine"
+   "Jasmine",
+   "Green Notes"
   ],
   "base": [
-   "Musk"
+   "White Musk",
+   "Woody Notes"
   ],
   "accords": [],
   "season": [],
@@ -95596,8 +95612,8 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "4–5 hours"
  },
  {
   "name": "G Eau Bronze",
@@ -96742,19 +96758,28 @@
   "name": "Energetically New York",
   "brand": "Zara",
   "role": "alternative",
-  "year": 2021,
+  "year": 2019,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom"
+  ],
+  "heart": [
+   "Jasmine",
+   "Iris",
+   "Papyrus"
+  ],
+  "base": [
+   "Sandalwood",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -96766,8 +96791,9 @@
    "Jasmine",
    "Sandalwood"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate to Strong (3+ hrs)",
+  "longevity": "6–8 hours",
+  "perfumer": "Jo Malone CBE"
  },
  {
   "name": "Santal Supreme",
@@ -97050,17 +97076,23 @@
   "role": "alternative",
   "year": 2020,
   "concentration": "",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
   "top": [
+   "Carnation",
+   "Jasmine",
    "Rose"
   ],
   "heart": [
-   "Amber"
+   "Damask Rose",
+   "Caramel",
+   "Coffee"
   ],
   "base": [
-   "Vanila"
+   "Vanilla",
+   "Amber",
+   "White Musk"
   ],
   "accords": [],
   "season": [],
@@ -97069,8 +97101,8 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (3+ hrs)",
+  "longevity": "8–11 hours"
  },
  {
   "name": "Amen Pure Havane",
@@ -97190,7 +97222,7 @@
   "role": "alternative",
   "year": 2020,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
@@ -97214,8 +97246,8 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (3+ hrs)",
+  "longevity": "7–9 hours"
  },
  {
   "name": "Manege Rouge",
@@ -99546,19 +99578,36 @@
   "name": "Gardenia",
   "brand": "Zara",
   "role": "alternative",
-  "year": 2021,
+  "year": 2017,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Raspberry",
+   "Bergamot",
+   "Lemon",
+   "Tangerine",
+   "Peach"
+  ],
+  "heart": [
+   "Jasmine",
+   "White Flowers",
+   "Gardenia"
+  ],
+  "base": [
+   "Vanilla",
+   "Coffee",
+   "Patchouli",
+   "Cashmere Wood",
+   "Cedar",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -99570,8 +99619,8 @@
    "Coffee",
    "Vanilla"
   ],
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours"
  },
  {
   "name": "Black Opium",
@@ -99727,17 +99776,28 @@
   "role": "alternative",
   "year": 2021,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Bergamot"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Jasmine",
+   "Lavender"
+  ],
+  "base": [
+   "Madagascar Vanilla",
+   "Amber",
+   "Musk"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -99749,8 +99809,8 @@
    "Orange blossom",
    "Vanilla"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Strong (3 hrs)",
+  "longevity": "7–9 hours"
  },
  {
   "name": "Saint Laurent",
@@ -100201,18 +100261,19 @@
   "role": "alternative",
   "year": 2020,
   "concentration": "",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
   "top": [
    "Praline"
   ],
   "heart": [
-   "Jasmine"
+   "Jasmine Sambac"
   ],
   "base": [
    "Sandalwood",
-   "Amber"
+   "Tonka Bean",
+   "Vanilla"
   ],
   "accords": [],
   "season": [],
@@ -100221,7 +100282,7 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
+  "projection": "Moderate (2–3 hrs)",
   "longevity": "6–8 hours"
  },
  {
@@ -126967,22 +127028,26 @@
   "role": "alternative",
   "year": 2023,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
    "Saffron",
    "Bitter Orange",
-   "Coriander"
+   "Spices",
+   "Bergamot"
   ],
   "heart": [
    "Praline",
-   "Jasmine"
+   "Jasmine",
+   "Vanilla Flower",
+   "Patchouli"
   ],
   "base": [
-   "Woody Notes",
    "Amber",
-   "Musk"
+   "Oakmoss",
+   "Sandalwood",
+   "Tonka Bean"
   ],
   "accords": [],
   "season": [],
@@ -126991,8 +127056,8 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (3+ hrs)",
+  "longevity": "8–10 hours"
  },
  {
   "name": "A La Rose",
@@ -130558,21 +130623,22 @@
   "role": "alternative",
   "year": 2023,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
-   "Orange",
-   "Incense"
+   "Incense",
+   "Orange"
   ],
   "heart": [
    "Cinnamon",
    "Tonka Bean",
-   "Chocolate"
+   "Orris"
   ],
   "base": [
    "Cedar",
-   "Iris"
+   "Amber",
+   "Vanilla"
   ],
   "accords": [],
   "season": [],
@@ -130581,8 +130647,9 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "6–8 hours",
+  "perfumer": "Benoist Lapouza"
  },
  {
   "name": "Woody Chestnut",
@@ -131217,31 +131284,32 @@
   "role": "alternative",
   "year": 2023,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
    "Bergamot",
-   "Ginger"
+   "Ginger",
+   "Mandarin Orange"
   ],
   "heart": [
-   "Mandarin Orange",
    "Orange Blossom",
-   "Cassis"
+   "Blackcurrant"
   ],
   "base": [
-   "Musk",
-   "Amber"
+   "Amber",
+   "Musk"
   ],
   "accords": [],
   "season": [],
-  "notesNote": "Notes as listed on a Fragrantica page supplied to DupesBase.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica listing supplied to DupesBase",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4.5–6 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "5–7 hours",
+  "perfumer": "Mylène Alran"
  },
  {
   "name": "La Nuit",
@@ -132267,14 +132335,23 @@
   "name": "Rich Warm Addictive",
   "brand": "Zara",
   "role": "alternative",
-  "year": 2021,
+  "year": 2016,
   "concentration": "",
-  "gender": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Rum",
+   "White Peony"
+  ],
+  "heart": [
+   "Bourbon Vanilla",
+   "Coconut"
+  ],
+  "base": [
+   "Tobacco",
+   "Honey"
+  ],
   "accords": [],
   "season": [],
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
@@ -132289,7 +132366,7 @@
    "Sandalwood",
    "Cedar"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "projection": "Moderate to Strong (2–3 hrs)",
   "longevity": "6–8 hours"
  },
  {
@@ -148660,17 +148737,25 @@
   "role": "alternative",
   "year": 2021,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Women",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot"
+  ],
+  "heart": [
+   "Turkish Rose"
+  ],
+  "base": [
+   "Musk",
+   "Oud",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -148682,8 +148767,9 @@
    "Rose",
    "Musk"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "6–8 hours",
+  "perfumer": "Jo Malone CBE"
  },
  {
   "name": "Ebony Wood",
@@ -148691,17 +148777,27 @@
   "role": "alternative",
   "year": 2019,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Pink Pepper",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Clove",
+   "Cypriol"
+  ],
+  "base": [
+   "Ebony Wood",
+   "Guaiac Wood",
+   "Amber"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -148716,8 +148812,9 @@
    "Patchouli",
    "Vetiver"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "perfumer": "Jo Malone CBE"
  },
  {
   "name": "Lys 41",
@@ -148947,17 +149044,29 @@
   "role": "alternative",
   "year": 2021,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bergamot",
+   "Lemon",
+   "Pineapple",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Bamboo",
+   "Leather"
+  ],
+  "base": [
+   "Papyrus",
+   "Patchouli",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -148972,8 +149081,9 @@
    "Patchouli",
    "Leather"
   ],
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Vibrant Leather Oud",
@@ -149187,17 +149297,26 @@
   "role": "alternative",
   "year": 2022,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Bitter Orange",
+   "Saffron"
+  ],
+  "heart": [
+   "Praline",
+   "Amber"
+  ],
+  "base": [
+   "Evernyl",
+   "Cedar"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -149209,8 +149328,8 @@
    "Amber",
    "Evernyl"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Strong (3 hrs)",
+  "longevity": "7–9 hours"
  },
  {
   "name": "For Him Black Edition",
@@ -149218,17 +149337,28 @@
   "role": "alternative",
   "year": 2016,
   "concentration": "EDT",
-  "gender": "",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Cardamom",
+   "Grapefruit"
+  ],
+  "heart": [
+   "Lavender",
+   "Orange Blossom",
+   "Nutmeg"
+  ],
+  "base": [
+   "Cedar",
+   "Amber",
+   "Tonka Bean"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Key notes named in Zara's official product description.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Zara official store",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -149240,8 +149370,8 @@
    "Orange blossom",
    "Cedar"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours"
  },
  {
   "name": "Tob/01 Tabac-Treasure",
@@ -150008,16 +150138,16 @@
   "size": "30 / 150 ml",
   "tier": "Not rated",
   "top": [
-   "Dark Cherry",
+   "Sour Black Cherry",
    "Pink Freesia"
   ],
   "heart": [
-   "Praline",
-   "Cherry Blossom"
+   "Cherry Blossom",
+   "Praline"
   ],
   "base": [
    "Red Amber",
-   "Cedarwood"
+   "Blonde Cedar"
   ],
   "accords": [
    "Amber",
@@ -150027,9 +150157,9 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "longevity": "6–8 hours",
@@ -150039,7 +150169,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (2–3 hrs)",
+  "perfumer": "Claude Dir"
  },
  {
   "name": "Tobacco & Tonka Bean",
@@ -150050,9 +150181,18 @@
   "gender": "Men",
   "size": "75 / 150 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Anjou Pear",
+   "Mirabelle Plum"
+  ],
+  "heart": [
+   "Coconut",
+   "Tobacco Leaf"
+  ],
+  "base": [
+   "Vanilla",
+   "Tonka Bean"
+  ],
   "accords": [
    "Amber"
   ],
@@ -150060,12 +150200,12 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "6–8 hours",
+  "longevity": "7–9 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
@@ -150079,7 +150219,8 @@
    "Vanilla",
    "Tonka Bean"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "perfumer": "Mane (Gino Percontino)"
  },
  {
   "name": "Neroli Woods",
@@ -150090,9 +150231,23 @@
   "gender": "Unisex",
   "size": "75 / 150 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Leaf",
+   "Neroli",
+   "Coconut Nectar"
+  ],
+  "heart": [
+   "Solar Notes",
+   "Orange Blossom",
+   "Peony",
+   "Frangipani"
+  ],
+  "base": [
+   "Cedar",
+   "Ebony Wood",
+   "Sandalwood",
+   "Amber"
+  ],
   "accords": [
    "Floral",
    "Woody",
@@ -150102,12 +150257,12 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "4–6 hours",
+  "longevity": "5–7 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
@@ -150121,7 +150276,8 @@
    "Sandalwood",
    "Frangipani"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (2 hrs)",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Cypress Cedar",
@@ -150134,15 +150290,21 @@
   "tier": "Not rated",
   "top": [
    "Bitter Orange",
-   "Mint",
-   "Pink Pepper"
+   "Pink Pepper",
+   "Mint"
   ],
   "heart": [
-   "Cedar",
    "Rhubarb",
-   "Floral hints"
+   "Cedar",
+   "Black Pepper"
   ],
-  "base": [],
+  "base": [
+   "Cypress",
+   "Haitian Vetiver",
+   "Moss",
+   "Patchouli",
+   "Musk"
+  ],
   "accords": [
    "Woody",
    "Aromatic"
@@ -150151,19 +150313,20 @@
    "Spring",
    "Fall"
   ],
-  "notesNote": "Notes as listed by MyPerfumeShop.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/banana-republic-cypress-cedar-edp"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "longevity": "4–6 hours",
+  "longevity": "7–9 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "perfumer": "Vincent Kuczinski"
  },
  {
   "name": "Vintage Green",
@@ -150171,24 +150334,24 @@
   "role": "alternative",
   "year": 2017,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
-   "Green Leaves",
    "Bergamot",
+   "Leafy Greens",
    "Mandarin Orange"
   ],
   "heart": [
    "Green Tea",
    "Fig",
-   "Jasmine",
-   "Magnolia"
+   "Magnolia",
+   "Jasmine"
   ],
   "base": [
    "Vetiver",
-   "Musk",
-   "Cedar"
+   "Cedarwood",
+   "Musk"
   ],
   "accords": [],
   "season": [],
@@ -150197,8 +150360,9 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate (2 hrs)",
+  "longevity": "6–8 hours",
+  "perfumer": "Gino Percontino"
  },
  {
   "name": "Oud Silk Mood",
@@ -150242,18 +150406,18 @@
   "role": "alternative",
   "year": 2017,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
    "Plum",
-   "Cardamom",
-   "White Pepper"
+   "White Pepper",
+   "Cardamom"
   ],
   "heart": [
    "Turkish Rose",
-   "Saffron",
-   "Labdanum"
+   "Labdanum",
+   "Saffron"
   ],
   "base": [
    "Agarwood (Oud)",
@@ -150267,8 +150431,9 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Strong (3+ hours)",
+  "longevity": "8–11 hours",
+  "perfumer": "Claude Dir"
  },
  {
   "name": "Linen Vetiver",
@@ -150280,19 +150445,20 @@
   "size": "75 / 150 ml",
   "tier": "Not rated",
   "top": [
-   "Orange",
+   "Bergamot",
    "Petitgrain",
-   "Bergamot"
+   "Cardamom"
   ],
   "heart": [
-   "Vetiver",
-   "Ginger Root",
-   "Iris"
+   "Iris",
+   "Hyacinth",
+   "Water Jasmine"
   ],
   "base": [
-   "Oakmoss",
+   "Haitian Vetiver",
+   "Crystal Moss",
    "Musk",
-   "Guaiac Wood"
+   "Amber"
   ],
   "accords": [
    "Green"
@@ -150301,9 +150467,9 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "seasonSource": "FragranceX",
@@ -150312,8 +150478,9 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "perfumer": "Vincent Kuczinski"
  },
  {
   "name": "Black Walnut",
@@ -150363,17 +150530,18 @@
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Juniper Berry",
-   "Bergamot"
+   "Fig Leaf",
+   "Bergamot",
+   "Nutmeg"
   ],
   "heart": [
-   "Vetiver",
-   "Clary Sage"
+   "Lavender",
+   "Iris",
+   "Juniper"
   ],
   "base": [
-   "Vanilla",
-   "Amber",
-   "Musk"
+   "Leather",
+   "Vetiver"
   ],
   "accords": [
    "Woody",
@@ -150383,9 +150551,9 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "seasonSource": "FragranceX",
@@ -150394,8 +150562,9 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Jean-Marc Chaillan"
  },
  {
   "name": "Slate",
@@ -150449,14 +150618,27 @@
   "gender": "Men",
   "size": "125 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Clementine",
+   "Grapefruit",
+   "Bergamot",
+   "Green Notes"
+  ],
+  "heart": [
+   "Honeysuckle",
+   "Syringa (Mock Orange)",
+   "Ginger"
+  ],
+  "base": [
+   "White Musk",
+   "Ginger",
+   "Woody Notes"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -150470,8 +150652,9 @@
    "Ginger",
    "Musk"
   ],
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Jean-Claude Delville"
  },
  {
   "name": "Grassland",
@@ -150482,9 +150665,24 @@
   "gender": "Unisex",
   "size": "30 / 75 / 150 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Apple",
+   "Pomelo",
+   "Mint",
+   "Bergamot"
+  ],
+  "heart": [
+   "Lavender",
+   "Geranium",
+   "Petitgrain"
+  ],
+  "base": [
+   "Sandalwood",
+   "Patchouli",
+   "Moss",
+   "Vanilla",
+   "Ambergris"
+  ],
   "accords": [
    "Woody",
    "Aromatic"
@@ -150493,9 +150691,9 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "longevity": "6–8 hours",
@@ -150512,7 +150710,8 @@
    "Petitgrain",
    "Ambergris"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (2–3 hrs)",
+  "perfumer": "Mane"
  },
  {
   "name": "Metal Rain",
@@ -150523,14 +150722,29 @@
   "gender": "Unisex",
   "size": "75 / 150 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Blackcurrant",
+   "Violet Leaf",
+   "Lemon",
+   "Basil"
+  ],
+  "heart": [
+   "Green Tea",
+   "Ozonic Notes",
+   "Lavender",
+   "Galbanum"
+  ],
+  "base": [
+   "Sandalwood",
+   "Cashmeran",
+   "White Musk",
+   "Ambroxan"
+  ],
   "accords": [],
   "season": [],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
   "factsSource": {
@@ -150544,8 +150758,9 @@
    "Green tea",
    "Musk"
   ],
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "perfumer": "Gino Percontino"
  },
  {
   "name": "Pure White",
@@ -150553,7 +150768,7 @@
   "role": "alternative",
   "year": 2017,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
@@ -150562,13 +150777,13 @@
    "Bergamot"
   ],
   "heart": [
-   "Violet Leaf",
+   "African Violet Leaf",
    "Jasmine",
    "Lavender"
   ],
   "base": [
+   "White Vetiver",
    "Musk",
-   "Vetiver",
    "Amber"
   ],
   "accords": [],
@@ -150578,8 +150793,9 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Patricia Choux"
  },
  {
   "name": "Peony & Peppercorn",
@@ -150591,16 +150807,17 @@
   "size": "30 / 75 / 150 ml",
   "tier": "Not rated",
   "top": [
-   "Of pink peppercorn",
+   "Pink Pepper",
    "Bergamot"
   ],
   "heart": [
-   "Feature pink peony",
-   "Rose petals"
+   "Pink Peony",
+   "Rose",
+   "Plum"
   ],
   "base": [
-   "Include skin musk",
-   "Cashmere wood"
+   "Cashmere Wood",
+   "Musk"
   ],
   "accords": [
    "Floral"
@@ -150609,10 +150826,10 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by MyPerfumeShop.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/banana-republic-peony-peppercorn-edp"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
@@ -150620,8 +150837,9 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "5–6 hours",
+  "perfumer": "Vincent Kuczinski"
  },
  {
   "name": "Midnight Hour",
@@ -150629,25 +150847,24 @@
   "role": "alternative",
   "year": 2022,
   "concentration": "",
-  "gender": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [
    "Mango",
-   "Green Leaves",
-   "Ginger"
+   "Ginger",
+   "Green Leaves"
   ],
   "heart": [
-   "Pink Pepper",
    "Star Anise",
-   "Geranium",
-   "Hedione"
+   "Hedione",
+   "Geranium"
   ],
   "base": [
-   "Leather",
+   "Suede",
    "Agarwood (Oud)",
-   "Musk",
-   "Indonesian Patchouli Leaf"
+   "Patchouli",
+   "Musk"
   ],
   "accords": [],
   "season": [],
@@ -150656,8 +150873,9 @@
    "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "perfumer": "Christelle Laprade"
  },
  {
   "name": "Carnal Flower",
@@ -150710,21 +150928,21 @@
   "size": "75 ml",
   "tier": "Not rated",
   "top": [
-   "Bergamot",
-   "Grapefruit",
-   "Pink Pepper"
+   "Blackcurrant",
+   "Ginger",
+   "Green Apple"
   ],
   "heart": [
    "Tuberose",
-   "Jasmine",
-   "Orange Blossom",
-   "Gardenia"
+   "Jasmine Sambac",
+   "Frangipani",
+   "Peony"
   ],
   "base": [
    "Vanilla",
-   "Musk",
-   "Sandalwood",
-   "Amber"
+   "Ambroxan",
+   "Praline",
+   "Sandalwood"
   ],
   "accords": [
    "Floral"
@@ -150733,19 +150951,20 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by FragranceX.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceX",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "6–8 hours",
+  "longevity": "8–10 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Strong (3 hrs)",
+  "perfumer": "Christelle Laprade"
  },
  {
   "name": "Gardenia & Cardamom",
@@ -150756,9 +150975,22 @@
   "gender": "Unisex",
   "size": "75 / 150 ml",
   "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
+  "top": [
+   "Mandarin Orange",
+   "Gardenia"
+  ],
+  "heart": [
+   "Tuberose",
+   "Cardamom",
+   "Jasmine",
+   "Magnolia",
+   "Ylang-Ylang",
+   "Rose"
+  ],
+  "base": [
+   "Driftwood",
+   "Amber"
+  ],
   "accords": [
    "Floral",
    "Warm Spicy"
@@ -150767,12 +150999,12 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by FragranceNet.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "FragranceNet",
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
    "url": ""
   },
-  "longevity": "4–6 hours",
+  "longevity": "7–9 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "factsSource": {
@@ -150786,7 +151018,8 @@
    "Cardamom",
    "Amber"
   ],
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "perfumer": "Vincent Kuczinski"
  },
  {
   "name": "Rosewood",
@@ -150908,25 +151141,25 @@
   "role": "alternative",
   "year": 2014,
   "concentration": "EDT",
-  "gender": "",
+  "gender": "Men",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
-   "Water Notes",
+   "Watery Notes",
    "Grapefruit",
-   "Juniper",
-   "Seaweed"
+   "Red Seaweed"
   ],
   "heart": [
-   "Cyclamen",
-   "Tamarind"
+   "Japanese Cypress",
+   "Tamarind",
+   "Cyclamen"
   ],
   "base": [
-   "Musk",
+   "Birch",
    "Vetiver",
-   "Incense",
+   "Musk",
    "Patchouli",
-   "Birch"
+   "Incense"
   ],
   "accords": [],
   "season": [],
@@ -150939,8 +151172,9 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/banana-republic-modern-man-edt"
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Irina Burlakova & Vincent Kuczinski"
  },
  {
   "name": "Modern Woman",
@@ -150948,25 +151182,25 @@
   "role": "alternative",
   "year": 2014,
   "concentration": "EDP",
-  "gender": "",
+  "gender": "Women",
   "size": "100 ml",
   "tier": "Not rated",
   "top": [
+   "Water Lily",
    "Apple",
    "Bergamot",
-   "Water Lily",
    "White Peach"
   ],
   "heart": [
-   "Rose",
    "Cyclamen",
-   "Jasmine"
+   "Jasmine",
+   "Rose"
   ],
   "base": [
    "Musk",
+   "Madagascar Vanilla",
    "Patchouli",
-   "Amber",
-   "Madagascar Vanilla"
+   "Amber"
   ],
   "accords": [],
   "season": [],
@@ -150979,8 +151213,9 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/banana-republic-modern-woman-edp"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "projection": "Soft to Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "perfumer": "Irina Burlakova & Vincent Kuczinski"
  },
  {
   "name": "Oud 24 Hours Majestic Gold",
@@ -157874,6 +158109,879 @@
   "year": 2016,
   "concentration": "EDT",
   "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Leather Reserve",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2017,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Cypress",
+   "Lemon Zest",
+   "Bergamot"
+  ],
+  "heart": [
+   "Neroli",
+   "Cedarwood"
+  ],
+  "base": [
+   "Suede",
+   "Tonka Bean",
+   "Amber",
+   "Vetiver"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Vincent Kuczinski",
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Black Platinum",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2017,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Pink Pepper",
+   "Lemon",
+   "Cactus"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Oakmoss",
+   "Jasmine"
+  ],
+  "base": [
+   "Leather",
+   "Patchouli",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Gino Percontino",
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Velvet Pomegranate",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2022,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Pomegranate",
+   "Pear",
+   "Bergamot",
+   "Rhubarb"
+  ],
+  "heart": [
+   "Egyptian Jasmine",
+   "Orange Blossom",
+   "Tuberose"
+  ],
+  "base": [
+   "Patchouli",
+   "Vanilla",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Christelle Laprade",
+  "projection": "Moderate (2 hrs)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Marshmallow & Lavender",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2025,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Marshmallow",
+   "Peach",
+   "Vanilla"
+  ],
+  "heart": [
+   "Lavender",
+   "Jasmine"
+  ],
+  "base": [
+   "Sugar Crystals",
+   "Amber",
+   "Vegan Musk",
+   "Sandalwood"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Michelle DeFina",
+  "projection": "Moderate (2–3 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Fresh Pear & Coconut",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2025,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Crisp Pear",
+   "Italian Lemon",
+   "Juicy Orange",
+   "Aquatic Notes"
+  ],
+  "heart": [
+   "Jasmine",
+   "Creamy Coconut"
+  ],
+  "base": [
+   "Sandalwood",
+   "Amber",
+   "Vanilla"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Michelle DeFina",
+  "projection": "Moderate (2–3 hrs)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Malachite",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": 2007,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Green Mango",
+   "Water Hyacinth",
+   "Pepper"
+  ],
+  "heart": [
+   "Tuberose",
+   "Imperial Peony",
+   "Jasmine",
+   "Winter Pear"
+  ],
+  "base": [
+   "Sandalwood",
+   "Vanilla",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Banana Republic",
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Vibrant Leather",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2018,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Lemon"
+  ],
+  "heart": [
+   "Bamboo",
+   "Leather"
+  ],
+  "base": [
+   "Papyrus",
+   "Patchouli",
+   "Cedar"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Jérôme Epinette",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Amalfi Sunray",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2019,
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Mandarin Orange"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Neroli"
+  ],
+  "base": [
+   "Cedar",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Jo Malone CBE",
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "4–6 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Hypnotic Vanilla",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2023,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Apricot",
+   "Jasmine",
+   "Pear Blossom"
+  ],
+  "heart": [
+   "Bourbon Vanilla",
+   "Caramel",
+   "Moss"
+  ],
+  "base": [
+   "Dulce de Leche",
+   "Sandalwood",
+   "Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate to Strong (2–3 hrs)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Vibrant Caramel",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2023,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Tangerine",
+   "Pear"
+  ],
+  "heart": [
+   "Orange Blossom",
+   "Jasmine",
+   "Neroli"
+  ],
+  "base": [
+   "Caramel",
+   "Praline",
+   "Vanilla",
+   "Benzoin",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Seoul",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2014,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Tangerine",
+   "Nutmeg"
+  ],
+  "heart": [
+   "Lavender",
+   "Sea Notes"
+  ],
+  "base": [
+   "Amber",
+   "Woods"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (1.5–2 hrs)",
+  "longevity": "4–5 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "9.0",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2015,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Juniper",
+   "Coriander"
+  ],
+  "heart": [
+   "Iris",
+   "Cardamom",
+   "Pepper"
+  ],
+  "base": [
+   "Amber",
+   "Vetiver",
+   "Cedar"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "800 Black",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2018,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Yuzu",
+   "Saffron"
+  ],
+  "heart": [
+   "Incense",
+   "Tonka Bean"
+  ],
+  "base": [
+   "Woody Notes",
+   "Vanilla"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Florence Piazza della Signoria",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2024,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Cardamom",
+   "Pink Pepper"
+  ],
+  "heart": [
+   "Chestnut",
+   "Lavender",
+   "Sage"
+  ],
+  "base": [
+   "Vanilla",
+   "Amber",
+   "Cedar"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate to Strong (2.5–3 hrs)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Seville Romero",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2025,
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Bergamot",
+   "Ginger",
+   "Rosemary"
+  ],
+  "heart": [
+   "Geranium",
+   "Sage",
+   "Apple"
+  ],
+  "base": [
+   "Tonka Bean",
+   "Cedar",
+   "Amberwood"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate to Strong (2.5–3 hrs)",
+  "longevity": "6–8 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Cocoa & Latte",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2024,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Whipped Cream",
+   "White Chocolate"
+  ],
+  "heart": [
+   "Caramel",
+   "Honey",
+   "Coumarin"
+  ],
+  "base": [
+   "Vanilla",
+   "White Musk"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Cocoa Sunset",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": 2025,
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Chocolate",
+   "Milk"
+  ],
+  "heart": [
+   "Whipped Cream",
+   "Vanilla"
+  ],
+  "base": [
+   "Caramel",
+   "Tonka Bean"
+  ],
+  "accords": [],
+  "season": [],
+  "projection": "Moderate (2 hrs)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Eau Parfumée au Thé Vert",
+  "brand": "Bvlgari",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Colonia Leather",
+  "brand": "Acqua di Parma",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Infusion d'Iris Cèdre",
+  "brand": "Prada",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Terre d'Hermès Eau Intense Vétiver",
+  "brand": "Hermes",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Eau de Parfum",
+  "brand": "Chloé",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Blockade",
+  "brand": "Mind Games",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Flowerbomb Ruby Orchid",
+  "brand": "Viktor & Rolf",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Pear Inc.",
+  "brand": "Juliette Has A Gun",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Sandalwood & Musk",
+  "brand": "Banana Republic",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Wulong Cha",
+  "brand": "Nishane",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Dark Rebel Rider",
+  "brand": "John Varvatos",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Warm Cotton",
+  "brand": "Clean Reserve",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Cologne",
+  "brand": "Mugler",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Toro Pour Homme",
+  "brand": "Maison Alhambra",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Forever Red",
+  "brand": "Bath & Body Works",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Salty Pear",
+  "brand": "Zara",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Utopia Vanilla Coco 21",
+  "brand": "Kayali",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Women",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "CK One",
+  "brand": "Calvin Klein",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "No. 4",
+  "brand": "Thomas Kosmala",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Milk",
+  "brand": "Commodity",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "Unisex",
   "size": "",
   "tier": "Not rated",
   "top": [],
