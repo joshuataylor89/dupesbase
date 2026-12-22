@@ -42411,8 +42411,8 @@
    "Nutmeg"
   ],
   "heart": [
-   "Cinnamon",
-   "Frankincense"
+   "Frankincense (Incense)",
+   "Cinnamon"
   ],
   "base": [
    "Black Leather",
@@ -42425,10 +42425,10 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Viktor & Rolf Spicebomb Dark Leather",
-   "url": "https://www.chaosfragrances.com/products/viktor-rolf-spicebomb-dark-leather"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
@@ -42436,8 +42436,9 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-rolf-spicebomb-dark-leather-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "projection": "Moderate to Strong (2–3 hours)",
+  "longevity": "8–10 hours",
+  "perfumer": "Carlos Benaïm & Jean-Christophe Hérault"
  },
  {
   "name": "The Scent Absolute",
@@ -44259,19 +44260,19 @@
   "size": "90 ml",
   "tier": "Not rated",
   "top": [
-   "Lavender",
    "Black Pepper",
-   "Saffron"
+   "Grapefruit",
+   "Pimento Berry"
   ],
   "heart": [
    "Cinnamon",
-   "Cumin"
+   "Cumin",
+   "Saffron"
   ],
   "base": [
+   "Bourbon Vanilla",
    "Tobacco",
-   "Bourbon",
-   "Vanilla",
-   "Woody Amber"
+   "Amber"
   ],
   "accords": [
    "Warm Spicy"
@@ -44280,10 +44281,10 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Viktor & Rolf Spicebomb Extreme Eau de Parfum",
-   "url": "https://www.chaosfragrances.com/products/spicebomb-extreme-edp"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
@@ -44291,8 +44292,9 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/viktor-rolf-spicebomb-extreme-eau-de-parfum-90ml"
   },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Strong (3+ hours)",
+  "longevity": "9–12 hours",
+  "perfumer": "Carlos Benaïm & Jean-Christophe Hérault"
  },
  {
   "name": "Man",
@@ -53007,31 +53009,37 @@
   "size": "50 / 90 ml",
   "tier": "Not rated",
   "top": [
-   "Red Pepper"
+   "Chili Pepper",
+   "Cinnamon",
+   "Pink Pepper"
   ],
   "heart": [
+   "Red Pepper",
    "Leather"
   ],
   "base": [
-   "Resinous Woods"
+   "Resins",
+   "Woodsy Notes",
+   "Tobacco"
   ],
   "accords": [],
   "season": [
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Spicebomb Infrared EDP",
-   "url": "https://www.chaosfragrances.com/products/spicebomb-infrared-edp"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
-  "longevity": "4+ hours",
+  "longevity": "8–11 hours",
   "seasonSource": "FragranceX",
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-rolf-spicebomb-infrared-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Strong (3+ hours)",
+  "perfumer": "Carlos Benaïm, Nicolas Beaulieu & Jean-Christophe Hérault"
  },
  {
   "name": "Spicebomb Infrared Eau de Toilette",
@@ -53049,7 +53057,7 @@
   ],
   "heart": [
    "Cinnamon",
-   "Red Pepper"
+   "Red Pepper (Habanero Chili)"
   ],
   "base": [
    "Tobacco",
@@ -53060,18 +53068,19 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Spicebomb Infrared EDT",
-   "url": "https://www.chaosfragrances.com/products/spicebomb-infrared-edt"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-rolf-spicebomb-infrared-edp"
   },
-  "longevity": "4+ hours",
+  "longevity": "7–9 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Strong (2–3 hours)",
+  "perfumer": "Carlos Benaïm, Nicolas Beaulieu & Jean-Christophe Hérault"
  },
  {
   "name": "Cold",
@@ -59074,26 +59083,23 @@
   "size": "",
   "tier": "Not rated",
   "top": [
-   "Bergamot Essence",
-   "Green Mandarin Essence",
-   "Grapefruit Essence",
-   "Granny Smith Accord",
-   "Green Cardamom Essence",
-   "Black Spices Complex"
+   "Green Apple",
+   "Green Mandarin",
+   "Grapefruit",
+   "Cardamom"
   ],
   "heart": [
-   "Clary Sage Essence",
-   "Geranium Essence",
-   "Rosemary Essence",
-   "Lavandin Essence"
+   "Sage",
+   "Black Pepper",
+   "Clove",
+   "Nutmeg",
+   "Red Chili Pepper",
+   "Geranium"
   ],
   "base": [
-   "Roasted Almond Accord",
-   "Tonka Bean Absolute",
-   "Patchouli Essence",
-   "Cedarwood Essence",
-   "Vibrant Woods",
-   "Musk"
+   "Tonka Bean",
+   "Almond",
+   "Woody Notes"
   ],
   "accords": [
    "Warm Spicy"
@@ -59102,15 +59108,16 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Viktor Rolf Spicebomb Night Vision Eau de Toilette",
-   "url": "https://www.chaosfragrances.com/products/viktor-rolf-spicebomb-night-vision-eau-de-toilette"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate to Strong (2–3 hours)",
+  "longevity": "6–8 hours",
+  "perfumer": "Nathalie Lorson & Pierre Negrin"
  },
  {
   "name": "Rome In Coral Fantasy",
@@ -64453,10 +64460,10 @@
    "Leather",
    "Vetiver"
   ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Chaos Fragrances: Viktor & Rolf Spicebomb EDT",
-   "url": "https://www.chaosfragrances.com/products/viktor-rolf-spicebomb"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
@@ -64464,8 +64471,9 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/viktor-rolf-spicebomb-eau-de-toilette-90ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "projection": "Moderate to Strong (2–3 hours)",
+  "longevity": "7–9 hours",
+  "perfumer": "Olivier Polge"
  },
  {
   "year": 2026,
@@ -92053,7 +92061,10 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "aliases": [
+   "Spiced Bomb"
+  ]
  },
  {
   "name": "By Saffron",
@@ -157638,6 +157649,231 @@
   "year": "",
   "concentration": "",
   "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Spicebomb Fresh",
+  "brand": "Viktor & Rolf",
+  "role": "original",
+  "year": 2014,
+  "concentration": "EDT",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Pink Pepper",
+   "Grapefruit",
+   "Sea Salt"
+  ],
+  "heart": [
+   "Elemi",
+   "Cinnamon",
+   "Paprika"
+  ],
+  "base": [
+   "Tobacco",
+   "Moss",
+   "Amber"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Olivier Polge",
+  "projection": "Moderate (1.5–2 hours)",
+  "longevity": "5–7 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Spicebomb Night Vision Eau de Parfum",
+  "brand": "Viktor & Rolf",
+  "role": "original",
+  "year": 2020,
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Green Apple",
+   "Cardamom",
+   "Black Pepper",
+   "Chili Pepper",
+   "Nutmeg",
+   "Cloves",
+   "Grapefruit",
+   "Lemon"
+  ],
+  "heart": [
+   "Lavender",
+   "Mint",
+   "Rosemary",
+   "Clary Sage",
+   "Lentisque (Mastic)",
+   "Coriander"
+  ],
+  "base": [
+   "Pistachio",
+   "Nutty Notes",
+   "Benzoin",
+   "Balsam Fir",
+   "Peru Balsam",
+   "Incense",
+   "Labdanum",
+   "Cedar",
+   "Patchouli"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Nathalie Lorson & Pierre Negrin",
+  "projection": "Moderate to Strong (2–3 hours)",
+  "longevity": "8–10 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Spicebomb Metallic Musk",
+  "brand": "Viktor & Rolf",
+  "role": "original",
+  "year": 2025,
+  "concentration": "EDP",
+  "gender": "Men",
+  "size": "",
+  "tier": "Not rated",
+  "top": [
+   "Black Pepper",
+   "Bergamot",
+   "Aldehydes"
+  ],
+  "heart": [
+   "Lavender",
+   "Cinnamon",
+   "Elemi"
+  ],
+  "base": [
+   "White Musk",
+   "Ambrette (Musk Mallow)",
+   "Suede",
+   "Leather"
+  ],
+  "accords": [],
+  "season": [],
+  "perfumer": "Jean-Christophe Hérault",
+  "projection": "Moderate (2–3 hours)",
+  "longevity": "7–9 hours",
+  "source": {
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
+  },
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner."
+ },
+ {
+  "name": "Volatile",
+  "brand": "Belcam",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Eau De Spice Night Vision",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Eau De Spice Infrared",
+  "brand": "Fragrance World",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Bomb of Spices",
+  "brand": "The Dua Brand",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Infrared Bomb",
+  "brand": "The Dua Brand",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Impression of Viktor & Rolf - Spicebomb Extreme",
+  "brand": "Oil Perfumery",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Wanted",
+  "brand": "Azzaro",
+  "role": "original",
+  "year": 2016,
+  "concentration": "EDT",
+  "gender": "Men",
   "size": "",
   "tier": "Not rated",
   "top": [],
