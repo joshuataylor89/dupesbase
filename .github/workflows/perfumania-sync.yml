@@ -1,4 +1,4 @@
-# Daily store price sync (Perfumania, eCosmetics) from the CJ Product Search API.
+# Daily store price sync (Perfumania, eCosmetics, Fragrance Outlet) from the CJ Product Search API.
 # Needs repository secret CJ_API_TOKEN (CJ personal access token from developers.cj.com).
 name: cj-price-sync
 on:
@@ -31,8 +31,8 @@ jobs:
         run: |
           git config user.name "dupesbase-bot"
           git config user.email "bot@dupesbase.com"
-          git add data/perfumania.json data/ecosmetics.json
+          git add data/perfumania.json data/ecosmetics.json data/fragranceoutlet.json
           git diff --cached --quiet && exit 0
-          git commit -m "Store price sync (Perfumania, eCosmetics)"
+          git commit -m "Store price sync (Perfumania, eCosmetics, Fragrance Outlet)"
           git pull --rebase
           git push

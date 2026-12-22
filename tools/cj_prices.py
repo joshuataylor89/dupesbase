@@ -102,9 +102,24 @@ def parse_ecosmetics(p):
         return None
     return slugify(name), slugify(brand), None, conc, None
 
+def parse_fragranceoutlet(p):
+    title, link, brand = (p.get('title') or '').strip(), (p.get('link') or ''), (p.get('brand') or '').strip()
+    m = re.search(r'/products/([a-z0-9-]+)', link)
+    if not m or not brand or BAD.search(title) or BAD.search(m.group(1)) or re.search(r'tester|gift|set\b|travel|mini', title, re.I): return None
+    ls = m.group(1)
+    mm = re.match(r'^(.*?)(?:\s+(?:Perfume|Cologne))?\s+-\s+[\d.]+\s*oz\.?$', title, re.I)
+    if not mm: return None
+    name = mm.group(1).strip()
+    if name.lower().startswith(brand.lower() + ' '): name = name[len(brand) + 1:]
+    conc = ('EDP' if re.search(r'eau-de-parfum|-edp(-|$)', ls) else 'EDT' if re.search(r'eau-de-toilette|-edt(-|$)', ls) else 'EDC' if 'eau-de-cologne' in ls
+            else 'Extrait' if 'extrait' in ls else 'Parfum' if re.search(r'(^|-)parfum(-|$)', ls) else None)
+    sex = 'women' if re.search(r'(for-)?women|womens', ls) else 'men' if re.search(r'for-men|-mens-|^mens-|-men-', ls) else 'unisex' if 'unisex' in ls else None
+    return slugify(name), slugify(brand), sex, conc, None
+
 STORES = {
     'perfumania': ('904674', parse_perfumania, None),
     'ecosmetics': ('5384937', parse_ecosmetics, ['Eau De Parfum', 'Eau De Toilette', 'Eau De Cologne', 'Extrait', 'Parfum', 'Cologne']),
+    'fragranceoutlet': ('8022845', parse_fragranceoutlet, None),
 }
 
 def brand_ok(b, brand):
@@ -132,7 +147,8 @@ def sync(store, pid, parse, kw, F, idx):
         f = lst[0][0]
         want = norm_conc(f.get('concentration'))
         if want:
-            lst = [x for x in lst if x[2] == want]
+            exact = [x for x in lst if x[2] == want]
+            lst = exact or [x for x in lst if x[2] is None and store == 'fragranceoutlet']
             if not lst: continue
         lst = [x for x in lst if (oz(x[1].get('title')) or 1) >= 1]  # skip minis and travel sizes
         if not lst: continue
@@ -142,6 +158,7 @@ def sync(store, pid, parse, kw, F, idx):
             return (0 if size and abs(o - size) < 0.15 else 1, abs(o - 3.4), -o)
         f, p, conc = sorted(lst, key=score)[0]
         price, was = amount(p.get('salePrice')) or amount(p.get('price')), amount(p.get('price'))
+        if was is not None and was <= 0: was = None
         if not price: continue
         o = oz(p.get('title'))
         out[slug] = {'price': round(price, 2), 'was': round(was, 2) if was and was > price else None, 'size': f'{o:g} oz' if o else None, 'url': p['link'], 'title': p.get('title'), 'checked': today}
