@@ -25901,43 +25901,8 @@
   "longevity": "10–12 hours"
  },
  {
-  "name": "Oud Black Vanilla Reserve",
-  "brand": "Perry Ellis",
-  "role": "alternative",
-  "year": 2011,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Lavender",
-   "Amalfi Lemon"
-  ],
-  "heart": [
-   "African Orange Flower"
-  ],
-  "base": [
-   "Virginia Cedar",
-   "Patchouli",
-   "Vanilla"
-  ],
-  "accords": [],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Bad Lad",
-  "brand": "Maison Alhambra",
+  "name": "Bad Lad Pour Homme",
+  "brand": "Fragrance World",
   "role": "alternative",
   "year": 2019,
   "concentration": "",
@@ -31705,7 +31670,7 @@
   "perfumer": "Antoine Lie"
  },
  {
-  "name": "Cafè Rose",
+  "name": "Rose Origami",
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 2021,
@@ -105260,69 +105225,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Epic",
-  "brand": "Amouage",
-  "role": "original",
-  "year": 2009,
-  "concentration": "EDP",
-  "gender": "Women",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Pink Pepper",
-   "Olibanum",
-   "Saffron",
-   "Nutmeg",
-   "Cardamom",
-   "Caraway",
-   "Mace",
-   "Myrtle"
-  ],
-  "heart": [
-   "Myrrh",
-   "Geranium"
-  ],
-  "base": [
-   "Incense",
-   "Agarwood (Oud)",
-   "Leather",
-   "Castoreum",
-   "Patchouli",
-   "Cedar",
-   "Sandalowood",
-   "Styrax",
-   "Musk"
-  ],
-  "accords": [
-   "Woody",
-   "Warm spicy",
-   "Balsamic",
-   "Smoky",
-   "Aromatic",
-   "Amber"
-  ],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed by Chaos Fragrances.",
-  "source": {
-   "name": "Chaos Fragrances: Amouage Epic EDP",
-   "url": "https://www.chaosfragrances.com/products/amouage-epic-edp"
-  },
-  "factsSource": {
-   "name": "MyPerfumeShop",
-   "url": "https://www.myperfumeshop.com/products/amouage-epic-edp"
-  },
-  "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Randa Hammami",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Her Secret Temptation",
   "brand": "Antonio Banderas",
   "role": "original",
@@ -117623,8 +117525,8 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "No 3. Pomegranate",
-  "brand": "Aldo",
+  "name": "No 3 Pomegranate",
+  "brand": "Aldi",
   "role": "alternative",
   "year": 2019,
   "concentration": "EDP",
@@ -122860,53 +122762,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Saint Laurent",
-  "brand": "Yves Saint Laurent",
-  "role": "original",
-  "year": 2017,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Aldehydes",
-   "Bergamot",
-   "Ginger",
-   "Lemon",
-   "Mint"
-  ],
-  "heart": [
-   "Apple",
-   "Violet Leaf",
-   "Pineapple",
-   "Sage",
-   "Geranium"
-  ],
-  "base": [
-   "Ambergris",
-   "Musk",
-   "Cedar",
-   "Vetiver",
-   "Balsam Fir",
-   "Incense"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "La Nuit",
   "brand": "Al Bait Al Dimashqi",
   "role": "alternative",
@@ -125668,7 +125523,7 @@
  },
  {
   "name": "Uomo Noir Absolu",
-  "brand": "Tom Ford",
+  "brand": "Valentino",
   "role": "original",
   "year": 2017,
   "concentration": "",
@@ -131882,7 +131737,7 @@
  },
  {
   "name": "Egyptian Attitude",
-  "brand": "Maison Alhambra",
+  "brand": "Alexandria",
   "role": "alternative",
   "year": 2019,
   "concentration": "",
@@ -132086,7 +131941,7 @@
  },
  {
   "name": "Pomelo From Paradise",
-  "brand": "Maison Alhambra",
+  "brand": "The Dua Brand",
   "role": "alternative",
   "year": 2021,
   "concentration": "",
@@ -148705,41 +148560,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "La Rose",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2020,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Grapefruit"
-  ],
-  "heart": [
-   "May Rose",
-   "Damask Rose",
-   "Sage"
-  ],
-  "base": [
-   "Amberwood",
-   "Spanish Labdanum"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Olfactory Music Fest",
   "brand": "Fragrance World",
   "role": "alternative",
@@ -148883,86 +148703,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Athalia",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Frankincense",
-   "Bitter Orange"
-  ],
-  "heart": [
-   "Iris",
-   "Cashmeran",
-   "Orange Blossom"
-  ],
-  "base": [
-   "White Musk",
-   "Amber",
-   "Vanilla"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Cassili",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Red Currant",
-   "Floral Notes",
-   "Bulgarian Rose"
-  ],
-  "heart": [
-   "Plum",
-   "Mimosa",
-   "Frangipani",
-   "Petalia"
-  ],
-  "base": [
-   "Vanilla",
-   "Tonka Bean",
-   "Sandalwood"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Galloway",
   "brand": "Fragrance World",
   "role": "alternative",
@@ -149007,84 +148747,8 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Safanad",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Pear",
-   "Orange"
-  ],
-  "heart": [
-   "Orange Blossom",
-   "Ylang-Ylang",
-   "Iris"
-  ],
-  "base": [
-   "Vanilla",
-   "Amber",
-   "Sandalwood"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Candy",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Sweet Candy",
-   "Fruity Notes"
-  ],
-  "heart": [
-   "Jasmine",
-   "Floral Accords"
-  ],
-  "base": [
-   "Vanilla",
-   "Woody Notes"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Paradox Rossa",
-  "brand": "Maison Alhambra",
+  "brand": "French Avenue",
   "role": "alternative",
   "year": 2023,
   "concentration": "",
@@ -156747,8 +156411,8 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Tails from Zanzibar",
-  "brand": "Memo Paris",
+  "name": "Tales from Zanzibar",
+  "brand": "Memoirs Of A Perfume Collector",
   "role": "original",
   "year": 2021,
   "concentration": "",
@@ -159313,108 +158977,6 @@
   "perfumer": "Gaël Montero"
  },
  {
-  "name": "Ejazi",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2018,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Citruses",
-   "Orange",
-   "Lavender",
-   "Cardamom",
-   "Myrtle"
-  ],
-  "heart": [
-   "Pepper",
-   "Patchouli",
-   "Cinnamon Leaf",
-   "Lily-of-the-Valley"
-  ],
-  "base": [
-   "Ambroxan",
-   "Woodsy Notes",
-   "Amber",
-   "Cedar",
-   "Oakmoss",
-   "Vetiver"
-  ],
-  "accords": [
-   "Woody",
-   "Amber",
-   "Citrus",
-   "Fresh spicy",
-   "Warm spicy",
-   "Aromatic",
-   "Musky",
-   "Earthy"
-  ],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Ejazi Intensive Silver",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2021,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Mandarin Orange",
-   "Grapefruit"
-  ],
-  "heart": [
-   "Sea Notes",
-   "Cedar"
-  ],
-  "base": [
-   "Amber",
-   "Moss"
-  ],
-  "accords": [
-   "Citrus",
-   "Woody",
-   "Marine",
-   "Amber",
-   "Aromatic",
-   "Mossy",
-   "Salty",
-   "Earthy"
-  ],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Rouat Al Oud",
   "brand": "Lattafa",
   "role": "alternative",
@@ -159689,44 +159251,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Thameen Collection Ajwad",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2021,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Fruity Notes"
-  ],
-  "heart": [
-   "Rose",
-   "Jasmine"
-  ],
-  "base": [
-   "Musk",
-   "Vanilla",
-   "Amber",
-   "Cedarwood"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Ajwad Pink to Pink",
   "brand": "Lattafa",
   "role": "alternative",
@@ -159978,46 +159502,6 @@
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Gentille",
-  "brand": "Reyane Tradition",
-  "role": "alternative",
-  "year": 2015,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Pepper"
-  ],
-  "heart": [
-   "Lavender",
-   "Soil Tincture",
-   "Watery Notes",
-   "Metallic Notes",
-   "Coal"
-  ],
-  "base": [
-   "Patchouli",
-   "Ambroxan"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -163197,77 +162681,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Shaghaf Oud",
-  "brand": "Lattafa",
-  "role": "alternative",
-  "year": 2018,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Saffron"
-  ],
-  "heart": [
-   "Agarwood (Oud)",
-   "Rose"
-  ],
-  "base": [
-   "Agarwood (Oud)",
-   "Praline",
-   "Vanilla"
-  ],
-  "accords": [],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Oud Bouquet",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Labdanum"
-  ],
-  "heart": [
-   "Patchouli",
-   "Saffron",
-   "Rose"
-  ],
-  "base": [
-   "Sandalwood",
-   "Cedar",
-   "Oud"
-  ],
-  "accords": [],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Sì",
   "brand": "Giorgio Armani",
   "role": "original",
@@ -163354,48 +162767,6 @@
   "projection": "Light-Moderate (1–1.5 hrs)",
   "longevity": "6–8 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "La Femme",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Magnolia",
-   "Bergamot",
-   "Carrot Seeds"
-  ],
-  "heart": [
-   "Frangipani",
-   "Tuberose",
-   "Ylang-Ylang",
-   "Iris",
-   "Spices"
-  ],
-  "base": [
-   "Beeswax",
-   "Vanilla",
-   "Vetiver"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -163753,7 +163124,7 @@
   "projection": "Moderate (1.5–2 hrs)"
  },
  {
-  "name": "Her",
+  "name": "Glossy",
   "brand": "Maison Alhambra",
   "role": "alternative",
   "year": 2019,
@@ -165328,90 +164699,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Love in White",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2005,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Orange Peel"
-  ],
-  "heart": [
-   "Magnolia",
-   "Narcissus",
-   "Rice",
-   "Italian Jasmine",
-   "Iris",
-   "Bulgarian Rose"
-  ],
-  "base": [
-   "Ambergris",
-   "Sandalwood",
-   "Vanille"
-  ],
-  "accords": [
-   "Floral",
-   "Citrus",
-   "Yellow floral",
-   "White floral",
-   "Powdery",
-   "Iris",
-   "Sweet",
-   "Savory"
-  ],
-  "season": [
-   "Spring",
-   "Summer"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Erwin Creed, Olivier Creed",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Roses Vanille",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Lemon"
-  ],
-  "heart": [
-   "Turkish Rose"
-  ],
-  "base": [
-   "Vanilla",
-   "White Musk",
-   "Cedar"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Intense Cafe",
   "brand": "Montale",
   "role": "original",
@@ -166570,7 +165857,7 @@
  },
  {
   "name": "Perceval",
-  "brand": "Maison Alhambra",
+  "brand": "Montagne Parfums",
   "role": "alternative",
   "year": 2019,
   "concentration": "",
@@ -167666,9 +166953,9 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Bleu Noir",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
+  "name": "For Him Bleu Noir",
+  "brand": "Narciso Rodriguez",
+  "role": "original",
   "year": 2015,
   "concentration": "",
   "gender": "",
@@ -168349,55 +167636,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "perfumer": "Francis Kurkdjian"
- },
- {
-  "name": "Homme",
-  "brand": "Montagne Parfums",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Grapefruit",
-   "Mint",
-   "Mandarin Orange"
-  ],
-  "heart": [
-   "Rose Oil",
-   "Cinnamon",
-   "Spices"
-  ],
-  "base": [
-   "Leather",
-   "Amber",
-   "Woodsy Notes",
-   "Indian Patchouli"
-  ],
-  "accords": [
-   "Citrus",
-   "Warm spicy",
-   "Woody",
-   "Green",
-   "Rose",
-   "Patchouli",
-   "Leather",
-   "Cinnamon"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
   "name": "Celestial Cologne",
@@ -180382,50 +179620,6 @@
   },
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "6–8 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Tiramisu Caramel",
-  "brand": "Paris Corner",
-  "role": "alternative",
-  "year": 2024,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Caramel"
-  ],
-  "heart": [
-   "Honey",
-   "Coumarin",
-   "Woody Notes"
-  ],
-  "base": [
-   "Vanilla",
-   "Whiskey",
-   "Musk"
-  ],
-  "accords": [
-   "Vanilla",
-   "Sweet",
-   "Caramel",
-   "Coffee",
-   "Honey",
-   "Powdery"
-  ],
-  "season": [
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
@@ -195325,62 +194519,8 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Ejaazi",
-  "brand": "Ard Al Zaafaran",
-  "role": "alternative",
-  "year": 2018,
-  "concentration": "EDP",
-  "gender": "Men",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Orange",
-   "Myrtle",
-   "Citrus",
-   "Lavender",
-   "Cardamom"
-  ],
-  "heart": [
-   "Lily-of-the-Valley",
-   "Cinnamon Leaf",
-   "Iso E Super",
-   "Patchouli",
-   "Pepper"
-  ],
-  "base": [
-   "Oakmoss",
-   "Cedarwood",
-   "Woody Accords",
-   "Vetiver",
-   "Ambroxan",
-   "Amber"
-  ],
-  "accords": [
-   "Citrus",
-   "Woody",
-   "Aromatic",
-   "Fresh spicy",
-   "Amber"
-  ],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours",
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Ejaazi Intensive Silver",
-  "brand": "Ard Al Zaafaran",
+  "brand": "Lattafa",
   "role": "alternative",
   "year": 2021,
   "concentration": "EDP",
@@ -198213,7 +197353,7 @@
  },
  {
   "name": "Reverie Petals",
-  "brand": "Zayn",
+  "brand": "Zimaya",
   "role": "alternative",
   "year": 2025,
   "concentration": "EDP",
@@ -200147,56 +199287,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Fiesta Luna",
-  "brand": "French Avenue",
-  "role": "alternative",
-  "year": 2025,
-  "concentration": "EDP",
-  "gender": "Unisex",
-  "size": "100 ml",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Lemon",
-   "Lavender"
-  ],
-  "heart": [
-   "Tobacco Leaf",
-   "Honey",
-   "Cinnamon",
-   "Jasmine"
-  ],
-  "base": [
-   "Tonka Bean",
-   "Vanilla",
-   "Cashmeran"
-  ],
-  "accords": [
-   "Sweet",
-   "Honey",
-   "Vanilla",
-   "Lavender",
-   "Tobacco",
-   "Aromatic",
-   "Citrus"
-  ],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes as listed in a clone spreadsheet supplied to DupesBase.",
-  "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–7 hours",
-  "source": {
-   "name": "Clone spreadsheet supplied to DupesBase",
-   "url": ""
-  },
-  "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Mansion",
   "brand": "Khadlaj",
   "role": "alternative",
@@ -200498,51 +199588,6 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Mon Parisis",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Strawberry",
-   "Raspberry",
-   "Orange",
-   "Pear",
-   "Tangerine",
-   "Bergamot"
-  ],
-  "heart": [
-   "Jasmine",
-   "Jasmine Sambac",
-   "Orange Blossom",
-   "Datura"
-  ],
-  "base": [
-   "Patchouli Leaf",
-   "Vanilla",
-   "Cedar",
-   "Moss"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
   "name": "Enigmox Intense",
   "brand": "The Dua Brand",
   "role": "alternative",
@@ -200734,46 +199779,6 @@
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Voce Viva",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2020,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Mandarin Orange",
-   "Bergamot",
-   "Ginger"
-  ],
-  "heart": [
-   "Orange Blossom",
-   "Gardenia"
-  ],
-  "base": [
-   "Vanilla",
-   "Tonka Bean",
-   "Sandalwood",
-   "Oakmoss"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -201731,45 +200736,6 @@
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "La Belle",
-  "brand": "Maison Alhambra",
-  "role": "alternative",
-  "year": 2019,
-  "concentration": "",
-  "gender": "Women",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Pear"
-  ],
-  "heart": [
-   "Floral Notes",
-   "Leather"
-  ],
-  "base": [
-   "Amber",
-   "Musk",
-   "Vanilla",
-   "Vetiver"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "notesNote": "Notes from a spreadsheet supplied to DupesBase by the site owner.",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -204911,46 +203877,6 @@
   },
   "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
- },
- {
-  "name": "Seville Romero",
-  "brand": "Zara",
-  "role": "alternative",
-  "year": 2025,
-  "concentration": "",
-  "gender": "Men",
-  "size": "",
-  "tier": "Not rated",
-  "top": [
-   "Bergamot",
-   "Ginger",
-   "Rosemary"
-  ],
-  "heart": [
-   "Geranium",
-   "Sage",
-   "Apple"
-  ],
-  "base": [
-   "Tonka Bean",
-   "Cedar",
-   "Amberwood"
-  ],
-  "accords": [],
-  "season": [
-   "Spring",
-   "Summer",
-   "Fall",
-   "Winter"
-  ],
-  "projection": "Moderate to Strong (2.5–3 hrs)",
-  "longevity": "6–8 hours",
-  "source": {
-   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
-   "url": ""
-  },
-  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {

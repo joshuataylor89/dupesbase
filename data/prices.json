@@ -4764,16 +4764,6 @@
       }
     ]
   },
-  "Maison Alhambra Bad Lad": {
-    "size": "3.4 oz / 100 ml",
-    "quotes": [
-      {
-        "amount": 30,
-        "source": "owner",
-        "date": "2026-11-11"
-      }
-    ]
-  },
   "Maison Alhambra La Rouge Baroque": {
     "size": "3.4 oz / 100 ml",
     "quotes": [
@@ -4869,16 +4859,6 @@
     "quotes": [
       {
         "amount": 40,
-        "source": "owner",
-        "date": "2026-11-11"
-      }
-    ]
-  },
-  "Perry Ellis Oud Black Vanilla Reserve": {
-    "size": "3.4 oz / 100 ml",
-    "quotes": [
-      {
-        "amount": 35,
         "source": "owner",
         "date": "2026-11-11"
       }
@@ -5119,6 +5099,16 @@
     "quotes": [
       {
         "amount": 259.99,
+        "source": "owner",
+        "date": "2026-11-11"
+      }
+    ]
+  },
+  "Fragrance World Bad Lad Pour Homme": {
+    "size": "3.4 oz / 100 ml",
+    "quotes": [
+      {
+        "amount": 30,
         "source": "owner",
         "date": "2026-11-11"
       }
