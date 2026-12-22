@@ -15684,7 +15684,7 @@
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours",
-  "perfumer": "Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch",
+  "perfumer": "Christophe Raynaud, Nathalie Gracia-Cetto, Quentin Bisch",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -52880,7 +52880,7 @@
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Natalie Gracia-Cetto",
+  "perfumer": "Nathalie Gracia-Cetto",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -60143,7 +60143,7 @@
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Antoine Maisondieu, Nadège Le Garlantezec, Natalie Gracia-Cetto",
+  "perfumer": "Antoine Maisondieu, Nadège Le Garlantezec, Nathalie Gracia-Cetto",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -75077,7 +75077,7 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "perfumer": "Natalie Gracia-Cetto"
+  "perfumer": "Nathalie Gracia-Cetto"
  },
  {
   "name": "Tux Attar",
@@ -89787,7 +89787,7 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "perfumer": "Antoine Maisondieu, Natalie Gracia-Cetto, Olivier Pescheux, Shyamala Maisondieu"
+  "perfumer": "Antoine Maisondieu, Nathalie Gracia-Cetto, Olivier Pescheux, Shyamala Maisondieu"
  },
  {
   "name": "My Burberry",
@@ -91387,7 +91387,7 @@
    "name": "Chaos Fragrances: Burberry Brit EDP",
    "url": "https://www.chaosfragrances.com/products/burberry-brit-edp"
   },
-  "perfumer": "Natalie Gracia-Cetto",
+  "perfumer": "Nathalie Gracia-Cetto",
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
@@ -100853,7 +100853,7 @@
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "8–10 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Guillaume Flavigny, Natalie Gracia-Cetto"
+  "perfumer": "Guillaume Flavigny, Nathalie Gracia-Cetto"
  },
  {
   "name": "Minajesty",
@@ -101510,7 +101510,7 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "perfumer": "Antoine Maisondieu, Nadège Le Garlantezec, Natalie Gracia-Cetto"
+  "perfumer": "Antoine Maisondieu, Nadège Le Garlantezec, Nathalie Gracia-Cetto"
  },
  {
   "name": "Yes I Am Pink First",
@@ -102101,7 +102101,7 @@
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
   "longevity": "10–12 hours",
-  "perfumer": "Christophe Raynaud, Natalie Gracia-Cetto, Quentin Bisch"
+  "perfumer": "Christophe Raynaud, Nathalie Gracia-Cetto, Quentin Bisch"
  },
  {
   "name": "Live Luxe",
@@ -147573,7 +147573,7 @@
   "projection": "Moderate (1.5–2 hrs)",
   "longevity": "10–12 hours",
   "accordsSource": "Spreadsheet supplied to DupesBase by the site owner",
-  "perfumer": "Natalie Gracia-Cetto, Roxanne Kirkpatrick",
+  "perfumer": "Nathalie Gracia-Cetto, Roxanne Kirkpatrick",
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
@@ -205928,7 +205928,7 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Azzaro Pour Homme Freelight Edition",
+  "name": "Pour Homme Freelight Edition",
   "brand": "Azzaro",
   "role": "original",
   "year": 2016,
@@ -205968,7 +205968,7 @@
   "seasonSource": "Spreadsheet supplied to DupesBase by the site owner"
  },
  {
-  "name": "Azzaro Pour Homme Summer 2015",
+  "name": "Pour Homme Summer 2015",
   "brand": "Azzaro",
   "role": "original",
   "year": 2015,
@@ -210547,7 +210547,7 @@
  },
  {
   "name": "Light Blue Pour Homme Forever",
-  "brand": "Dolce & Gabbana",
+  "brand": "Dolce&Gabbana",
   "role": "original",
   "year": 2021,
   "concentration": "EDP",
@@ -214115,7 +214115,7 @@
  },
  {
   "name": "The One Eau de Parfum Intense",
-  "brand": "Dolce & Gabbana",
+  "brand": "Dolce&Gabbana",
   "role": "original",
   "year": 2025,
   "concentration": "EDP",
@@ -214163,7 +214163,7 @@
  },
  {
   "name": "The One Elixir",
-  "brand": "Dolce & Gabbana",
+  "brand": "Dolce&Gabbana",
   "role": "original",
   "year": 2026,
   "concentration": "Parfum",
@@ -215954,21 +215954,6 @@
   "name": "Perfumes No.689",
   "brand": "Eden",
   "role": "alternative",
-  "year": "",
-  "concentration": "",
-  "gender": "",
-  "size": "",
-  "tier": "Not rated",
-  "top": [],
-  "heart": [],
-  "base": [],
-  "accords": [],
-  "season": []
- },
- {
-  "name": "Fucking Fabulous",
-  "brand": "Tom Ford",
-  "role": "original",
   "year": "",
   "concentration": "",
   "gender": "",

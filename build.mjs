@@ -278,10 +278,14 @@ ${CF_TOKEN ? `<script defer src="https://static.cloudflareinsights.com/beacon.mi
 const posts = [];
 const O = (n) => byName(n);
 const alts = F.filter((f) => f.role === 'alternative');
+const bestRep = (f) => Math.max(0, ...PAIRS.filter((p) => p.b === f.slug).map((p) => p.rep || 0));
+const topAlts = (list, n) => list.filter((f) => bestRep(f) > 0).sort((x, y) => bestRep(y) - bestRep(x) || x.full.localeCompare(y.full)).slice(0, n);
 
 // POST 1: pairs hub
 {
   const slug = 'best-designer-fragrance-dupes-2026';
+  const byOrig = {}; for (const p of PAIRS.filter((p) => p.hasNotes)) (byOrig[p.a] = byOrig[p.a] || []).push(p);
+  const TOP4 = Object.values(byOrig).sort((x, y) => y.length - x.length).slice(0, 4).map((l) => l.sort((x, y) => (y.main || 0) - (x.main || 0))[0]);
   const title = 'Designer and Niche Fragrance Dupes: 4 Popular Pairs (2026)';
   const desc = 'Four well-known designer and niche fragrances and the alternatives people most often compare them to, with published notes, a notes-overlap score for each pair and Amazon links.';
   const body = `<article>
@@ -291,9 +295,9 @@ const alts = F.filter((f) => f.role === 'alternative');
 <p class="lead">A "dupe" is a cheaper fragrance that people commonly compare to a pricier one. It is not the same perfume, and it will not smell identical on your skin. Here are four widely discussed pairs, each shown with published notes, a rough notes-overlap score and an Amazon link for both sides.</p>
 <p>Short on time? Browse every pair in the <a href="/database/">Dupes Database</a> or run any two through <a href="/compare/">Compare</a>.</p>
 <h2>The four pairs at a glance</h2>
-${pairTable(PAIRS.filter((p) => p.hasNotes))}
+${pairTable(TOP4)}
 <h2>Pair by pair</h2>
-${PAIRS.filter((p) => p.hasNotes).map((p) => { const a = BY[p.a], b = BY[p.b]; return `<h3 class="pairh">${esc(a.full)} vs ${esc(b.full)}</h3>${productCard(a)}${productCard(b)}`; }).join('\n')}
+${TOP4.map((p) => { const a = BY[p.a], b = BY[p.b]; return `<h3 class="pairh">${esc(a.full)} vs ${esc(b.full)}</h3>${productCard(a)}${productCard(b)}`; }).join('\n')}
 <h2>How to shop for a dupe</h2>
 <ul>
 <li><b>Treat the notes as a starting point.</b> Two fragrances can share many notes and still smell different, because of the ratio of notes and the base materials.</li>
@@ -307,7 +311,7 @@ ${faqBlock([
   ['Are dupes the same as counterfeits?', 'No. A counterfeit pretends to be the original brand. The alternatives listed here are sold under their own brand names. Our buttons go to Amazon, and you should check the seller and the listing.'],
   ['Will a dupe smell exactly like the original?', 'Probably not exactly. Fragrances change from person to person and from batch to batch. Use our notes and the community comparisons as a guide.']
 ])}
-${sourcesFor(F.filter((f) => f.pair || f.pairs))}
+${sourcesFor(TOP4.flatMap((p) => [BY[p.a], BY[p.b]]))}
 ${disclosureBox}
 </article>`;
   posts.push({ slug, title, desc, body, blurb: 'Four popular designer and niche fragrances next to the alternatives people compare them to, with published notes and links.', kicker: 'POPULAR PAIRS', hero: F.find((f) => f.slug.includes('armaf')) });
@@ -315,7 +319,7 @@ ${disclosureBox}
 
 // POST 2: under $50
 {
-  const list = F.filter((f) => f.role === 'alternative' && f.tier === 'Under $50');
+  const list = topAlts(F.filter((f) => f.role === 'alternative' && f.tier === 'Under $50'), 25);
   const slug = 'best-fragrance-dupes-under-50-2026';
   const title = `Best Fragrance Dupes Under $50: ${list.length} Picks for 2026`;
   const desc = 'Affordable fragrance alternatives to popular designer and niche scents, typically priced under $50, with published notes and Amazon links.';
@@ -347,7 +351,7 @@ ${disclosureBox}
 
 // POST 3: winter
 {
-  const list = F.filter((f) => f.season.includes('Winter') && f.role === 'alternative');
+  const list = topAlts(F.filter((f) => f.season.includes('Winter') && f.role === 'alternative'), 20);
   const slug = 'best-winter-fragrance-dupes-2026';
   const title = 'Best Warm Winter Fragrance Dupes for 2026';
   const desc = 'Warm, sweet and spicy fragrances for fall and winter, with affordable alternatives to popular niche scents, published notes and Amazon links.';
