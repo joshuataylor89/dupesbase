@@ -1358,12 +1358,15 @@ ${disclosureBox}`;
   write(`house/${slugify(b)}`, page({ title: `${b} Fragrances: Notes and Dupes | ${cfg.siteName}`, desc: `Every ${b} fragrance in our dupes database, with published notes and Amazon links.`, url: `/house/${slugify(b)}/`, body, crumbs: [['Home', '/'], ['Database', '/database/'], [b, `/house/${slugify(b)}/`]] }));
 }
 
+const PBIO = fs.existsSync(path.join(root, 'data', 'perfumers.json')) ? JSON.parse(fs.readFileSync(path.join(root, 'data', 'perfumers.json'), 'utf8')) : {};
+const perfumerBio = (n) => { const x = PBIO[n]; if (!x) return ''; return `<section class="brand-bio"><div class="brand-bio-txt">${(x.facts || []).length ? `<ul class="brand-facts">${x.facts.map(([k, v]) => `<li><b>${esc(v)}</b><span>${esc(k)}</span></li>`).join('')}</ul>` : ''}${(x.bio || []).map((t) => `<p>${esc(t)}</p>`).join('')}</div></section>`; };
 const perfumerList = Object.keys(PERFUMERS).sort((a, b) => a.localeCompare(b));
 for (const n of perfumerList) {
   const list = PERFUMERS[n].slice().sort((a, b) => (b.year || 0) - (a.year || 0) || a.full.localeCompare(b.full));
   const houses_ = [...new Set(list.map((f) => f.brand))];
   const body = `<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/perfumers/">Perfumers</a> / ${esc(n)}</nav>
 <span class="pill">PERFUMER</span><h1>${esc(n)}</h1>
+${perfumerBio(n)}
 <p class="lead">${list.length} fragrance${list.length > 1 ? 's' : ''} by ${esc(n)} in our database, for ${houses_.map(esc).join(', ')}.</p>
 <div class="hh-list hh-preview brand-list">${list.map(houseRow).join('\n')}</div>
 ${disclosureBox}`;
