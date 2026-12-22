@@ -1301,7 +1301,7 @@ for (const f of F) {
   ${carousel(f)}
   <div class="buy-top">${buyBtn(f, 'hh-buy dv-buy')}</div>
   <a class="btn dv-cmp" href="/compare/?a=${f.slug}" rel="nofollow">Compare with another fragrance</a>
-  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ...(EXTRAS.has(f.slug) ? [['Perfumer', f.perfumer || 'Not listed'], ['Status', f.status || 'No discontinuation reported']] : []), ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
+  <div class="dv-box">${kv([['Type', roleLabel(f)], ['Released', f.year ? String(f.year) : ''], ['Concentration', f.concentration], ['Gender', f.gender], ['Size', f.size], ...((f.perfumer || EXTRAS.has(f.slug)) ? [['Perfumer', f.perfumer || 'Not listed']] : []), ...(EXTRAS.has(f.slug) ? [['Status', f.status || 'No discontinuation reported']] : []), ['Price tier', f.tier + ' (approx.)'], ...(f.price ? [['Price', priceTxt(f.price) + ' (' + priceNote(f.price) + ')']] : [])])}</div>
   ${similarList(f) ? `<h2 class="dv-sim">${f.role === 'original' ? 'Commonly compared alternatives' : 'Commonly compared to'}</h2>${similarList(f)}` : ''}
   <div class="buy-m">${buyBtn(f, 'hh-buy dv-buy')}</div>
 </aside>
