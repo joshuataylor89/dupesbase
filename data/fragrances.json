@@ -29654,21 +29654,20 @@
   "size": "75 ml",
   "tier": "Not rated",
   "top": [
-   "Marshamallow",
-   "Chocolate",
+   "Chocolate Marshmallow",
    "Candied Ginger",
    "Bergamot"
   ],
   "heart": [
    "Madagascar Vanilla",
    "Coconut Milk",
-   "Jasmine"
+   "Jasmine Petals"
   ],
   "base": [
-   "Whipped Cream",
-   "Sugar",
-   "Musk",
-   "Cashmere Wood"
+   "Chantilly Cream",
+   "Sugared Musks",
+   "Cashmere Wood",
+   "Sugar"
   ],
   "accords": [
    "Sweet",
@@ -29681,10 +29680,10 @@
    "Fall",
    "Winter"
   ],
-  "notesNote": "Notes as listed by Fragrantica.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica: Sabrina Carpenter Sweet Tooth",
-   "url": "https://www.fragrantica.com/"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "longevity": "4–6 hours",
   "seasonSource": "FragranceX",
@@ -29692,7 +29691,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/sabrina-carpenter-sweet-tooth-eau-de-parfum-75ml"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Soft to Moderate (1–2 hrs)",
+  "perfumer": "Gil Clavien"
  },
  {
   "name": "Fresh Cream Warm Cashmere",
@@ -31090,23 +31090,22 @@
   "size": "75 ml",
   "tier": "Not rated",
   "top": [
-   "Cherry",
-   "Brown sugar",
-   "Plum",
-   "Apple"
+   "Cherry Cosmo",
+   "Glazed Apple",
+   "Plum Nectar",
+   "Brown Sugar"
   ],
   "heart": [
    "Dark Chocolate",
-   "Vanilla Orchid",
    "Red Poppy",
-   "Peony"
+   "Vanilla Orchid",
+   "Peony Blossom"
   ],
   "base": [
-   "Musk",
    "Cashmere Wood",
-   "Amber",
-   "Patchouli",
-   "Resin"
+   "Sensual Musk",
+   "Patchouli Elixir",
+   "Amber Resin"
   ],
   "accords": [
    "Sweet",
@@ -31118,17 +31117,18 @@
    "Warm Spicy"
   ],
   "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica: Sabrina Carpenter Sweet Tooth Cherry Baby",
-   "url": "https://www.fragrantica.com/"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/sabrina-carpenter-sweet-tooth-cherry-baby-eau-de-parfum-75ml"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Moderate (2–3 hrs)",
+  "longevity": "5–7 hours",
+  "perfumer": "Gil Clavien"
  },
  {
   "name": "Libre L'Eau Nue",
@@ -34768,19 +34768,22 @@
   "size": "75 ml",
   "tier": "Not rated",
   "top": [
-   "Candied Lemon",
-   "Sugar",
-   "Bergamot"
+   "Candied Lemon Zest",
+   "Italian Bergamot",
+   "Sugar Crystals",
+   "Neroli"
   ],
   "heart": [
    "Limoncello",
    "Meringue",
-   "Condensed Milk"
+   "Sweetened Condensed Milk",
+   "Jasmine",
+   "Orange Blossom",
+   "Violet"
   ],
   "base": [
-   "Graham Crackers",
-   "Vanilla",
-   "Chantilly Cream",
+   "Graham Cracker Crust",
+   "Vanilla Whipped Cream",
    "Tonka Bean"
   ],
   "accords": [
@@ -34794,18 +34797,19 @@
    "Spring",
    "Summer"
   ],
-  "notesNote": "Notes as listed by Fragrantica.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica: Sabrina Carpenter Sweet Tooth Lemon Pie",
-   "url": "https://www.fragrantica.com/"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "seasonSource": "FragranceX",
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/sabrina-carpenter-sweet-tooth-lemon-pie-eau-de-parfum-75ml"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Soft to Moderate (1–2 hrs)",
+  "longevity": "3–5 hours",
+  "perfumer": "Gil Clavien"
  },
  {
   "name": "Sweet Tooth Me Espresso",
@@ -34817,19 +34821,20 @@
   "size": "",
   "tier": "Not rated",
   "top": [
-   "Espresso",
-   "Cappuccino",
-   "Cocoa"
+   "Espresso Bean",
+   "Cocoa Powder",
+   "Night-Blooming Jasmine",
+   "Cappuccino"
   ],
   "heart": [
-   "Biscuit",
-   "Jasmine",
+   "Biscotti",
+   "Whipped Cream",
    "Vanilla Orchid"
   ],
   "base": [
-   "Whipped Cream",
-   "Caramel",
-   "Amber"
+   "Caramel Drizzle",
+   "Sugared Amber",
+   "Madagascar Vanilla"
   ],
   "accords": [
    "Sweet",
@@ -34843,17 +34848,18 @@
    "Amber"
   ],
   "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica: Sabrina Carpenter Sweet Tooth Me Espresso",
-   "url": "https://www.fragrantica.com/"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "Boozyshop",
    "url": "https://boozyshop.com/products/sabrina-carpenter-sweet-tooth-me-espresso-eau-de-parfum"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Moderate",
+  "longevity": "5–7 hours",
+  "perfumer": "Gil Clavien"
  },
  {
   "name": "Sweet Tooth Caramel Dream",
@@ -34865,24 +34871,23 @@
   "size": "75 ml",
   "tier": "Not rated",
   "top": [
-   "Sugar",
+   "Caramel",
    "Almond Milk",
-   "Orange",
-   "Freesia",
-   "Lemon"
+   "Sugared Lemon",
+   "Orange Zest",
+   "Freesia"
   ],
   "heart": [
-   "Dark Chocolate",
+   "Dark Chocolate Bean",
    "Vanilla",
-   "Orange Blossom",
-   "Orchid"
+   "Tiger Orchid",
+   "Orange Blossom"
   ],
   "base": [
-   "Caramel",
+   "Caramelized Amber",
    "Patchouli",
    "Sandalwood",
-   "Musk",
-   "Amber"
+   "Fluffy Musk"
   ],
   "accords": [
    "Sweet",
@@ -34897,17 +34902,18 @@
    "Almond"
   ],
   "season": [],
-  "notesNote": "Notes as listed by Fragrantica.",
+  "notesNote": "Notes as listed in a spreadsheet supplied to DupesBase by the site owner.",
   "source": {
-   "name": "Fragrantica: Sabrina Carpenter Sweet Tooth Caramel Dream",
-   "url": "https://www.fragrantica.com/"
+   "name": "Notes spreadsheet supplied to DupesBase by the site owner",
+   "url": ""
   },
   "factsSource": {
    "name": "Boozyshop",
    "url": "https://boozyshop.com/products/sabrina-carpenter-sweet-tooth-caramel-dream-eau-de-parfum"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "projection": "Moderate (2–3 hrs)",
+  "longevity": "6–8 hours",
+  "perfumer": "Gil Clavien"
  },
  {
   "name": "Le Chypre Du Nil",
@@ -156990,6 +156996,171 @@
   "projection": "Moderate (1.5 hrs)",
   "longevity": "6–7 hours",
   "year": 0,
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Bonbon",
+  "brand": "Viktor & Rolf",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "La Nuit Trésor à la Folie",
+  "brand": "Lancôme",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Bake",
+  "brand": "Akro",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Chelsea Morning",
+  "brand": "Lush",
+  "role": "original",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Private Show",
+  "brand": "Britney Spears",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Bare Vanilla",
+  "brand": "Victoria's Secret",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Tart Deco",
+  "brand": "Snif",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Whipped Cherry",
+  "brand": "Clean Reserve",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "STME# Perfume Oil",
+  "brand": "Gold Star Fragrances",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "French Coffee",
+  "brand": "Al Rehab",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
+  "accords": [],
+  "season": []
+ },
+ {
+  "name": "Coffee Addict",
+  "brand": "Theodoros Kalotinis",
+  "role": "alternative",
+  "year": "",
+  "concentration": "",
+  "gender": "",
+  "size": "",
+  "tier": "Not rated",
+  "top": [],
+  "heart": [],
+  "base": [],
   "accords": [],
   "season": []
  }
