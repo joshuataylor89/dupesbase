@@ -51,7 +51,8 @@
    "url": "https://www.myperfumeshop.com/products/creed-aventus-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Club de Nuit Intense Man",
@@ -165,7 +166,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/kilian-angels-share-eau-de-parfum-100ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Benoist Lapouza"
  },
  {
   "name": "Khamrah",
@@ -364,7 +366,8 @@
   ],
   "longevity": "12+ hours",
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "9PM",
@@ -812,7 +815,8 @@
    "url": "https://parfums-de-marly.com/products/althair"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Liquid Brun",
@@ -914,7 +918,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Pride La Collection D'Antiquites",
@@ -1089,7 +1094,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-imagination-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Amber Oud Aqua Dubai",
@@ -1273,7 +1279,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Odyssey Mandarin Sky",
@@ -1520,7 +1527,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-acqua-di-gio-profondo-parfum"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Jorge Di Profondo",
@@ -1633,7 +1641,8 @@
    "name": "Fragrance Market",
    "url": "https://fragrancemarket.com/products/fahrenheit-cologne-for-men"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Jean-Louis Sieuzac, Michel Almairac"
  },
  {
   "name": "Fortnight",
@@ -1740,7 +1749,8 @@
    "Ombré Leather (2018)"
   ],
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Ombre Flame Aura",
@@ -1836,7 +1846,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/initio-oud-for-greatness-eau-de-parfum-90ml"
   },
-  "projection": "Strong / Room-Filling (3 hrs)"
+  "projection": "Strong / Room-Filling (3 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Oud For Glory",
@@ -1935,7 +1946,8 @@
    "url": "https://www.justmylook.com/products/amouage-interlude-man-eau-de-parfum-100ml"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Pierre Negrin"
  },
  {
   "name": "Shaghaf Oud Abyad",
@@ -2251,7 +2263,8 @@
   },
   "longevity": "8–12 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Radical Brown",
@@ -2356,7 +2369,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Mystique Bouquet",
@@ -2649,7 +2663,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-ombre-nomade-edp"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Night Shadow",
@@ -3148,7 +3163,8 @@
    "url": "https://parfums-de-marly.com/products/percival"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Legend",
@@ -3196,7 +3212,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Stronger With You Tobacco",
@@ -3341,7 +3358,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/maison-francis-kurkdjian-grand-soir-eau-de-parfum-70ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Eternal Oud",
@@ -3438,7 +3456,8 @@
    "url": "https://www.justmylook.com/products/initio-paragon-extrait-de-parfum-90ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Pride Vintage Radio",
@@ -3528,7 +3547,8 @@
    "url": "https://www.myperfumeshop.com/products/jean-paul-gaultier-le-male-elixir-parfum"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "The Kingdom",
@@ -3621,7 +3641,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-california-dream-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Moroccan Dream",
@@ -3702,7 +3723,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/valentino-uomo-born-in-roma-eau-de-toilette-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Antoine Maisondieu"
  },
  {
   "name": "Voyage Brown",
@@ -3794,7 +3816,8 @@
   },
   "longevity": "4–5 hours",
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Fawah Midnight Edition",
@@ -3944,7 +3967,8 @@
    "url": "https://www.justmylook.com/products/maison-francis-kurkdjian-724-eau-de-parfum-70ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Breeze",
@@ -4406,7 +4430,8 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch, Sonia Constant"
  },
  {
   "name": "Glacier Bella",
@@ -4508,7 +4533,8 @@
    "url": "https://www.myperfumeshop.com/products/tom-ford-bitter-peach-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Coral Blush",
@@ -4857,7 +4883,8 @@
   "projection": "Strong",
   "perfSource": "MyPerfumeShop",
   "seasonSource": "FragranceX",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Perseus",
@@ -5113,7 +5140,8 @@
    "url": "https://parfums-de-marly.com/products/haltane"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Supremacy In Oud",
@@ -5217,7 +5245,8 @@
   },
   "longevity": "8–10 hours",
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Perlador",
@@ -5313,7 +5342,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/creed-millesime-imperial-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Club De Nuit Milestone",
@@ -5423,7 +5453,8 @@
   "longevity": "4–6 hours",
   "perfSource": "MyPerfumeShop",
   "projection": "Moderate",
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "perfumer": "Rodrigo Flores-Roux"
  },
  {
   "name": "Pacific Blue",
@@ -5800,7 +5831,8 @@
    "url": "https://www.parfumo.com/Perfumes/Versace/Eros_Eau_de_Toilette"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "Imperial Blue",
@@ -5886,7 +5918,7 @@
   "aliases": [
    "Dior Homme Intense 2025"
   ],
-  "perfumer": "François Demachy",
+  "perfumer": "François Demachy, Olivier Polge",
   "longevity": "8+ hours",
   "seasonSource": "FragranceX",
   "factsSource": {
@@ -5979,7 +6011,8 @@
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-bad-boy-cobalt-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "Shiyaaka Shadow",
@@ -6086,7 +6119,8 @@
    "url": "https://www.justmylook.com/products/nishane-ani-extrait-de-parfum-100ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Cécile Zarokian"
  },
  {
   "name": "Spectre Ghost",
@@ -6190,7 +6224,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/tom-ford-noir-extreme-parfum"
-  }
+  },
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Odyssey Homme",
@@ -6273,7 +6308,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Aura Manga Splash",
@@ -6507,7 +6543,8 @@
    "Yum Pistachio Gelato | 33"
   ],
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Yummy Pistachio Oud",
@@ -6818,7 +6855,8 @@
   },
   "longevity": "8+ hours",
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Quentin Bisch, Louise Turner, Sonia Constant"
  },
  {
   "name": "Mayar",
@@ -7184,7 +7222,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-very-good-girl-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Hayaati Florence",
@@ -8149,7 +8188,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/maison-francis-kurkdjian-oud-satin-mood-edp"
   },
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Oud Satin",
@@ -8228,7 +8268,8 @@
    "url": "https://www.parfumo.com/Perfumes/Chanel/Bleu_de_Chanel_Eau_de_Parfum"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Club De Nuit Blue Iconic",
@@ -8444,7 +8485,8 @@
    "url": "https://www.myperfumeshop.com/products/escentric-molecules-molecule-01-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Geza Schoen"
  },
  {
   "name": "Monocline 01",
@@ -8525,7 +8567,8 @@
    "url": "https://www.myperfumeshop.com/products/paco-rabanne-fame-parfum"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Yara Tous",
@@ -8840,7 +8883,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/versace-eros-flame-eau-de-parfum-100ml"
   },
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Versencia Rouge",
@@ -9225,7 +9269,8 @@
    "url": "https://www.myperfumeshop.com/products/hermes-terre-dhermes-eau-givree-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Toro Pour Homme Glace",
@@ -9317,7 +9362,8 @@
    "url": "https://www.justmylook.com/products/creed-aventus-cologne-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Insurrection II Pure",
@@ -9422,7 +9468,8 @@
    "url": "https://parfums-de-marly.com/products/delina-exclusif"
   },
   "longevity": "up to 8 hours",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Thouq",
@@ -9623,7 +9670,8 @@
    "url": "https://www.justmylook.com/products/kilian-love-dont-be-shy-eau-de-parfum-100ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Honorine Blanc, Calice Becker"
  },
  {
   "name": "Floral Marshmallow",
@@ -10300,7 +10348,8 @@
    "url": "https://www.myperfumeshop.com/products/by-kilian-back-to-black-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Calice Becker"
  },
  {
   "name": "When Soul Gets High",
@@ -10860,7 +10909,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-acqua-di-gio-profumo-edp"
-  }
+  },
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Jorge Di Profumo",
@@ -11051,7 +11101,8 @@
    "name": "Fragrance Market",
    "url": "https://fragrancemarket.com/products/le-male-le-parfum-eau-de-parfum-spray-for-men-by-jean-paul-gaultier"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Glacier Le Noir",
@@ -11231,7 +11282,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Prive",
@@ -11607,7 +11659,8 @@
    "name": "Fragrance Market",
    "url": "https://fragrancemarket.com/products/soleil-blanc-eau-de-parfum"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Solar Blanc",
@@ -11818,7 +11871,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Bertrand Duchaufour"
  },
  {
   "name": "Moonstone Bleu",
@@ -12589,7 +12643,8 @@
    "url": "https://fragrancemarket.com/products/le-beau-le-parfum-eau-de-parfum"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Glacier Bold",
@@ -12787,7 +12842,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Pinnace Noir",
@@ -12883,7 +12939,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Kismet Moscow",
@@ -13128,7 +13185,8 @@
    "Black Panthom"
   ],
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Honorine Blanc, Sidonie Lancesseur"
  },
  {
   "name": "Spectre Wraith",
@@ -13526,7 +13584,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Golden Hour",
@@ -13620,7 +13679,8 @@
    "url": "https://www.myperfumeshop.com/products/kilian-straight-to-heaven-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "A Fairy Tale",
@@ -13710,7 +13770,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-limmensite-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Jean Lowe Immortel",
@@ -13816,7 +13877,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Dapper",
@@ -13914,7 +13976,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-pacific-chill-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Pinnace",
@@ -14221,7 +14284,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/creed-green-irish-tweed-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Raghba",
@@ -14392,7 +14456,8 @@
    "Bottega Veneta Pour Homme"
   ],
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Antoine Maisondieu, Michel Almairac"
  },
  {
   "name": "Supremacy Noir",
@@ -14481,7 +14546,8 @@
    "url": "https://www.myperfumeshop.com/products/le-labo-santal-33-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Frank Voelkl"
  },
  {
   "name": "Game Of Spades Bid",
@@ -14685,7 +14751,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/initio-side-effect-eau-de-parfum-90ml"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "After Effect",
@@ -14776,7 +14843,8 @@
    "A*Men Pure Malt"
   ],
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Star Men Nebula",
@@ -14880,7 +14948,8 @@
    "url": "https://www.myperfumeshop.com/products/givenchy-gentleman-reserve-privee-edp-for-men"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Inekas Luna",
@@ -15066,7 +15135,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Marie Salamagne"
  },
  {
   "name": "Libre Intense",
@@ -15121,7 +15191,8 @@
    "url": "https://www.justmylook.com/products/yves-saint-laurent-libre-intense-eau-de-parfum-90ml"
   },
   "seasonSource": "MyPerfumeShop",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Dominique Ropion, Anne Flipo"
  },
  {
   "name": "Leonie Intense",
@@ -15214,7 +15285,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/paco-rabanne-phantom-parfum"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Jean-Christophe Hérault, Louise Turner"
  },
  {
   "name": "Iconic",
@@ -15497,7 +15569,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-acqua-di-gio-parfum"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Jorge Di Aqua",
@@ -15718,7 +15791,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Kirké",
@@ -16951,7 +17025,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-afternoon-swim-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Pinnace Oryn",
@@ -17043,7 +17118,8 @@
    "url": "https://www.myperfumeshop.com/products/paco-rabanne-1-million-lucky-edt"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Ishq Al Shuyuk Silver",
@@ -17314,7 +17390,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "For Men Absolute",
@@ -17362,7 +17439,8 @@
    "url": "https://www.justmylook.com/products/bentley-for-men-absolute-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Invictus",
@@ -17415,7 +17493,8 @@
    "url": "https://www.myperfumeshop.com/products/paco-rabanne-invictus-parfum"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Dominique Ropion, Anne Flipo"
  },
  {
   "name": "Najdia",
@@ -17716,7 +17795,8 @@
    "url": "https://www.myperfumeshop.com/products/chanel-allure-homme-sport"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Alpine Homme Sport",
@@ -17899,7 +17979,8 @@
    "url": "https://www.myperfumeshop.com/products/kilian-apple-brandy-on-the-rocks-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Mawj Appletini",
@@ -18019,7 +18100,8 @@
    "url": "https://www.myperfumeshop.com/products/amouage-jubilation-xxv-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Bertrand Duchaufour"
  },
  {
   "name": "Jubilee XXVI",
@@ -18223,7 +18305,8 @@
    "url": "https://www.myperfumeshop.com/products/nishane-shem-extrait-de-parfum"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Cécile Zarokian"
  },
  {
   "name": "Sultry Woods",
@@ -18403,7 +18486,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-orage-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Tempète Jacques Yves",
@@ -18496,7 +18580,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Fakhar Gold",
@@ -18700,7 +18785,8 @@
    "url": "https://www.myperfumeshop.com/products/guerlain-lhomme-ideal-extreme-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "Supreme L'homme Extreme",
@@ -19167,7 +19253,8 @@
    "url": "https://www.myperfumeshop.com/products/dior-sauvage-elixir"
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Zukhruf Black",
@@ -19373,7 +19460,8 @@
   "factsSource": {
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/carolina-herrera-good-girl-eau-de-parfum-10ml"
-  }
+  },
+  "perfumer": "Louise Turner"
  },
  {
   "name": "BAD Femme",
@@ -20253,7 +20341,8 @@
   },
   "longevity": "5–6 hours",
   "seasonSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Detour Noir Exclusif",
@@ -20370,7 +20459,8 @@
    "url": "https://parfums-de-marly.com/products/layton"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Detour Noir",
@@ -20476,7 +20566,8 @@
    "url": "https://fragrancemarket.com/products/armani-code-profumo-parfum-spray-for-men-by-giorgio-armani"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Bound For Men",
@@ -20563,7 +20654,8 @@
    "url": "https://fragrancemarket.com/products/hermes-terre-d-hermes-mens-eau-de-toilette-spray"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "Legend",
@@ -21141,7 +21233,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/tom-ford-lost-cherry-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Forbidden Love",
@@ -21320,7 +21413,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Island Dreams",
@@ -21781,7 +21875,8 @@
    "url": "https://www.justmylook.com/products/tom-ford-black-orchid-eau-de-parfum-10ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Pierre Negrin"
  },
  {
   "name": "Orchid Noir",
@@ -21948,7 +22043,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/creed-silver-mountain-water-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Club de Nuit Sillage",
@@ -22162,7 +22258,8 @@
    "url": "https://www.myperfumeshop.com/products/kilian-angels-share-paradis-extrait-de-parfum"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Benoist Lapouza"
  },
  {
   "name": "Royal Blend Sequoia",
@@ -22544,7 +22641,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/tom-ford-tuscan-leather-eau-de-parfum-100ml"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "La Yuqawam Pour Homme",
@@ -23924,7 +24022,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Strong / Beast Mode (3+ hrs)",
-  "longevity": "10–12+ hours"
+  "longevity": "10–12+ hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Musamam Black Intense",
@@ -24384,7 +24483,8 @@
    "url": "https://www.myperfumeshop.com/products/lancome-la-nuit-tresor-edp"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Mystique",
@@ -27722,7 +27822,8 @@
   },
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Delilah",
@@ -27820,7 +27921,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Woody Oakmoss",
@@ -27912,7 +28014,8 @@
    "url": "https://www.myperfumeshop.com/products/valentino-donna-born-in-roma-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Ambery Jasmine",
@@ -28017,7 +28120,8 @@
    "url": "https://www.justmylook.com/products/dior-jadore-eau-de-parfum-150ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Calice Becker"
  },
  {
   "name": "Floral Pear",
@@ -28119,7 +28223,8 @@
   "factsSource": {
    "name": "Fragrance Market",
    "url": "https://fragrancemarket.com/products/yves-saint-laurent-libre-eau-de-parfum-for-women"
-  }
+  },
+  "perfumer": "Dominique Ropion, Carlos Benaïm, Anne Flipo"
  },
  {
   "name": "Leonie",
@@ -28265,7 +28370,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/byredo-mojave-ghost-eau-de-parfum-100ml"
   },
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Petra Viola",
@@ -28367,7 +28473,8 @@
    "url": "https://www.justmylook.com/products/gucci-flora-gorgeous-gardenia-eau-de-parfum-100ml"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Floral Gardenia",
@@ -28452,7 +28559,8 @@
    "url": "https://www.justmylook.com/products/viktor-rolf-flowerbomb-eau-de-parfum-20ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Polge, Dominique Ropion, Carlos Benaïm"
  },
  {
   "name": "Gourmand White Flowers",
@@ -28552,7 +28660,8 @@
    "url": "https://www.justmylook.com/products/lancome-la-vie-est-belle-eau-de-parfum-100ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Olivier Polge, Dominique Ropion, Anne Flipo"
  },
  {
   "name": "Queen of Life",
@@ -28635,7 +28744,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Frank Voelkl"
  },
  {
   "name": "Radiant Nectar",
@@ -28678,7 +28788,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Frank Voelkl"
  },
  {
   "name": "Wood Sage & Sea Salt",
@@ -28717,7 +28828,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Wood & Sage",
@@ -29020,7 +29132,8 @@
    "url": "https://www.myperfumeshop.com/products/hermes-un-jardin-sur-le-nil-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "River of Nil",
@@ -29195,7 +29308,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Cloud Pink",
@@ -29386,7 +29500,8 @@
    "url": "https://www.myperfumeshop.com/products/diptyque-orpheon-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Jazz Club",
@@ -31815,7 +31930,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "Dulce",
@@ -32824,7 +32940,8 @@
    "url": "https://www.fragrantica.com/"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Sauvage Eau Forte",
@@ -33330,7 +33447,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-acqua-di-gio-absolu-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Antoine Maisondieu"
  },
  {
   "name": "Acqua di Gio Blue Edition Pour Homme",
@@ -33421,7 +33539,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-acqua-di-gio-parfum"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Flowerbomb Pretty Peony",
@@ -33845,7 +33964,8 @@
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-stronger-with-you-freeze-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Benoist Lapouza"
  },
  {
   "name": "Stronger With You Leather",
@@ -34030,7 +34150,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-emporio-armani-because-its-you-edp"
-  }
+  },
+  "perfumer": "Sophie Labbé"
  },
  {
   "name": "Emporio Armani Diamonds Club",
@@ -35665,7 +35786,8 @@
    "url": "https://www.myperfumeshop.com/products/guerlain-lhomme-ideal-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "His Ideal Parfum",
@@ -38836,7 +38958,8 @@
   "longevity": "3–5 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Rodrigo Flores-Roux"
  },
  {
   "name": "Purest Artisan",
@@ -38904,7 +39027,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Gary's Den",
@@ -39960,7 +40084,8 @@
   },
   "longevity": "up to 2 hours",
   "seasonSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Red Moon Ocean",
@@ -40315,7 +40440,8 @@
    "url": "https://www.chaosfragrances.com/products/cool-water-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Egra",
@@ -40580,7 +40706,8 @@
   "longevity": "4–6 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Bet on Red",
@@ -40660,7 +40787,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Signature Night",
@@ -41067,7 +41195,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Kaheela Platinum",
@@ -42317,7 +42446,8 @@
    "url": "https://www.chaosfragrances.com/products/dior-fahrenheit-le-parfum"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Sedley",
@@ -42407,7 +42537,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Polge"
  },
  {
   "name": "Spicebomb Dark Leather",
@@ -42540,7 +42671,8 @@
   "perfSource": "MyPerfumeShop",
   "projection": "Strong",
   "seasonSource": "MyPerfumeShop",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Eros Parfum",
@@ -42777,7 +42909,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "K Parfum",
@@ -43037,7 +43170,8 @@
    "Palisander rosewood",
    "Sclarene"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Toy Boy",
@@ -43088,7 +43222,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Antoine Maisondieu"
  },
  {
   "name": "Declaration Parfum",
@@ -43129,7 +43264,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Mathilde Laurent"
  },
  {
   "name": "Z-14 Cologne",
@@ -43434,7 +43570,8 @@
    "url": "https://www.justmylook.com/products/yves-saint-laurent-lhomme-eau-de-toilette-100ml"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "Chrome Legend",
@@ -43527,7 +43664,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/calvin-klein-eternity-aqua-edt-for-men"
   },
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Homme Sport",
@@ -43663,7 +43801,8 @@
   "projection": "Strong",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "K",
@@ -43801,7 +43940,8 @@
    "url": "https://www.justmylook.com/products/givenchy-pi-eau-de-toilette-100ml"
   },
   "longevity": "6–8 hours",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Polo",
@@ -43841,7 +43981,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "La Nuit de L'Homme",
@@ -43872,7 +44013,8 @@
    "url": "https://www.chaosfragrances.com/products/la-nuit-de-l-homme-yves-saint-laurent-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Dominique Ropion, Anne Flipo"
  },
  {
   "name": "212",
@@ -43951,7 +44093,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Curve",
@@ -44094,7 +44237,8 @@
    "url": "https://www.justmylook.com/products/ralph-lauren-polo-sport-eau-de-toilette-125ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Opium",
@@ -44133,7 +44277,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Louis Sieuzac"
  },
  {
   "name": "Himalaya",
@@ -44260,7 +44405,8 @@
    "url": "https://www.justmylook.com/products/prada-luna-rossa-eau-de-toilette-150ml-v1"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Spicebomb Extreme",
@@ -44508,7 +44654,8 @@
    "url": "https://www.myperfumeshop.com/products/prada-lhomme-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Eternity",
@@ -44555,7 +44702,8 @@
    "url": "https://www.myperfumeshop.com/products/calvin-klein-eternity-edt-for-men"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Open Road",
@@ -44897,7 +45045,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Edmond Roudnitska"
  },
  {
   "name": "Bad Boy Extreme",
@@ -44940,7 +45089,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/carolina-herrera-bad-boy-extreme-eau-de-parfum-100ml"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Gentleman Boisee",
@@ -44981,7 +45131,8 @@
   },
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "L'Eau d'Issey Pour Homme Intense",
@@ -45269,7 +45420,8 @@
    "url": "https://www.justmylook.com/products/montblanc-legend-spirit-eau-de-toilette-100ml"
   },
   "longevity": "6–8 hours",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Pour Homme",
@@ -45350,7 +45502,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/valentino-uomo-born-in-roma-coral-fantasy-edt"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "Uomo Born In Roma Intense",
@@ -45389,7 +45542,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Antoine Maisondieu"
  },
  {
   "name": "The Scent Of Peace",
@@ -45660,7 +45814,8 @@
   "longevity": "8–10 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Pierre Negrin"
  },
  {
   "name": "Atlas",
@@ -46305,7 +46460,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/john-varvatos-artisan-edt"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Rodrigo Flores-Roux"
  },
  {
   "name": "L'Homme Intense",
@@ -46340,7 +46496,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Erolfa",
@@ -46488,7 +46645,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Paul Guerlain"
  },
  {
   "name": "Sexual",
@@ -46671,7 +46829,8 @@
   "longevity": "8–12 hours",
   "accordsSource": "FragranceX",
   "seasonSource": "MyPerfumeShop",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Unwind",
@@ -47007,7 +47166,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Viking",
@@ -47311,7 +47471,8 @@
    "url": "https://www.myperfumeshop.com/products/prada-amber-pour-homme-edt"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Uomo Born In Roma Yellow Dream",
@@ -47355,7 +47516,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/valentino-uomo-born-in-roma-yellow-dream-edt"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Olivier Pescheux, Sonia Constant"
  },
  {
   "name": "Bottled Infinite",
@@ -47623,7 +47785,8 @@
    "url": "https://www.myperfumeshop.com/products/cartier-pasha-de-cartier-edition-noire-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Mathilde Laurent"
  },
  {
   "name": "Viking Cologne",
@@ -48639,7 +48802,8 @@
    "url": "https://www.justmylook.com/products/tommy-hilfiger-tommy-eau-de-toilette-100ml"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Myslf",
@@ -48691,7 +48855,8 @@
    "Yves Saint Laurent MYSLF Eau de Parfum",
    "Myself EDP",
    "Yves Saint Laurent Myself EDP"
-  ]
+  ],
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "Ice Dive",
@@ -48870,7 +49035,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/givenchy-gentlemen-only-edt-for-men"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Copper Black",
@@ -48958,7 +49124,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/lalique-encre-noire-eau-de-toilette-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Eau de Parfum",
@@ -49081,7 +49248,8 @@
   ],
   "seasonSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Danger Pour Homme",
@@ -49213,7 +49381,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Hello",
@@ -49626,7 +49795,8 @@
    "url": "https://www.justmylook.com/products/davidoff-champion-eau-de-toilette-90ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "Pour Homme",
@@ -51448,7 +51618,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Voyage Sport",
@@ -51836,7 +52007,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Escape",
@@ -51878,7 +52050,8 @@
    "url": "https://www.chaosfragrances.com/products/escape-edt-2"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Pure Game",
@@ -52359,7 +52532,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/givenchy-xeryus-rouge-edt"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Seductive Homme Blue",
@@ -53679,7 +53853,8 @@
    "url": "https://www.myperfumeshop.com/products/davidoff-adventure-edt-for-men"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Zino",
@@ -53728,7 +53903,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Vetyverio",
@@ -53761,7 +53937,8 @@
    "url": "https://www.myperfumeshop.com/products/diptyque-vetyverio-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Light Blue Summer Vibes",
@@ -53941,7 +54118,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "Zenith Blue",
@@ -54126,7 +54304,8 @@
    "url": ""
   },
   "longevity": "6–8 hours",
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Maurice Roucel"
  },
  {
   "name": "Opera",
@@ -54295,7 +54474,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Santal de Paris",
@@ -54597,7 +54777,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "D'hommes Sport",
@@ -55005,7 +55186,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Agar",
@@ -56209,7 +56391,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Primal Code",
@@ -57941,7 +58124,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "His Royalty L'Eau",
@@ -58546,7 +58730,8 @@
   "longevity": "2–4 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Edmond Roudnitska"
  },
  {
   "name": "Cosmic Giardino",
@@ -61087,7 +61272,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Pierre Negrin"
  },
  {
   "name": "King's Holy Grail Oud",
@@ -62779,7 +62965,8 @@
    "url": "https://www.justmylook.com/products/ariana-grande-r-e-m-eau-de-parfum-100ml"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Suit & Tie",
@@ -64017,7 +64204,8 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "9–11 hours"
+  "longevity": "9–11 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "The Lion's Club Majestueux",
@@ -65137,7 +65325,8 @@
    "url": "https://www.justmylook.com/products/byredo-bal-dafrique-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Bal d'Afrique Absolu",
@@ -65515,7 +65704,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-accord-oud-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Black Saffron",
@@ -65556,7 +65746,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/byredo-black-saffron-eau-de-parfum-100ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Blanche",
@@ -65600,7 +65791,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/byredo-blanche-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "00:00",
@@ -65854,7 +66046,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-bibliotheque-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Black Saffron Absolu",
@@ -66195,7 +66388,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/byredo-eleventh-hour-edp"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Fantastic Man",
@@ -66416,7 +66610,8 @@
    "url": "https://www.justmylook.com/products/byredo-gypsy-water-eau-de-parfum-100ml"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Havana Tonka",
@@ -66699,7 +66894,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Mojave Ghost Absolu",
@@ -67072,7 +67268,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-pulp-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Reine de Nuit",
@@ -67173,7 +67370,8 @@
    "url": "https://www.justmylook.com/products/byredo-rose-of-no-mans-land-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Rose of No Man's Land Absolu de Parfum",
@@ -67501,7 +67699,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-velvet-haze-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Inflorescence",
@@ -67777,7 +67976,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-sundazed-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Super Cedar",
@@ -67819,7 +68019,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-super-cedar-edp"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Young Rose",
@@ -67863,7 +68064,8 @@
    "url": "https://www.myperfumeshop.com/products/byredo-young-rose-edp"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jérôme Epinette"
  },
  {
   "name": "Aldehyde 44 Dallas",
@@ -67931,7 +68133,8 @@
    "url": ""
   },
   "projection": "Light (45 min–1 hr)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Another 13",
@@ -68395,7 +68598,8 @@
    "Olibanum"
   ],
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Geranium 30",
@@ -68457,7 +68661,8 @@
    "Rose"
   ],
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Frank Voelkl"
  },
  {
   "name": "Labdanum 18",
@@ -68490,7 +68695,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Maurice Roucel"
  },
  {
   "name": "Lavande 31",
@@ -68774,7 +68980,8 @@
    "url": "https://www.chaosfragrances.com/products/le-labo-patchouli-24"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Poivre 23 London",
@@ -68845,7 +69052,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Tabac 28 Miami",
@@ -68911,7 +69119,8 @@
    "url": "https://www.myperfumeshop.com/products/le-labo-the-noir-29-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Thé Matcha 26",
@@ -68944,7 +69153,8 @@
    "url": "https://www.myperfumeshop.com/products/le-labo-the-matcha-26-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Frank Voelkl"
  },
  {
   "name": "Tonka 25",
@@ -69166,7 +69376,8 @@
   },
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Akaster",
@@ -72403,7 +72614,8 @@
    "url": "https://www.justmylook.com/products/versace-bright-crystal-eau-de-toilette-90ml"
   },
   "longevity": "5–6 hours",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Lovely",
@@ -72453,7 +72665,8 @@
    "url": "https://www.myperfumeshop.com/products/sarah-jessica-parker-lovely-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "The One for Women",
@@ -72545,7 +72758,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/marc-jacobs-daisy-eau-de-toilette-100ml"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Perfect",
@@ -72625,7 +72839,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Omnia Amethyste",
@@ -72713,7 +72928,8 @@
    "url": "https://www.myperfumeshop.com/products/bvlgari-omnia-crystalline-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Be Delicious",
@@ -72805,7 +73021,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Good Girl Blush",
@@ -72848,7 +73065,8 @@
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-good-girl-blush-edp"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Miss Dior",
@@ -72935,7 +73153,8 @@
    "url": "https://www.justmylook.com/products/gucci-bloom-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Twilly d'Hermès",
@@ -72972,7 +73191,8 @@
    "url": "https://www.justmylook.com/products/hermes-twilly-dhermes-eau-de-parfum-85ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Cool Water Woman",
@@ -73065,7 +73285,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Guerlain"
  },
  {
   "name": "Daisy Eau So Fresh",
@@ -73223,7 +73444,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Red Door",
@@ -73284,7 +73506,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/elizabeth-arden-red-door-eau-de-toilette-100ml"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "Tresor",
@@ -73338,7 +73561,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/lancome-tresor-edp"
-  }
+  },
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Tommy Girl",
@@ -73378,7 +73602,8 @@
    "url": "https://www.justmylook.com/products/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Calice Becker"
  },
  {
   "name": "Hypnotic Poison",
@@ -73427,7 +73652,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Miss Dior Blooming Bouquet",
@@ -73469,7 +73695,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/dior-miss-dior-blooming-bouquet-eau-de-toilette-100ml"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "François Demachy"
  },
  {
   "name": "212 VIP Women",
@@ -73561,7 +73788,8 @@
    "url": "https://www.justmylook.com/products/lancome-miracle-eau-de-parfum-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Acqua Di Gioia",
@@ -73607,7 +73835,8 @@
   "longevity": "3–4 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "Dreams",
@@ -73699,7 +73928,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Omnia Coral",
@@ -73825,7 +74055,8 @@
    "url": "https://www.justmylook.com/products/jean-paul-gaultier-classique-eau-de-toilette-100ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Nomade",
@@ -73863,7 +74094,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/chloe-nomade-eau-de-parfum-20ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Pleasures",
@@ -74143,7 +74375,8 @@
    "url": "https://www.myperfumeshop.com/products/nina-ricci-nina-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp, Jacques Cavallier-Belletrud"
  },
  {
   "name": "Cabotine",
@@ -74287,7 +74520,8 @@
    "url": "https://www.myperfumeshop.com/products/hermes-eau-des-merveilles-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Nathalie Feisthauer, Ralf Schwieger"
  },
  {
   "name": "Mon Premier",
@@ -74520,7 +74754,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Velvet Orchid",
@@ -74577,7 +74812,8 @@
   "perfSource": "FragranceX",
   "projection": "Powerful",
   "accordsSource": "FragranceX",
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "perfumer": "Antoine Maisondieu, Calice Becker, Yann Vasnier"
  },
  {
   "name": "Enigma",
@@ -75026,7 +75262,8 @@
   "factsSource": {
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/yves-saint-laurent-paris-edp"
-  }
+  },
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Club de Nuit Imperiale",
@@ -75151,7 +75388,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Yes I Am",
@@ -75205,7 +75443,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Miss Dior Parfum",
@@ -75432,7 +75671,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Donna Born In Roma Yellow Dream",
@@ -75550,7 +75790,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Anaïs Anaïs L'Original",
@@ -75639,7 +75880,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/chloe-love-story-eau-de-parfum-75ml"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "Dreams Moonlight",
@@ -75859,7 +76101,8 @@
    "url": "https://www.justmylook.com/products/elizabeth-arden-sunflowers-eau-de-toilette-100ml"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Code for Women",
@@ -75944,7 +76187,8 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "L'ombre Des Merveilles",
@@ -76285,7 +76529,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "360 Purple",
@@ -76461,7 +76706,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Rodrigo Flores-Roux"
  },
  {
   "name": "Red for Women",
@@ -76664,7 +76910,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Heiress",
@@ -76752,7 +76999,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Louis Sieuzac"
  },
  {
   "name": "Mademoiselle",
@@ -76981,7 +77229,8 @@
    "url": "https://www.justmylook.com/products/givenchy-amarige-eau-de-toilette-100ml"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Bamboo",
@@ -77126,7 +77375,8 @@
    "url": "https://www.chaosfragrances.com/products/un-jardin-sur-le-toit-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "L'Eau",
@@ -77592,7 +77842,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "My Way Intense",
@@ -77881,7 +78132,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp, Daniela Andrier"
  },
  {
   "name": "Fiori",
@@ -78191,7 +78443,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "Girl",
@@ -78325,7 +78578,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/hermes-eau-des-merveilles-bleue-edt"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "A Drop d'Issey",
@@ -78542,7 +78796,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/yves-saint-laurent-libre-le-parfum-90ml"
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Carlos Benaïm, Anne Flipo"
  },
  {
   "name": "Alien Hypersense",
@@ -78718,7 +78973,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Devotion Intense",
@@ -78954,7 +79210,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Bloom Profumo Di Fiori",
@@ -79042,7 +79299,8 @@
    "name": "JustMyLook",
    "url": "https://www.justmylook.com/products/gucci-rush-eau-de-toilette-75ml"
   },
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Still",
@@ -79493,7 +79751,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Angel Elixir",
@@ -79752,7 +80011,8 @@
    "url": "https://www.myperfumeshop.com/products/chloe-roses-de-chloe-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Warm Cotton",
@@ -79941,7 +80201,8 @@
    "url": "https://www.justmylook.com/products/elizabeth-taylor-diamonds-rubies-eau-de-toilette-100ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Modern Muse",
@@ -80039,7 +80300,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Sophie Labbé"
  },
  {
   "name": "Very Irresistible",
@@ -80084,7 +80346,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Carlos Benaïm, Sophie Labbé"
  },
  {
   "name": "Bloom Intense",
@@ -81251,7 +81514,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "212 Heroes for Her",
@@ -81517,7 +81781,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Sophia Grojsman"
  },
  {
   "name": "Live",
@@ -81675,7 +81940,8 @@
    "url": "https://www.justmylook.com/products/lancome-hypnose-eau-de-parfum-75ml"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Thierry Wasser, Annick Menardo"
  },
  {
   "name": "Tresor Midnight Rose",
@@ -82007,7 +82273,8 @@
   "longevity": "6–8 hours",
   "aliases": [
    "Tiffany & Co. Eau de Parfum"
-  ]
+  ],
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Loveme",
@@ -82768,7 +83035,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Guy Robert"
  },
  {
   "name": "Bal A Versailles",
@@ -85314,7 +85582,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Sophie Labbé"
  },
  {
   "name": "Woman",
@@ -85788,7 +86057,8 @@
    "url": "https://www.myperfumeshop.com/products/carolina-herrera-good-girl-legere-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Very Good Girl Glam",
@@ -85985,7 +86255,8 @@
    "url": "https://www.justmylook.com/products/dior-dune-eau-de-toilette-100ml"
   },
   "longevity": "6–8 hours",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Jean-Louis Sieuzac, Dominique Ropion"
  },
  {
   "name": "Shower Fresh",
@@ -86275,7 +86546,8 @@
   "longevity": "6–10 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Strong (2.5–3 hrs)"
+  "projection": "Strong (2.5–3 hrs)",
+  "perfumer": "Jean-Paul Guerlain"
  },
  {
   "name": "Wave",
@@ -87058,7 +87330,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Capri",
@@ -87678,7 +87951,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Happy Lemon Dulci",
@@ -88251,7 +88525,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/guerlain-aqua-allegoria-flora-salvaggia-edt"
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "Aqua Allegoria Orange Soleia",
@@ -88325,7 +88600,8 @@
    "url": "https://www.chaosfragrances.com/products/aqua-allegoria-pera-granita-edt"
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "perfumer": "Marie Salamagne"
  },
  {
   "name": "Samsara Eau de Toilette",
@@ -88454,7 +88730,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "Halloween Blue Drop",
@@ -89488,7 +89765,8 @@
    "url": ""
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Aquatica",
@@ -89647,7 +89925,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-attrape-reves-edp-for-women"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Pacific Aura",
@@ -90473,7 +90752,8 @@
    "url": "https://www.myperfumeshop.com/products/paco-rabanne-olympea-parfum"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Dominique Ropion, Anne Flipo"
  },
  {
   "name": "Ana Abiyedh Poudrée",
@@ -90557,7 +90837,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "English Pear & Freesia",
@@ -90593,7 +90874,8 @@
    "Patchouli",
    "Pear"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "British Pear",
@@ -91205,7 +91487,8 @@
    "url": ""
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Guy Robert"
  },
  {
   "name": "Ethnic Oud",
@@ -91899,7 +92182,8 @@
    "url": "https://www.myperfumeshop.com/products/bvlgari-aqva-pour-homme-edt"
   },
   "seasonSource": "Fragrance Market",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Extra Woods",
@@ -92250,7 +92534,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Dominique Ropion, Carlos Benaïm"
  },
  {
   "name": "No. 2 Men",
@@ -92509,7 +92794,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Exclusif Rose",
@@ -93160,7 +93446,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "La Muse Chance",
@@ -93229,7 +93516,8 @@
   },
   "seasonSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Chants Tenderina",
@@ -93391,7 +93679,8 @@
    "url": "https://www.myperfumeshop.com/products/chanel-platinum-egoiste-edt"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Hawai",
@@ -94283,7 +94572,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Grise",
@@ -94758,7 +95048,8 @@
    "Citruses"
   ],
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Neon",
@@ -95925,7 +96216,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Carlos Benaïm"
  },
  {
   "name": "Floral Ambrosia",
@@ -97135,7 +97427,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Velvet Gold",
@@ -97214,7 +97507,8 @@
    "url": "https://parfumexquis.us/products/gentle-fluidity-gold-by-maison-francis-kurkdjian"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Red Temptation",
@@ -97407,7 +97701,8 @@
   "seasonSource": "MyPerfumeShop",
   "accordsSource": "FragranceX",
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Qaed Al Fursan",
@@ -97553,7 +97848,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "Fabulous Sweet",
@@ -97895,7 +98191,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Harry Frémont"
  },
  {
   "name": "Ishq Al Shuyukh Gold",
@@ -98892,7 +99189,8 @@
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
   "projection": "Moderate",
-  "seasonSource": "MyPerfumeShop"
+  "seasonSource": "MyPerfumeShop",
+  "perfumer": "Calice Becker"
  },
  {
   "name": "Amber & Leather",
@@ -99195,7 +99493,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Yann Vasnier"
  },
  {
   "name": "Blondie",
@@ -99669,7 +99968,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp, Nathalie Lorson, Honorine Blanc, Marie Salamagne"
  },
  {
   "name": "Black Addiction",
@@ -99768,7 +100068,8 @@
    "Peony",
    "White Musk",
    "Amber"
-  ]
+  ],
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Golden Decade",
@@ -99945,7 +100246,8 @@
    "url": ""
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Jacques Polge, Pierre Bourdon"
  },
  {
   "name": "Fairytale",
@@ -100100,7 +100402,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp, Harry Frémont"
  },
  {
   "name": "Fruity Brown Sugar",
@@ -100253,7 +100556,8 @@
   "longevity": "6–8 hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Fields At Nightfall",
@@ -100320,7 +100624,8 @@
    "url": "https://www.myperfumeshop.com/products/zadig-voltaire-this-is-her-edp-for-women"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Sunrise Urban Ice",
@@ -100525,7 +100830,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Sophie Labbé"
  },
  {
   "name": "Maahir Legacy",
@@ -101865,7 +102171,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Valencia Uomo Intense",
@@ -103386,7 +103693,8 @@
    "Mosses",
    "Woods"
   ],
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Musamam",
@@ -103861,7 +104169,8 @@
    "Patchouli",
    "Black Currant"
   ],
-  "projection": "Strong / Room-Filling (3 hrs)"
+  "projection": "Strong / Room-Filling (3 hrs)",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Glacier Pour Homme",
@@ -104461,7 +104770,8 @@
   "factsSource": {
    "name": "FragranceX",
    "url": ""
-  }
+  },
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Kismet for Women",
@@ -104655,7 +104965,8 @@
    "Cardamom",
    "Patchouli",
    "Leather"
-  ]
+  ],
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Afro Leather",
@@ -104738,7 +105049,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Dublin Leather",
@@ -105120,7 +105432,8 @@
    "url": "https://www.myperfumeshop.com/products/ex-nihilo-fleur-narcotique-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Narcotic Flower",
@@ -105701,7 +106014,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Candid Tonight",
@@ -105945,7 +106259,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "So Scandal!",
@@ -106139,7 +106454,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Egyptian Attitude",
@@ -106204,7 +106520,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "Narissa Rouge",
@@ -106277,7 +106594,8 @@
    "url": ""
   },
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "4–6 hours"
+  "longevity": "4–6 hours",
+  "perfumer": "Ralf Schwieger"
  },
  {
   "name": "Pomelo From Paradise",
@@ -106543,7 +106861,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Francis Kurkdjian, Christine Nagel"
  },
  {
   "name": "Narissa for Her",
@@ -106820,7 +107139,8 @@
   "aliases": [
    "Explorer Eau de Parfum",
    "Montblanc Explorer Eau de Parfum"
-  ]
+  ],
+  "perfumer": "Antoine Maisondieu, Olivier Pescheux, Sonia Constant"
  },
  {
   "name": "Encode",
@@ -107044,7 +107364,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Coastal Pour Femme",
@@ -108452,7 +108773,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Polge"
  },
  {
   "name": "Qaa'ed Al Shabaab",
@@ -109393,7 +109715,8 @@
    "url": "https://fragrancemarket.com/products/hermes-terre-d-hermes-mens-eau-de-toilette-spray"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "Derby Club House Belmont",
@@ -109471,7 +109794,8 @@
    "url": "https://www.myperfumeshop.com/products/versace-man-eau-fraiche-edt"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Tag Him",
@@ -109863,7 +110187,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Connoisseur Man",
@@ -110359,7 +110684,8 @@
   },
   "seasonSource": "MyPerfumeShop",
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Julien Rasquinet"
  },
  {
   "name": "De La Marque Brune",
@@ -110544,7 +110870,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Annick Menardo"
  },
  {
   "name": "Italiano Nero",
@@ -110665,7 +110992,8 @@
    "Vanilla",
    "Orange Blossom"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Rare Reef",
@@ -111610,7 +111938,8 @@
    "Vetiver"
   ],
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Jasmere",
@@ -112510,7 +112839,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Marie Salamagne"
  },
  {
   "name": "Tasmeem Men",
@@ -112592,7 +112922,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jean-Christophe Hérault"
  },
  {
   "name": "Sotoor Waaw",
@@ -113667,7 +113998,8 @@
    "Cinnamon",
    "Cardamom"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Sidonie Lancesseur"
  },
  {
   "name": "Emir You're Drugged",
@@ -113772,7 +114104,8 @@
    "Black Pepper"
   ],
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Emir Lueur D'espoir Arena",
@@ -114377,7 +114710,8 @@
    "url": "https://kayali.com/products/invite-only-amber-23"
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Kaheela Lux",
@@ -116706,7 +117040,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "011",
@@ -117258,7 +117593,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Pierre Bourdon"
  },
  {
   "name": "Tabarome Millésime",
@@ -117731,7 +118067,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Lucky Charm",
@@ -117947,7 +118284,8 @@
    "Essenza Di Oud",
    "Indonesian Oud Essenza Di Parfum",
    "Fragrance World Indonesian Oud Essenza Di Parfum"
-  ]
+  ],
+  "perfumer": "Pierre Negrin"
  },
  {
   "name": "Pure White",
@@ -119892,7 +120230,8 @@
    "url": "https://www.myperfumeshop.com/products/louis-vuitton-meteore-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Jacques Cavallier-Belletrud"
  },
  {
   "name": "Game of Spades Double Bonus",
@@ -120951,7 +121290,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Billionaires Club Intense",
@@ -121531,7 +121871,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Sì Passione",
@@ -121604,7 +121945,8 @@
   },
   "seasonSource": "Fragrance Market",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "The One EDP",
@@ -121939,7 +122281,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Emessa",
@@ -124144,7 +124487,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Deified Tony Iommi",
@@ -124377,7 +124721,8 @@
    "Bourbon vanilla",
    "Patchouli"
   ],
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "François Demachy"
  },
  {
   "name": "Zenith Vanilla",
@@ -124801,7 +125146,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Louise Turner"
  },
  {
   "name": "Grecia",
@@ -125988,7 +126334,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Aurelien Guichard"
  },
  {
   "name": "Maahir Black Edition",
@@ -126359,7 +126706,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Haya",
@@ -126710,7 +127058,8 @@
   },
   "longevity": "6–8 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Solid"
+  "projection": "Solid",
+  "perfumer": "Daniela Andrier"
  },
  {
   "name": "Thameen Collection Ajwad",
@@ -128584,7 +128933,8 @@
    "url": ""
   },
   "projection": "Light (45 min–1 hr)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "A Perfume in Rose",
@@ -128649,7 +128999,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Polge, Jacques Polge"
  },
  {
   "name": "Chatte",
@@ -128728,7 +129079,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Polge"
  },
  {
   "name": "Floral Honeysuckle",
@@ -128804,7 +129156,8 @@
    "url": "https://www.myperfumeshop.com/products/chanel-coromandel-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Jacques Polge, Christopher Sheldrake"
  },
  {
   "name": "Pure Poison",
@@ -129048,7 +129401,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Red Vanilla",
@@ -129152,7 +129506,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "In Flames",
@@ -129288,7 +129643,8 @@
   "longevity": "6+ hours",
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
-  "projection": "Moderate-Strong (2–2.5 hrs)"
+  "projection": "Moderate-Strong (2–2.5 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Red Temptation Summer",
@@ -129455,7 +129811,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Marie Salamagne"
  },
  {
   "name": "Angel",
@@ -129488,7 +129845,8 @@
    "url": ""
   },
   "projection": "Strong / Room-Filling (3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "River of Love",
@@ -129804,7 +130162,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Quentin Bisch, Sonia Constant"
  },
  {
   "name": "Flowerbomb Nectar",
@@ -129879,7 +130238,8 @@
    "name": "MyPerfumeShop",
    "url": "https://www.myperfumeshop.com/products/viktor-rolf-good-fortune-edp"
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Pure Musc",
@@ -129955,7 +130315,8 @@
    "name": "FragranceNet",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Sonia Constant"
  },
  {
   "name": "Decadence",
@@ -129989,7 +130350,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Yann Vasnier"
  },
  {
   "name": "Cheirosa 62",
@@ -130284,7 +130646,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Marie Salamagne"
  },
  {
   "name": "Elegantly Tokyo",
@@ -130397,7 +130760,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Dominique Ropion, Daniela Andrier, Louise Turner"
  },
  {
   "name": "Replica Coffee Break",
@@ -130437,7 +130801,8 @@
    "Cedar",
    "Vetiver"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "Spicy Orchid",
@@ -130574,7 +130939,8 @@
    "Jasmine",
    "Suede"
   ],
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Myrrh & Tonka",
@@ -131907,7 +132273,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Woody Tobacco",
@@ -132166,7 +132533,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Olivier Polge"
  },
  {
   "name": "Allure Homme Édition Blanche",
@@ -132204,7 +132572,8 @@
    "Amber"
   ],
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Jacques Polge"
  },
  {
   "name": "Red Line",
@@ -132727,7 +133096,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Rodrigo Flores-Roux"
  },
  {
   "name": "White Suede",
@@ -132853,7 +133223,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Homme",
@@ -132958,7 +133329,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Hamid Merati-Kashani"
  },
  {
   "name": "Musk Mood",
@@ -133226,7 +133598,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Niche Sapphire",
@@ -133474,7 +133847,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Ambery Vanilla",
@@ -133634,7 +134008,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Light (45 min–1 hr)"
+  "projection": "Light (45 min–1 hr)",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "Citrus Green Apple",
@@ -134452,7 +134827,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Anne Flipo"
  },
  {
   "name": "Spicy Mimosa",
@@ -136909,7 +137285,8 @@
    "Pepper"
   ],
   "projection": "Light-Moderate (1–1.5 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Olivier Pescheux"
  },
  {
   "name": "Café",
@@ -137307,7 +137684,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Carlos Benaïm, Harry Frémont"
  },
  {
   "name": "Ha Long",
@@ -139238,7 +139616,8 @@
   "seasonSource": "FragranceX",
   "accordsSource": "FragranceX",
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Yann Vasnier"
  },
  {
   "name": "For Women",
@@ -139432,7 +139811,8 @@
    "name": "FragranceX",
    "url": ""
   },
-  "projection": "Light-Moderate (1–1.5 hrs)"
+  "projection": "Light-Moderate (1–1.5 hrs)",
+  "perfumer": "Nathalie Lorson"
  },
  {
   "name": "White in Black",
@@ -139586,7 +139966,8 @@
    "url": ""
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Maurice Roucel"
  },
  {
   "name": "Pour Homme Lion",
@@ -140966,7 +141347,8 @@
    "url": ""
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Cécile Zarokian"
  },
  {
   "name": "Thai Oud",
@@ -141151,7 +141533,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Olivier Cresp"
  },
  {
   "name": "Eternal Coffee",
@@ -141915,7 +142298,8 @@
   },
   "longevity": "8–10 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Noticeable"
+  "projection": "Noticeable",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Marj",
@@ -142419,7 +142803,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "6–8 hours"
+  "longevity": "6–8 hours",
+  "perfumer": "Francis Kurkdjian"
  },
  {
   "name": "9AM Pour Femme",
@@ -145975,7 +146360,8 @@
    "Ambroxan"
   ],
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "8–10 hours"
+  "longevity": "8–10 hours",
+  "perfumer": "Geza Schoen"
  },
  {
   "name": "Salvo Intense",
@@ -147728,7 +148114,8 @@
    "url": "https://www.myperfumeshop.com/products/giorgio-armani-code-absolu-edp"
   },
   "projection": "Moderate-Strong (2–2.5 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Clement Gavarry"
  },
  {
   "name": "Signature White",
@@ -147802,7 +148189,8 @@
    "url": "https://www.myperfumeshop.com/products/essential-parfums-bois-imperial-edp"
   },
   "projection": "Strong (2.5–3 hrs)",
-  "longevity": "12+ hours"
+  "longevity": "12+ hours",
+  "perfumer": "Quentin Bisch"
  },
  {
   "name": "Signature Brown",
@@ -149666,7 +150054,8 @@
    "url": ""
   },
   "longevity": "8–10 hours",
-  "projection": "Moderate (1.5–2 hrs)"
+  "projection": "Moderate (1.5–2 hrs)",
+  "perfumer": "Honorine Blanc"
  },
  {
   "name": "Pink Flambe",
@@ -150916,7 +151305,8 @@
   ],
   "longevity": "8–10 hours",
   "perfSource": "MyPerfumeShop",
-  "projection": "Excellent"
+  "projection": "Excellent",
+  "perfumer": "Dominique Ropion"
  },
  {
   "name": "Tuberose Overdose",
@@ -152872,7 +153262,8 @@
   "perfSource": "FragranceX",
   "projection": "Moderate",
   "seasonSource": "FragranceX",
-  "accordsSource": "FragranceX"
+  "accordsSource": "FragranceX",
+  "perfumer": "Maurice Roucel"
  },
  {
   "name": "Accord Femme",
@@ -154101,7 +154492,8 @@
    "url": ""
   },
   "projection": "Moderate (1.5–2 hrs)",
-  "longevity": "10–12 hours"
+  "longevity": "10–12 hours",
+  "perfumer": "Thierry Wasser"
  },
  {
   "name": "Casamorati Quattro Pizzi",
@@ -158703,7 +159095,8 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Jean-Claude Ellena"
  },
  {
   "name": "Colonia Leather",
@@ -158748,7 +159141,8 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Christine Nagel"
  },
  {
   "name": "Eau de Parfum",
@@ -158763,7 +159157,8 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Michel Almairac"
  },
  {
   "name": "Blockade",
@@ -158883,7 +159278,8 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Alberto Morillas"
  },
  {
   "name": "Toro Pour Homme",
@@ -158958,7 +159354,8 @@
   "heart": [],
   "base": [],
   "accords": [],
-  "season": []
+  "season": [],
+  "perfumer": "Alberto Morillas, Harry Frémont"
  },
  {
   "name": "No. 4",
