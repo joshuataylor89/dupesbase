@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '23 9 * * *'
   workflow_dispatch:
+    inputs:
+      sample:
+        description: 'CJ advertiser ID to print a feed sample for (no sync)'
+        required: false
 permissions:
   contents: write
 concurrency: cj-price-sync
@@ -16,9 +20,14 @@ jobs:
       CJ_API_TOKEN: ${{ secrets.CJ_API_TOKEN }}
     steps:
       - uses: actions/checkout@v5
+      - name: Feed sample
+        if: ${{ inputs.sample != '' && inputs.sample != null }}
+        run: python3 tools/cj_prices.py --sample "${{ inputs.sample }}"
       - name: Sync prices
+        if: ${{ !inputs.sample }}
         run: python3 tools/cj_prices.py
       - name: Commit
+        if: ${{ !inputs.sample }}
         run: |
           git config user.name "dupesbase-bot"
           git config user.email "bot@dupesbase.com"

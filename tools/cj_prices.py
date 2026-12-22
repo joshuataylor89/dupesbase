@@ -155,6 +155,14 @@ def main():
     idx = {}
     for f in F:
         idx.setdefault(slugify(f['name']), []).append(f)
+    if sys.argv[1:2] == ['--sample']:  # print a sample of a store's feed to design its parser
+        v = {'cid': CID, 'pids': [sys.argv[2]], 'limit': 120, 'offset': 0}
+        req = urllib.request.Request('https://ads.api.cj.com/query', data=json.dumps({'query': QUERY, 'variables': v}).encode(), headers={'Authorization': 'Bearer ' + TOKEN, 'Content-Type': 'application/json'})
+        r = json.load(urllib.request.urlopen(req, timeout=180))
+        if r.get('errors'): sys.exit(json.dumps(r['errors'])[:1500])
+        print('totalCount', r['data']['products']['totalCount'])
+        for x in r['data']['products']['resultList']: print(json.dumps(x, ensure_ascii=False))
+        return
     only = sys.argv[1:] or list(STORES)
     for s in only:
         sync(s, *STORES[s], F, idx)
