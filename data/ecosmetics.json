@@ -7,14 +7,6 @@
   "url": "https://www.ecosmetics.com/product/fierce-eau-de-cologne-spray-2/?attribute_pa_abercrombie-and-fitc_size=abercrombie-and-fitch_34oz",
   "was": null
  },
- "abercrombie-and-fitch-first-instinct": {
-  "checked": "2026-12-22",
-  "price": 50.0,
-  "size": "3.4 oz",
-  "title": "Abercrombie And Fitch First Instinct Eau De Parfum - 3.4Oz",
-  "url": "https://www.ecosmetics.com/product/first-instinct-eau-de-parfum-3/?attribute_pa_abercrombie-and-fitc_size=abercrombie-and-fitch_34oz",
-  "was": null
- },
  "acqua-di-parma-colonia": {
   "checked": "2026-12-22",
   "price": 233.0,
@@ -95,14 +87,6 @@
   "url": "https://www.ecosmetics.com/product/amber-oud-dubai-night-extrait-de-parfum-3/?attribute_pa_al-haramain_size=al-haramain_34oz",
   "was": null
  },
- "al-haramain-amber-oud-gold-999-9-dubai-edition": {
-  "checked": "2026-12-22",
-  "price": 77.76,
-  "size": "3.4 oz",
-  "title": "Al Haramain Amber Oud Gold 999.9 Dubai Edition Extrait De Parfum - 3.4Oz",
-  "url": "https://www.ecosmetics.com/product/amber-oud-gold-999-9-extrait-de-parfum-2/?attribute_pa_al-haramain_size=al-haramain_34oz",
-  "was": null
- },
  "al-haramain-amber-oud-ruby-edition": {
   "checked": "2026-12-22",
   "price": 79.66,
@@ -149,14 +133,6 @@
   "size": "3.3 oz",
   "title": "Al Haramain L'aventure Gold Eau De Parfum - 3.3Oz",
   "url": "https://www.ecosmetics.com/product/laventure-gold-eau-de-parfum-3/?attribute_pa_al-haramain_size=al-haramain_33oz",
-  "was": null
- },
- "al-haramain-laventure-sport": {
-  "checked": "2026-12-22",
-  "price": 59.32,
-  "size": "3.4 oz",
-  "title": "Al Haramain L'aventure Sport Extrait De Parfum - 3.4Oz",
-  "url": "https://www.ecosmetics.com/product/laventure-sport-extrait-de-parfum-2/?attribute_pa_al-haramain_size=al-haramain_34oz",
   "was": null
  },
  "anna-sui-secret-wish": {
@@ -529,7 +505,7 @@
  },
  "bond-no-9-new-york-nights": {
   "checked": "2026-12-22",
-  "price": 645.31,
+  "price": 614.58,
   "size": "3.3 oz",
   "title": "Bond No. 9 New York Nights Eau De Parfum - 3.3Oz",
   "url": "https://www.ecosmetics.com/product/new-york-nights-eau-de-parfum-spray-2/?attribute_pa_bond-no-9_size=bond-no-9_33oz",
@@ -961,10 +937,10 @@
  },
  "calvin-klein-euphoria": {
   "checked": "2026-12-22",
-  "price": 112.0,
-  "size": "3.4 oz",
-  "title": "Calvin Klein Euphoria Eau De Toilette - 3.4Oz",
-  "url": "https://www.ecosmetics.com/product/euphoria-eau-de-toilette-3/?attribute_pa_calvin-klein_size=calvin-klein_34oz",
+  "price": 123.0,
+  "size": "3.3 oz",
+  "title": "Calvin Klein Euphoria Eau De Parfum - 3.3Oz",
+  "url": "https://www.ecosmetics.com/product/euphoria-eau-de-parfum-4/?attribute_pa_calvin-klein_size=calvin-klein_33oz",
   "was": null
  },
  "calvin-klein-man": {
@@ -1831,14 +1807,6 @@
   "url": "https://www.ecosmetics.com/product/portrait-of-a-lady-eau-de-parfum-3/?attribute_pa_frederic-malle_size=frederic-malle_34oz",
   "was": null
  },
- "geparlys-yes-i-am-the-king": {
-  "checked": "2026-12-22",
-  "price": 28.75,
-  "size": "6.7 oz",
-  "title": "Geparlys Yes I Am The King - Eau De Toilette - 6.7Oz",
-  "url": "https://www.ecosmetics.com/product/yes-i-am-the-king-eau-de-toilette-3/?attribute_pa_geparlys_size=geparlys_67oz",
-  "was": null
- },
  "giorgio-armani-acqua-di-gio-absolu": {
   "checked": "2026-12-22",
   "price": 192.21,
@@ -2145,10 +2113,10 @@
  },
  "gucci-guilty-pour-homme": {
   "checked": "2026-12-22",
-  "price": 111.52,
+  "price": 87.95,
   "size": "3 oz",
-  "title": "Gucci Guilty Pour Homme Eau De Parfum - 3Oz",
-  "url": "https://www.ecosmetics.com/product/guilty-pour-homme-eau-de-parfum-3/?attribute_pa_gucci_size=gucci_3oz",
+  "title": "Gucci Guilty Pour Homme Eau De Toilette - 3Oz",
+  "url": "https://www.ecosmetics.com/product/guilty-pour-homme-eau-de-toilette-2-2/?attribute_pa_gucci_size=gucci_3oz",
   "was": null
  },
  "gucci-rush": {
@@ -3319,6 +3287,14 @@
   "url": "https://www.ecosmetics.com/product/curve-cologne-2/?attribute_pa_liz-claiborne_size=liz-claiborne_42oz",
   "was": null
  },
+ "liz-claiborne-curve-chill": {
+  "checked": "2026-12-22",
+  "price": 22.41,
+  "size": "4.2 oz",
+  "title": "Liz Claiborne Curve Chill Cologne - 4.2Oz",
+  "url": "https://www.ecosmetics.com/product/curve-chill-cologne-3/?attribute_pa_liz-claiborne_size=liz-claiborne_42oz",
+  "was": null
+ },
  "lolita-lempicka-mon-premier": {
   "checked": "2026-12-22",
   "price": 53.67,
@@ -3841,10 +3817,10 @@
  },
  "montblanc-legend": {
   "checked": "2026-12-22",
-  "price": 130.0,
+  "price": 112.0,
   "size": "3.3 oz",
-  "title": "Montblanc Legend Eau De Parfum - 3.3Oz",
-  "url": "https://www.ecosmetics.com/product/legend-eau-de-parfum-2/?attribute_pa_mont-blanc_size=mont-blanc_33oz",
+  "title": "Montblanc Legend Eau De Toilette Spray - 3.3Oz",
+  "url": "https://www.ecosmetics.com/product/legend-eau-de-toilette-3/?attribute_pa_mont-blanc_size=mont-blanc_33oz",
   "was": null
  },
  "montblanc-legend-blue": {
@@ -3985,10 +3961,18 @@
  },
  "narciso-rodriguez-for-her": {
   "checked": "2026-12-22",
-  "price": 165.0,
+  "price": 145.0,
   "size": "3.3 oz",
-  "title": "Narciso Rodriguez For Her Eau De Parfum - 3.3Oz",
-  "url": "https://www.ecosmetics.com/product/for-her-eau-de-parfum-4/?attribute_pa_narciso-rodriguez_size=narciso-rodriguez_33oz",
+  "title": "Narciso Rodriguez For Her Eau De Toilette - 3.3Oz",
+  "url": "https://www.ecosmetics.com/product/for-her-eau-de-toilette-3/?attribute_pa_narciso-rodriguez_size=narciso-rodriguez_33oz",
+  "was": null
+ },
+ "narciso-rodriguez-for-him-bleu-noir": {
+  "checked": "2026-12-22",
+  "price": 152.0,
+  "size": "3.3 oz",
+  "title": "Narciso Rodriguez For Him Bleu Noir Eau De Parfum Spray - 3.3Oz",
+  "url": "https://www.ecosmetics.com/product/for-him-bleu-noir-eau-de-parfum-3/?attribute_pa_narciso-rodriguez_size=narciso-rodriguez_33oz",
   "was": null
  },
  "narciso-rodriguez-musc-noir-rose": {
@@ -4791,14 +4775,6 @@
   "url": "https://www.ecosmetics.com/product/ombre-leather-eau-de-parfum-3/?attribute_pa_tom-ford_size=tom-ford_34oz",
   "was": null
  },
- "tom-ford-ombre-leather-reserve": {
-  "checked": "2026-12-22",
-  "price": 205.0,
-  "size": "1.7 oz",
-  "title": "Tom Ford Ombre Leather Reserve Parfum - 1.7Oz",
-  "url": "https://www.ecosmetics.com/product/ombre-leather-reserve-parfum-3/?attribute_pa_tom-ford_size=tom-ford_17oz",
-  "was": null
- },
  "tom-ford-oud-minerale": {
   "checked": "2026-12-22",
   "price": 240.0,
@@ -5041,10 +5017,10 @@
  },
  "versace-eros": {
   "checked": "2026-12-22",
-  "price": 86.13,
+  "price": 87.95,
   "size": "3.4 oz",
-  "title": "Versace Eros Eau De Parfum - 3.4Oz",
-  "url": "https://www.ecosmetics.com/product/eros-eau-de-parfum-3/?attribute_pa_versace_size=versace_34oz",
+  "title": "Versace Eros Eau De Toilette - 3.4Oz",
+  "url": "https://www.ecosmetics.com/product/eros-eau-de-toilette-4/?attribute_pa_versace_size=versace_34oz",
   "was": null
  },
  "versace-eros-energy": {
