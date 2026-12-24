@@ -149,6 +149,10 @@ export default {
       if (url.searchParams.get('format') === 'json') return Response.json({ ...r, clicks: c, clickEvents: ev }, { headers: { 'cache-control': 'no-store' } });
       return new Response(page(r, days, c, ev), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'x-robots-tag': 'noindex' } });
     }
+    // Recording endpoints are not pages: crawlers that open them go to the database
+    if ((url.pathname === '/api/search' || url.pathname === '/api/click') && (req.method === 'GET' || req.method === 'HEAD')) {
+      return Response.redirect('https://dupesbase.com/database/', 301);
+    }
     return env.ASSETS.fetch(req);
   },
 };
